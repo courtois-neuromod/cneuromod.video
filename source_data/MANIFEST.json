@@ -1,0 +1,44 @@
+{
+  "assets": {
+    "friends_bundle": {
+      "datalad_id": null,
+      "declared_source": "../friends.dash/output_data/bundle",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "c9ea2df14ab22eff965fb0ceaebbd2df02a41d5f",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/friends.dash.git",
+        "toplevel": "/home/pbellec/git/friends.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-07T05:01:27+00:00",
+      "path": "source_data/bundles/friends",
+      "resolved_path": "/home/pbellec/git/friends.dash/output_data/bundle",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "friends_stimuli": {
+      "datalad_id": "bbbf34b9-31aa-4e35-b1ed-36525c6d7ce3",
+      "declared_source": "../cneuromod.all/friends/bids/stimuli",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "4f2602503b4d666d8b3aecb1731b572c44f3e2c8",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/friends.stimuli.git",
+        "toplevel": "/home/pbellec/git/cneuromod.all/friends/bids/stimuli"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-05T19:04:33+00:00",
+      "path": "source_data/stimuli/friends",
+      "resolved_path": "/home/pbellec/git/cneuromod.all/friends/bids/stimuli",
+      "sha256": null,
+      "size_bytes": null
+    }
+  },
+  "recorded_at": "2026-12-10T15:15:00+00:00",
+  "schema": "airoh/manifest/1"
+}

@@ -1,0 +1,66 @@
+# invoke.yaml
+
+# source data folders
+source_data_dir: source_data
+
+# output data folders
+output_data_dir: output_data
+
+# The scene pages (HTML + JS) that draw each frame, and the storyboard that
+# lists the shots.
+scenes_dir: scenes
+storyboard: storyboard.yaml
+
+# Claims ledger: every number and factual sentence of the narration, with its
+# source. `verify` fails on a number of the storyboard that is not in it.
+claims: notes/claims.md
+
+# Narration. Until a voice exists, lengths are estimated from reading speed.
+voice:
+  words_per_minute: 150
+  # Silence after a line that sets no pauseAfterMs.
+  pause_ms: 300
+  # Accepted total length of the narration, in seconds [min, max].
+  total_s: [110, 130]
+
+# Output video. Frames are drawn by a browser page and screenshot one by one,
+# so the frame rate is exact whatever the machine's speed.
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+  crf: 16
+  # Browser used to draw the frames: an installed Google Chrome ("chrome"), or
+  # null for Playwright's own Chromium (`uv run playwright install chromium`).
+  browser_channel: chrome
+  # A smoke run renders only this many seconds of each shot.
+  smoke_seconds: 1.0
+
+# provenance records (see airoh.provenance)
+manifest_file: source_data/MANIFEST.json
+provenance_file: output_data/PROVENANCE.json
+provenance_hash_max_bytes: 104857600
+
+verify:
+  skip_checks: []
+  ignore_paths: [ruff.toml]
+  max_tracked_bytes: 10485760
+
+# file sources
+#
+# Every asset is data that already lives on disk in a sibling repository, so
+# each has a `source` (symlinked into `output_file`) and no `url`. The paths
+# are relative to this repository; override one with
+# `invoke fetch-{name} --source /path`.
+#
+# All of it is registered-access CNeuroMod data and copyrighted stimuli: none
+# of it is tracked here.
+files:
+  # Full dashboard bundle built by friends.dash (brain, physio, events, atlas).
+  friends_bundle:
+    source: ../friends.dash/output_data/bundle
+    output_file: source_data/bundles/friends
+  # Original Friends stimulus files (.mkv) of the cneuromod.all superdataset.
+  friends_stimuli:
+    source: ../cneuromod.all/friends/bids/stimuli
+    output_file: source_data/stimuli/friends

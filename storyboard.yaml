@@ -1,0 +1,193 @@
+# Storyboard: the scenes of the video, in order, with what is said and shown.
+#
+# A scene is one idea of the video:
+#   title       short name
+#   picture     what is on screen (a description, for the people building it)
+#   target_s    length aimed for; the real length comes from the voice
+#   lines       the narration, one sentence or two per line:
+#     text          the caption, as written
+#     tts           the spoken form, when it differs from the caption (optional)
+#     anchors       words of the line that time a visual beat (optional)
+#     pauseAfterMs  silence after the line (optional, default voice.pause_ms)
+#   shots       the pieces of picture already built for the scene (optional)
+#
+# A shot is one continuous piece of the video drawn by one scene page:
+#   scene       page that draws it (scenes/js/<scene>.js)
+#   bundle      asset under files: holding the dashboard bundle (brain, physio, events)
+#   stimuli     asset under files: holding the original stimulus files
+#   stimulus    stimulus file, relative to the stimuli asset
+#   subject, run, segment   what to read in the bundle
+#   start_s     where the shot starts on the stimulus clock (= the bundle clock)
+#   duration_s  length of the shot
+#   display     [width, height] the stimulus is shown at, in square pixels
+#
+# Every number said here has a line in notes/claims.md; `invoke verify` checks the digits.
+scenes:
+  hook:
+    title: Hook
+    picture: Flying mosaic. Clips of films, games and tasks drift in and assemble.
+    target_s: 10
+    lines:
+      - text: Six people. One MRI scanner. More than five years.
+        anchors: [Six, scanner, years]
+        pauseAfterMs: 400
+      - text: >-
+          They watched films, listened to stories and played videogames, while we recorded
+          their brains.
+        anchors: [films, stories, videogames, brains]
+        pauseAfterMs: 400
+
+  title:
+    title: Title card
+    picture: Paper title, institutions, first page of the preprint.
+    target_s: 4
+    lines:
+      - text: This is the Courtois NeuroMod dataset.
+        anchors: [Courtois]
+        pauseAfterMs: 500
+
+  encoding:
+    title: "Concept: encoding"
+    picture: >-
+      Schematic (roadmap slide 2, redrawn): a stimulus feeds an artificial network and a brain;
+      the network predicts the brain data.
+    target_s: 17
+    lines:
+      - text: >-
+          A brain encoding model uses an artificial neural network to predict brain activity
+          from what a person sees and hears.
+        anchors: [network, predict, sees]
+      - text: >-
+          But to imitate one person, a model needs many hours of data from that person,
+          across many kinds of experience.
+        anchors: [hours, kinds]
+        pauseAfterMs: 500
+
+  landscape:
+    title: Landscape
+    picture: >-
+      Figure 1 of the paper, animated from the dataset_comparison tables: hours per subject
+      against number of subjects, then the radar charts.
+    target_s: 20
+    lines:
+      - text: Most datasets either scan many people briefly, or go deep in a single domain.
+        anchors: [many, deep]
+      - text: CNeuroMod goes deep and wide.
+        tts: C NeuroMod goes deep and wide.
+        anchors: [CNeuroMod]
+      - text: >-
+          Each participant was scanned for 183 hours on average, the most among the datasets
+          we compared.
+        tts: >-
+          Each participant was scanned for one hundred and eighty-three hours on average,
+          the most among the datasets we compared.
+        anchors: ["183"]
+      - text: Those hours span 23 datasets.
+        tts: Those hours span twenty-three datasets.
+        anchors: ["23"]
+        pauseAfterMs: 500
+
+  movies:
+    title: Movies
+    picture: >-
+      Opens on one frame combining clips of every movie source (friends, the four movie10
+      programmes, the six ood sources). Then the stylized dashboard, one view at a time:
+      stimulus, cortical surface, parcel trace, physiology. The stimulus carries the DeepGaze MR
+      marker from the bundle (stim/<segment>/gaze_model), labelled "model prediction": it is
+      gaze predicted from the video, not measured eye tracking.
+    target_s: 18
+    lines:
+      - text: >-
+          The largest part is movies, with about 60 hours of the sitcom Friends per
+          participant.
+        tts: >-
+          The largest part is movies, with about sixty hours of the sitcom Friends per
+          participant.
+        anchors: [movies, Friends]
+      - text: Here is one brain, on the same clock as the video, with heartbeat and breathing.
+        anchors: [brain, heartbeat]
+      - text: A last set of very different films tests how far a model generalizes.
+        anchors: [different]
+        pauseAfterMs: 500
+    shots:
+      friends_dashboard:
+        scene: dashboard
+        bundle: friends_bundle
+        stimuli: friends_stimuli
+        stimulus: s4/friends_s04e02a.mkv
+        subject: sub-03
+        run: s04e02a
+        segment: s04e02a
+        start_s: 14.0
+        duration_s: 10.0
+        display: [1440, 1080]
+
+  videogames:
+    title: Videogames
+    picture: >-
+      Opens on one frame combining clips of the four games (shinobi, mario, mariostars,
+      mario3). Then the same dashboard grammar with the button roll and event badges.
+    target_s: 17
+    lines:
+      - text: Then the participants start to act.
+        anchors: [act]
+      - text: >-
+          With a controller built for the scanner, they played Shinobi and three Super Mario
+          games.
+        anchors: [controller, Shinobi, Mario]
+      - text: Every button press is recorded.
+        anchors: [button]
+      - text: Now a model has to predict a brain that makes decisions.
+        anchors: [decisions]
+        pauseAfterMs: 500
+
+  localizers:
+    title: Localizers and the rest
+    picture: fLoc areas, retinotopy maps; then one card for stories, taskscapes and the others.
+    target_s: 5
+    lines:
+      - text: Classic localizers and controlled tasks anchor it all.
+        anchors: [localizers, tasks]
+        pauseAfterMs: 500
+
+  omni:
+    title: "Concept: omni"
+    picture: >-
+      The schematic of the encoding scene grows into roadmap slide 3: gaze, action, physiology,
+      and the loop from action back to the stimulus.
+    target_s: 20
+    lines:
+      - text: >-
+          Put these streams together: the stimulus, the brain, the gaze, the body and the
+          actions, all from the same person.
+        anchors: [stimulus, brain, gaze, body, actions]
+      - text: And in a game, the actions change what comes next on the screen.
+        anchors: [change]
+      - text: That is what an omnimodal model of an individual brain is trained on.
+        anchors: [omnimodal]
+        pauseAfterMs: 600
+
+  algonauts:
+    title: Algonauts
+    picture: Two cards. Algonauts 2025 on the movies, Algonauts 2027 on the videogames.
+    target_s: 9
+    lines:
+      - text: The Algonauts challenge used the movies in 2025.
+        tts: The Algonauts challenge used the movies in twenty twenty-five.
+        anchors: ["2025"]
+      - text: Its 2027 edition moves to the videogames.
+        tts: Its twenty twenty-seven edition moves to the videogames.
+        anchors: ["2027"]
+        pauseAfterMs: 500
+
+  takeaway:
+    title: Takeaway
+    picture: One sentence and the address, cneuromod.ca.
+    target_s: 8
+    lines:
+      - text: The data are open for five of the six participants.
+        anchors: [open]
+      - text: Explore them at cneuromod.ca.
+        tts: Explore them at C NeuroMod dot C A.
+        anchors: [cneuromod.ca]
+        pauseAfterMs: 1000

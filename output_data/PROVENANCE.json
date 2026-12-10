@@ -1,0 +1,1256 @@
+{
+  "command": "/home/pbellec/git/cneuromod.video/.venv/bin/invoke run",
+  "environment": {
+    "lockfiles": {
+      "uv.lock": "ae66a842daa002557081b1a61c42c04cc56372b1ac7dedb06ebfef71fc06d893"
+    },
+    "packages": {
+      "airoh": "0.6.0",
+      "invoke": "3.0.3",
+      "playwright": "1.65.3",
+      "pyyaml": "6.0.4"
+    },
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.14.0"
+  },
+  "inputs": {
+    "assets": {
+      "friends_bundle": {
+        "commit": "c9ea2df14ab22eff965fb0ceaebbd2df02a41d5f",
+        "resolved_path": "/home/pbellec/git/friends.dash/output_data/bundle",
+        "sha256": null
+      },
+      "friends_stimuli": {
+        "commit": "4f2602503b4d666d8b3aecb1731b572c44f3e2c8",
+        "resolved_path": "/home/pbellec/git/cneuromod.all/friends/bids/stimuli",
+        "sha256": null
+      }
+    },
+    "manifest_file": "source_data/MANIFEST.json",
+    "manifest_sha256": "86c69b5220da7b8f5d04a8c607101ec6a6dd6cdadffb8056e8cd5957040318ab"
+  },
+  "outputs": {
+    "clips/friends_dashboard/00001.jpg": {
+      "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
+      "size_bytes": 180885
+    },
+    "clips/friends_dashboard/00002.jpg": {
+      "sha256": "a47fabbd78f58967cae5849e63f8761d429a3e8455ec4bc6da3ae4bc309d9ecc",
+      "size_bytes": 111574
+    },
+    "clips/friends_dashboard/00003.jpg": {
+      "sha256": "9e4e25ad859b1440576131fac79f9597944923191a0a4bdb86dd92cb8ba78c19",
+      "size_bytes": 109137
+    },
+    "clips/friends_dashboard/00004.jpg": {
+      "sha256": "638e4399940c750110f01edb66cfa9dfbaa1717500900553782a6489d8f0095d",
+      "size_bytes": 112515
+    },
+    "clips/friends_dashboard/00005.jpg": {
+      "sha256": "c500fea31b22c77e15c32a65ce1c7244d3ec215937f8bec699fe4a1be26b8be7",
+      "size_bytes": 169168
+    },
+    "clips/friends_dashboard/00006.jpg": {
+      "sha256": "da93c4176ae1cbef397b7e8b9b9fc72d7b965bb68277cfa374aa193460e841cf",
+      "size_bytes": 170767
+    },
+    "clips/friends_dashboard/00007.jpg": {
+      "sha256": "e90be9ff0a249a042a754f07dcac88405d727e57157defa04e67c86ad71932c7",
+      "size_bytes": 115279
+    },
+    "clips/friends_dashboard/00008.jpg": {
+      "sha256": "b2743f9cc902e984131484c234bfaadd0813d21406490141c58f3a1ef23e3fd0",
+      "size_bytes": 115621
+    },
+    "clips/friends_dashboard/00009.jpg": {
+      "sha256": "7afebeb7678ed20d2d7c1ef1ba65ad2d85772aa5a936ace84fb2da2ec5da6a86",
+      "size_bytes": 114847
+    },
+    "clips/friends_dashboard/00010.jpg": {
+      "sha256": "3e637fb55af14906b092810e054b9236262cfde7430913383a7947f3e3019c31",
+      "size_bytes": 156463
+    },
+    "clips/friends_dashboard/00011.jpg": {
+      "sha256": "b71f6b720165a47c73f58f921970a82ccb77c94f98466ad54f2fcdbb6a98c054",
+      "size_bytes": 153084
+    },
+    "clips/friends_dashboard/00012.jpg": {
+      "sha256": "aa09b6773c1cf65be35912da2d7174d6a485fbccbf61fad28a4cd739dca44bb2",
+      "size_bytes": 114831
+    },
+    "clips/friends_dashboard/00013.jpg": {
+      "sha256": "078a6e1426b5b229d7b36ca4a161e57f49b5b60e0b713c4751adbb7e031b2f36",
+      "size_bytes": 112798
+    },
+    "clips/friends_dashboard/00014.jpg": {
+      "sha256": "f4231a5473ee332345b9e3d46cacb71e951133c48029273c8505a2975408c9d0",
+      "size_bytes": 116785
+    },
+    "clips/friends_dashboard/00015.jpg": {
+      "sha256": "29bc4449e7b3c17f817f4e52c78a7337f26335dbeb7df0f6b53a9429f40c31ab",
+      "size_bytes": 151511
+    },
+    "clips/friends_dashboard/00016.jpg": {
+      "sha256": "73237dcaa1d3ebfe49ed40a0bb510f36d61a7df6fa204263e38688e4933f8846",
+      "size_bytes": 158994
+    },
+    "clips/friends_dashboard/00017.jpg": {
+      "sha256": "cefba78be71b277a6e371131e24240e18d6837916fdd7ca4a01755fb0ce89a74",
+      "size_bytes": 116847
+    },
+    "clips/friends_dashboard/00018.jpg": {
+      "sha256": "301b1726b5ca9e90f6eb57507a4048057350fbf8c447549a2a4d191f96f5bd3d",
+      "size_bytes": 117246
+    },
+    "clips/friends_dashboard/00019.jpg": {
+      "sha256": "2482f315a78e71ef7c9a50f16bd7c8f56bfe1cc89cb2ff0754ed1c4d01e25c1d",
+      "size_bytes": 115776
+    },
+    "clips/friends_dashboard/00020.jpg": {
+      "sha256": "179334f52e432cd08c96c1a1b432e4c58a9ba2ff5421ac56608aae49b3acc897",
+      "size_bytes": 161050
+    },
+    "clips/friends_dashboard/00021.jpg": {
+      "sha256": "344d7ed3a79c3bcde01648359e549c32ec49ff7ac3f20d78454755190fde4af8",
+      "size_bytes": 156187
+    },
+    "clips/friends_dashboard/00022.jpg": {
+      "sha256": "3bccf7d6980cd478286516b4a4e3b61573f1a4cd57d298f1246d1e7975798a73",
+      "size_bytes": 120051
+    },
+    "clips/friends_dashboard/00023.jpg": {
+      "sha256": "049caad5714e13b00fa049dc11d226e1c847d9383da1f28122c0545e28e3d173",
+      "size_bytes": 117442
+    },
+    "clips/friends_dashboard/00024.jpg": {
+      "sha256": "d8b49600c4dd193b233659c3ef4600635e89e126c446c2750bceaf99254f5401",
+      "size_bytes": 122487
+    },
+    "clips/friends_dashboard/00025.jpg": {
+      "sha256": "8a8e7b22bc76a46f351c9cc2e3d35f1306e785f985811354c960886b9c0dc319",
+      "size_bytes": 145954
+    },
+    "clips/friends_dashboard/00026.jpg": {
+      "sha256": "3ebe0d408c3f1a8b2404628c68f3bda963a68ec0fb829dee23ec9fa96b137e96",
+      "size_bytes": 147587
+    },
+    "clips/friends_dashboard/00027.jpg": {
+      "sha256": "bd8fb0c7b4703bf7720cbefcacb27834834a8fd6039fe5479cc4328aa26ed66a",
+      "size_bytes": 123251
+    },
+    "clips/friends_dashboard/00028.jpg": {
+      "sha256": "2870612459724b7a2ed5abec5ef02290fa6e963c24991d3f45047bac00178372",
+      "size_bytes": 125172
+    },
+    "clips/friends_dashboard/00029.jpg": {
+      "sha256": "b78281f5f64f7a75e6ca4756a7d90d5f40657b6ded566abb94e07cb37fcf6f46",
+      "size_bytes": 123636
+    },
+    "clips/friends_dashboard/00030.jpg": {
+      "sha256": "106b7c725d6d95018e99961acca9b6f0fb5fab4814fb1312ee8d90e6c0a4d32c",
+      "size_bytes": 148567
+    },
+    "clips/friends_dashboard/00031.jpg": {
+      "sha256": "bf8b02ed46b25de1dc5c1f14ec1d6f55eae897d0daf9434efec65a3865ecfc16",
+      "size_bytes": 147056
+    },
+    "clips/friends_dashboard/00032.jpg": {
+      "sha256": "161a2d2944e7439a9a658b0194130354220bbb4f3087edb77277d8899dd3cbea",
+      "size_bytes": 121831
+    },
+    "clips/friends_dashboard/00033.jpg": {
+      "sha256": "b307b959f8542ea83017c3d9d639b844150f46bd0836f9e374e42d6174d5563f",
+      "size_bytes": 119720
+    },
+    "clips/friends_dashboard/00034.jpg": {
+      "sha256": "7bc729f9357516ad394a3399aca6016454e40c02acec8d5501b5ce7915fd9eb6",
+      "size_bytes": 124230
+    },
+    "clips/friends_dashboard/00035.jpg": {
+      "sha256": "fe237a960d03e5f1d503cb9172405d8de1731d951f3fe62d1db20c311c1136c3",
+      "size_bytes": 150796
+    },
+    "clips/friends_dashboard/00036.jpg": {
+      "sha256": "1c3fd8230288f48669de8556b67b58d6d3d4ca2f5a045ec0db69fa0136751384",
+      "size_bytes": 155655
+    },
+    "clips/friends_dashboard/00037.jpg": {
+      "sha256": "99ecc162bef008e8757f9fc6c7fd860e6eb687331b096dd47efeccab5c1628e1",
+      "size_bytes": 124488
+    },
+    "clips/friends_dashboard/00038.jpg": {
+      "sha256": "f6cdeb943e331f19e8beed52c7adbe7fa4f614415a1e0908e6e3ae4497fb31de",
+      "size_bytes": 124935
+    },
+    "clips/friends_dashboard/00039.jpg": {
+      "sha256": "6ca61ba8b88fa555bec07f35f216b1e24e0e29a0a24c3243d896654c0112f51d",
+      "size_bytes": 125010
+    },
+    "clips/friends_dashboard/00040.jpg": {
+      "sha256": "7f05e4b7c5eb6e0134758fe8384c1873f14997ca7fe374533842fe6ba81f90cd",
+      "size_bytes": 166565
+    },
+    "clips/friends_dashboard/00041.jpg": {
+      "sha256": "eb8433cdffefb6465ad3662af2eb9d78d351b9fe6fd9ebc1031b2acd44135341",
+      "size_bytes": 171878
+    },
+    "clips/friends_dashboard/00042.jpg": {
+      "sha256": "7f4baabef1c8b9f6196f9d8c7994695999863c89033efbe486dd7785d7e8967a",
+      "size_bytes": 125403
+    },
+    "clips/friends_dashboard/00043.jpg": {
+      "sha256": "0518352046e6b0c6e1b3211da9f203d198c54fdcd49bedbbf90498383ab2b040",
+      "size_bytes": 124205
+    },
+    "clips/friends_dashboard/00044.jpg": {
+      "sha256": "fea072fdef74a4e0057d159c5c0af6e2cae91de684d5fd83c9f1f096defc66cd",
+      "size_bytes": 126269
+    },
+    "clips/friends_dashboard/00045.jpg": {
+      "sha256": "ae58362157b1e04c066d97c871da6cb963de0e2d099ae2d73e32b57813fbfbd2",
+      "size_bytes": 177076
+    },
+    "clips/friends_dashboard/00046.jpg": {
+      "sha256": "1ffad7f9833ae3b9b802c3d959e53061d576dc7644cdf723a09e59a593a5c333",
+      "size_bytes": 182149
+    },
+    "clips/friends_dashboard/00047.jpg": {
+      "sha256": "73a2417a346bb6aa85414e9b7b5b553318034f217d093140be67b92e931e7506",
+      "size_bytes": 125905
+    },
+    "clips/friends_dashboard/00048.jpg": {
+      "sha256": "50b943d654feae0a4ec775f6227d24fbf361c7b50104777cf8c8ac2d092a2828",
+      "size_bytes": 126816
+    },
+    "clips/friends_dashboard/00049.jpg": {
+      "sha256": "ff05888d6e6df38c7b8b611b50b7de8433354b0f44a822b9da6e67e2d62385d1",
+      "size_bytes": 123619
+    },
+    "clips/friends_dashboard/00050.jpg": {
+      "sha256": "65cc6c3e6469873246253b9a157abc3a01e109b0a8b8c743a1fe0f936e4fcd34",
+      "size_bytes": 178856
+    },
+    "clips/friends_dashboard/00051.jpg": {
+      "sha256": "62f9ac1a31c2277eb60a1cbb7112b0e8fc7f6b40e62b377b41d56b067b20a6d6",
+      "size_bytes": 174189
+    },
+    "clips/friends_dashboard/00052.jpg": {
+      "sha256": "7b8712af9cd86dd147dbe75618a8b1c72cea900b6a885cb359d51fd360057852",
+      "size_bytes": 127089
+    },
+    "clips/friends_dashboard/00053.jpg": {
+      "sha256": "b98a727e44d6d1f4f01ee28cdff244c14ea3cb87d3493aae0889361fe10f3241",
+      "size_bytes": 123798
+    },
+    "clips/friends_dashboard/00054.jpg": {
+      "sha256": "779f68a1d8fd55b04868d486a9d1708b9c0383f63171403748de5c654755df0a",
+      "size_bytes": 127492
+    },
+    "clips/friends_dashboard/00055.jpg": {
+      "sha256": "ce9b3f0f00ae2cb86799c34ad81076b0644005b0c6110810d402b521855981cb",
+      "size_bytes": 160706
+    },
+    "clips/friends_dashboard/00056.jpg": {
+      "sha256": "fcf264055f26e1d1b74f9e6270a8b0c5e240777ded4faa633f9f65a4c5db72b7",
+      "size_bytes": 159342
+    },
+    "clips/friends_dashboard/00057.jpg": {
+      "sha256": "5d6b55caac812039394d6f4a0c43c7f4c7b9e3e5e379cfb6d9192e738abf2e31",
+      "size_bytes": 120066
+    },
+    "clips/friends_dashboard/00058.jpg": {
+      "sha256": "828c49b613fde3d03ae016dee05e76307bc882e8e308d225aab76c75cc53d235",
+      "size_bytes": 123235
+    },
+    "clips/friends_dashboard/00059.jpg": {
+      "sha256": "28d1f9381f6b3536f2bb3026318cc3674b2155c6e76756c5f489c7d0fa71488c",
+      "size_bytes": 117611
+    },
+    "clips/friends_dashboard/00060.jpg": {
+      "sha256": "f8a169c29aac2a0a5be79374ec0755b7dab92fd5c0ece0bec67ac3ea144ef1f9",
+      "size_bytes": 153617
+    },
+    "clips/friends_dashboard/00061.jpg": {
+      "sha256": "41d1f5fd402617dd8e4a6b5bc9a1742279df083a58f4e2307982fd0c57facda1",
+      "size_bytes": 156530
+    },
+    "clips/friends_dashboard/00062.jpg": {
+      "sha256": "f78d6acb9b62a2e0141259dafd7eb1b8060c967b3eb7f39a02a9babd283885a9",
+      "size_bytes": 121273
+    },
+    "clips/friends_dashboard/00063.jpg": {
+      "sha256": "34b1f142927ff288ae7bc7b3033d5add82896cffe85bbedd96733eb6fc30955d",
+      "size_bytes": 115668
+    },
+    "clips/friends_dashboard/00064.jpg": {
+      "sha256": "9b4f4b611d79fb45f566d6a448d92ca887ab8e25ec0c75bcd2d0447dfb4a670f",
+      "size_bytes": 117403
+    },
+    "clips/friends_dashboard/00065.jpg": {
+      "sha256": "abbd0ffb46cc7be49145cb31f8cf6cd9e3491621f5fc3d25f0ce403dd589458b",
+      "size_bytes": 156771
+    },
+    "clips/friends_dashboard/00066.jpg": {
+      "sha256": "46a93259fc2f9e4717567f06b5e14ed307b7a3e43771256c97b43924c54b2753",
+      "size_bytes": 159898
+    },
+    "clips/friends_dashboard/00067.jpg": {
+      "sha256": "6683e1e6acc4e83ee553eb995ebb6389682119bc73b977f22ea2d7f4a8d42f03",
+      "size_bytes": 119678
+    },
+    "clips/friends_dashboard/00068.jpg": {
+      "sha256": "fc37c4cd07d324de2fd2c35b66ea46fea38ce9001c044f3725cb7009173fa458",
+      "size_bytes": 119919
+    },
+    "clips/friends_dashboard/00069.jpg": {
+      "sha256": "1f0f89152281c5856529f18710b6d57908c503583846f0ecf836712788de2c0a",
+      "size_bytes": 119503
+    },
+    "clips/friends_dashboard/00070.jpg": {
+      "sha256": "fdaff147abcea715c4d52b53848eb44b73ee0efda3032ea43e0db62f63b50844",
+      "size_bytes": 155978
+    },
+    "clips/friends_dashboard/00071.jpg": {
+      "sha256": "581c7a24e9dddaa66eaf1f35fc6f677fe3f9ff1d17ec8d2f74c5e8262eaa5e2b",
+      "size_bytes": 150255
+    },
+    "clips/friends_dashboard/00072.jpg": {
+      "sha256": "1557f6495fece67b8a2f0e5e0340051646467873347caa1546fc455452d29ccb",
+      "size_bytes": 114435
+    },
+    "clips/friends_dashboard/00073.jpg": {
+      "sha256": "8783ad17906a1620330b846688e9ce1be066be546726ade4032809dd0927a762",
+      "size_bytes": 111283
+    },
+    "clips/friends_dashboard/00074.jpg": {
+      "sha256": "714a44862a78a2fd1a939bd43a4263c6d62ec7461c61ede98429a066d499a45d",
+      "size_bytes": 113708
+    },
+    "clips/friends_dashboard/00075.jpg": {
+      "sha256": "525b0cdb121c472205f07095bedb15c17497abf78d077f4c7adeba6a179499ce",
+      "size_bytes": 131751
+    },
+    "clips/friends_dashboard/00076.jpg": {
+      "sha256": "bee043d35ba742159793f12c3030630980b24e292493b7321fb637e5b70d155e",
+      "size_bytes": 131541
+    },
+    "clips/friends_dashboard/00077.jpg": {
+      "sha256": "db01299a921888a797487ba6828b7da752e3cde7bb5a0cf11b4f898715168b2e",
+      "size_bytes": 108000
+    },
+    "clips/friends_dashboard/00078.jpg": {
+      "sha256": "2e7e9ffe16efd68f7b8e85bb2b0900d11afc88dc423e112bf8badf7d0d93c8bd",
+      "size_bytes": 107075
+    },
+    "clips/friends_dashboard/00079.jpg": {
+      "sha256": "022a9ac8ea588b06cfb386f8c62c204915f831f1d7d6aa0b15f8476b6061137f",
+      "size_bytes": 106833
+    },
+    "clips/friends_dashboard/00080.jpg": {
+      "sha256": "c1c3dd08c4ecddcb498d346fa4d9591be8e06bbf12302a6be0150ec39528e93e",
+      "size_bytes": 129391
+    },
+    "clips/friends_dashboard/00081.jpg": {
+      "sha256": "c285d839c1e57b254ca702117955681145b9163f0cc2bc94f3faa382cb8160a7",
+      "size_bytes": 131454
+    },
+    "clips/friends_dashboard/00082.jpg": {
+      "sha256": "51b010e361882547d61ab294c5175e7485c24a2c3cef7d2d9adbaaee3ad06dd6",
+      "size_bytes": 110798
+    },
+    "clips/friends_dashboard/00083.jpg": {
+      "sha256": "436b6eb02dc669d0d5d929c52400d91e2b1d3a93e34f1ba0375d583e22590838",
+      "size_bytes": 108202
+    },
+    "clips/friends_dashboard/00084.jpg": {
+      "sha256": "70b4f1119e47684eb9481a429925d7dd365c4e68f92de21415dda0be15125308",
+      "size_bytes": 110840
+    },
+    "clips/friends_dashboard/00085.jpg": {
+      "sha256": "fa66ce9c38f2e692df5b57406be0343a1fd336564c515f2201123418b4bc294d",
+      "size_bytes": 138879
+    },
+    "clips/friends_dashboard/00086.jpg": {
+      "sha256": "8a2ef297ddf20c83ab3c260a5cf401fec7cd6f0beb7564277b746cb31af3be80",
+      "size_bytes": 137754
+    },
+    "clips/friends_dashboard/00087.jpg": {
+      "sha256": "646c8c32bc2dab0fb38e5a2776aa7e21ac41da3c71df91b71851500f7204c827",
+      "size_bytes": 115201
+    },
+    "clips/friends_dashboard/00088.jpg": {
+      "sha256": "6562d23a91c329a8fc9b48ba06861dd7b58d4a713eff996b8b78db5e11b17e50",
+      "size_bytes": 116117
+    },
+    "clips/friends_dashboard/00089.jpg": {
+      "sha256": "eb3eef94ca677f56a506f4c4dc99ff920e31d2c33743aeaa4da266bf3141b8c5",
+      "size_bytes": 116335
+    },
+    "clips/friends_dashboard/00090.jpg": {
+      "sha256": "511464346afa6c15023a3cc91864cb1e575dbba3fa231eea5836dcc15ac30314",
+      "size_bytes": 140114
+    },
+    "clips/friends_dashboard/00091.jpg": {
+      "sha256": "6180c4555c7e0a38dcc3f920b809b20f0b99c3dccbda365e1fc44f0005ddd46b",
+      "size_bytes": 143888
+    },
+    "clips/friends_dashboard/00092.jpg": {
+      "sha256": "c9cc0dcb62b907a77e684158bc6509beca367ff96572bc0c076618df2e43bb64",
+      "size_bytes": 116985
+    },
+    "clips/friends_dashboard/00093.jpg": {
+      "sha256": "d9508c4188884be88decc260e84745f2769eb6bd540b1dd44804912ceb519f67",
+      "size_bytes": 115254
+    },
+    "clips/friends_dashboard/00094.jpg": {
+      "sha256": "757b66e41a0398047955911752f8cdfb6db9c9968f2dfed9cf46b16ea7a218cf",
+      "size_bytes": 117030
+    },
+    "clips/friends_dashboard/00095.jpg": {
+      "sha256": "a94cd5128808191d6693c7a98c17ce2c51d089835f401ba3c7c5024bc201eb17",
+      "size_bytes": 149869
+    },
+    "clips/friends_dashboard/00096.jpg": {
+      "sha256": "a742167ad54af1b95027ca673fd365bbcbeb8e565aee85c01d28b76c91db7e9b",
+      "size_bytes": 155524
+    },
+    "clips/friends_dashboard/00097.jpg": {
+      "sha256": "cecfff243fe0a3b6f36335eae22204466c63bc934230f5890ca458b45926e701",
+      "size_bytes": 119343
+    },
+    "clips/friends_dashboard/00098.jpg": {
+      "sha256": "44e9875ee7358db8f03fc2777c1897a88ab1a489e65406db6bfd95837f485139",
+      "size_bytes": 117057
+    },
+    "clips/friends_dashboard/00099.jpg": {
+      "sha256": "f3ed5fa823082e6543befb443ebf2ef8ee3ed76d8c89d65016f76aa508ddfd99",
+      "size_bytes": 116906
+    },
+    "clips/friends_dashboard/00100.jpg": {
+      "sha256": "a74cc94932048d20a4a8100c479f2cb32f9186b7421e94fc20d1c97a68045a8b",
+      "size_bytes": 150575
+    },
+    "clips/friends_dashboard/00101.jpg": {
+      "sha256": "aa87f46473add67dd83962f5e79deda2f43773fac8a46b263b16884614fe0ecf",
+      "size_bytes": 144347
+    },
+    "clips/friends_dashboard/00102.jpg": {
+      "sha256": "7a5cdb2a2daf5d14ba2b5f2402f689a279f5e7d9ff00b87cdacdcf459ed2fff1",
+      "size_bytes": 116251
+    },
+    "clips/friends_dashboard/00103.jpg": {
+      "sha256": "369c04a3614c6543fbde7b565cd3f0c5dd29db69ff14deced54935a73e474429",
+      "size_bytes": 115764
+    },
+    "clips/friends_dashboard/00104.jpg": {
+      "sha256": "3367b7702492be28dc3ff14cb10223df3457ec4eb7fc496928cef55f99aa87ad",
+      "size_bytes": 117346
+    },
+    "clips/friends_dashboard/00105.jpg": {
+      "sha256": "d1661afeac41f70b1474d67d5e7add955e515391312cca48303230a0e1b44b39",
+      "size_bytes": 138131
+    },
+    "clips/friends_dashboard/00106.jpg": {
+      "sha256": "9d4d9282472a4e184238ae314b05e10130dfda9024d277ff28da41de588f855e",
+      "size_bytes": 138783
+    },
+    "clips/friends_dashboard/00107.jpg": {
+      "sha256": "845b26d523909f0665b1f6a4c7be0c5adb4df3a195893358b62e1989d6252c12",
+      "size_bytes": 118881
+    },
+    "clips/friends_dashboard/00108.jpg": {
+      "sha256": "3ec5643912aa0a0208d4d1ec80fc68794dfb91235a69d44dccc9345e3744bd40",
+      "size_bytes": 118980
+    },
+    "clips/friends_dashboard/00109.jpg": {
+      "sha256": "0196ba16bee29a5014891ed2aed229b38536993b9417de81a3c2f41430a16071",
+      "size_bytes": 117426
+    },
+    "clips/friends_dashboard/00110.jpg": {
+      "sha256": "74e2a114f4c0b5a2e2c2a760622063b344810cd538712ed2ce5a8ba2f9d93127",
+      "size_bytes": 139886
+    },
+    "clips/friends_dashboard/00111.jpg": {
+      "sha256": "c19581f28215310e38ee6de09795806ff1fa850d580b513675bdc163506b3920",
+      "size_bytes": 140699
+    },
+    "clips/friends_dashboard/00112.jpg": {
+      "sha256": "7980691103708effc7cfe94c6de7376d2be7370cd05598840d031001821abc4c",
+      "size_bytes": 118825
+    },
+    "clips/friends_dashboard/00113.jpg": {
+      "sha256": "672fb1350a01216813834789a381f44f39796fe229da791f088d4cce56e8d2fd",
+      "size_bytes": 116876
+    },
+    "clips/friends_dashboard/00114.jpg": {
+      "sha256": "1b78be4d86ae789aee3c3d85a387229a4b240747741ac0ae694b945fcaac7e62",
+      "size_bytes": 119256
+    },
+    "clips/friends_dashboard/00115.jpg": {
+      "sha256": "0ab33e1ffe9041db1b577cd2436179611a9d9afd952518aca64c02d58e8ec989",
+      "size_bytes": 141729
+    },
+    "clips/friends_dashboard/00116.jpg": {
+      "sha256": "015194d14e62ddbfbe486157051d71c18bf1ab49ef38e63874039dcd0d318739",
+      "size_bytes": 142063
+    },
+    "clips/friends_dashboard/00117.jpg": {
+      "sha256": "17a781a4b5b41af011191af201e3ddaa13f4c710d7e7bc6a53ffbef01d92758f",
+      "size_bytes": 120828
+    },
+    "clips/friends_dashboard/00118.jpg": {
+      "sha256": "47245d33c67d78efc5da2a8b7fcfe37f135cea9f6405c88c4a575986e732ed46",
+      "size_bytes": 121538
+    },
+    "clips/friends_dashboard/00119.jpg": {
+      "sha256": "06db636329e5f3f5b1ca33520c25b5fea7ae389483646b25d4837d3619f36e75",
+      "size_bytes": 119051
+    },
+    "clips/friends_dashboard/00120.jpg": {
+      "sha256": "f7cc6af72f222cef6505d2795a041a72b29e5181bc5c9626f7bf7b1f6cdbad19",
+      "size_bytes": 134852
+    },
+    "clips/friends_dashboard/00121.jpg": {
+      "sha256": "fb6b14bf53b8f8e4e60db5d7dcc8ea5ddce458d414e56fdf1e5022d810c7a751",
+      "size_bytes": 133774
+    },
+    "clips/friends_dashboard/00122.jpg": {
+      "sha256": "7a30f9a7cdec8743ef418106585a15453f5179684c3eaa2b44b3d7971ee606bc",
+      "size_bytes": 120041
+    },
+    "clips/friends_dashboard/00123.jpg": {
+      "sha256": "8be97d4ee9c5321f463a1421a7dd36d4912f8bde5a0eb1957e470e1099e55aca",
+      "size_bytes": 115217
+    },
+    "clips/friends_dashboard/00124.jpg": {
+      "sha256": "3cc355bf91c3278f5b0d27745db25272673ac89e6d12acd8ae6679bb11a9b52b",
+      "size_bytes": 115500
+    },
+    "clips/friends_dashboard/00125.jpg": {
+      "sha256": "209381148dd6798a897f35309488688b6e3f2c4299e24e98152396f165c74ecf",
+      "size_bytes": 131221
+    },
+    "clips/friends_dashboard/00126.jpg": {
+      "sha256": "08d45e6aaed171a43e2471a1b54944a727e0dd6fd8077eb4c7ac96459377fa1a",
+      "size_bytes": 133008
+    },
+    "clips/friends_dashboard/00127.jpg": {
+      "sha256": "0848956466f8ddccd4562ae1aa888f9f7e4d96c30ffc588876e56b23d1db268e",
+      "size_bytes": 115782
+    },
+    "clips/friends_dashboard/00128.jpg": {
+      "sha256": "24dd53a15cc20fd9c755774c965b5f453f64e464c38a168780087b425b59600a",
+      "size_bytes": 112040
+    },
+    "clips/friends_dashboard/00129.jpg": {
+      "sha256": "50523480347b29c5f1a758fbf3761d5dd964eceb97d2e91405f09eaedb38b57f",
+      "size_bytes": 112171
+    },
+    "clips/friends_dashboard/00130.jpg": {
+      "sha256": "b26acbab22ee44bc5b5fbe2e273ceaf462252a62c33b3034428c157e0c29aca9",
+      "size_bytes": 154443
+    },
+    "clips/friends_dashboard/00131.jpg": {
+      "sha256": "e8faa2eb98eb0a57d9a6fa1fd7b454e3889fb66530941383a7f22e40488243fe",
+      "size_bytes": 128360
+    },
+    "clips/friends_dashboard/00132.jpg": {
+      "sha256": "f00a4e4678f904340993915679ed22a4b2e29bc500ed700a3f9308abc33a6812",
+      "size_bytes": 124501
+    },
+    "clips/friends_dashboard/00133.jpg": {
+      "sha256": "4748593370e83370849953458c6662d766029a096bc8728eede94073e057b114",
+      "size_bytes": 122546
+    },
+    "clips/friends_dashboard/00134.jpg": {
+      "sha256": "de597a3f1423a8817599b8d5cbf96522e58bcd7bdb78a9c4fb33c5e92ea0c9ea",
+      "size_bytes": 139837
+    },
+    "clips/friends_dashboard/00135.jpg": {
+      "sha256": "33006eab59c227f0428a2909cd11add583454f9d7eabb409bca03af73e759d09",
+      "size_bytes": 133150
+    },
+    "clips/friends_dashboard/00136.jpg": {
+      "sha256": "3d49b1e6baebc20f8c452015792ac2c037f4a83d473242e5509d548b8f5684f6",
+      "size_bytes": 117385
+    },
+    "clips/friends_dashboard/00137.jpg": {
+      "sha256": "5a32e8b22716c21922c34309afb2c6d6fa7a8d81f333eeac07f9e650ff46e8e7",
+      "size_bytes": 114415
+    },
+    "clips/friends_dashboard/00138.jpg": {
+      "sha256": "93c5d101547d39ef3b510de01a94db86172a7b2d7f24a2fd87cfddec8571ae09",
+      "size_bytes": 117710
+    },
+    "clips/friends_dashboard/00139.jpg": {
+      "sha256": "239ab86b1ede650048d5de59ccaafc68c22fdee1f06f610474bd038cef9cba50",
+      "size_bytes": 120451
+    },
+    "clips/friends_dashboard/00140.jpg": {
+      "sha256": "178da4571c54605173a761c1e6307b1e8250079fc0574b2e04385ae82b537e03",
+      "size_bytes": 127170
+    },
+    "clips/friends_dashboard/00141.jpg": {
+      "sha256": "4d586777f8da7296315314f867b3477a31b2e96b2b554d5ba446690fd5ddcecd",
+      "size_bytes": 115204
+    },
+    "clips/friends_dashboard/00142.jpg": {
+      "sha256": "1bc4af07750cc9c959f638542e56e5aeb2df82da250dc020a51beec5c57960b9",
+      "size_bytes": 116270
+    },
+    "clips/friends_dashboard/00143.jpg": {
+      "sha256": "00eb43c209d54650bea19457a033385d8a945579307f497c30d7457bc9232b8e",
+      "size_bytes": 113646
+    },
+    "clips/friends_dashboard/00144.jpg": {
+      "sha256": "f229bdf31344033f10d4b86cad915b4676b519bb5209e8acb43e01eea435d20b",
+      "size_bytes": 131896
+    },
+    "clips/friends_dashboard/00145.jpg": {
+      "sha256": "3c1c5ab6bbc08e633913a18e8a3de470e0e1c1b504ddd39d19748a6db9fcf282",
+      "size_bytes": 133119
+    },
+    "clips/friends_dashboard/00146.jpg": {
+      "sha256": "a26a45286569012abed0ed39610a0de9a3890bc31d2e8f18ca719e15147d80f6",
+      "size_bytes": 112753
+    },
+    "clips/friends_dashboard/00147.jpg": {
+      "sha256": "5e05c09d706f71052f1231cadcaeef1cb4e9df84aaaa62fb626c1fed97d664ed",
+      "size_bytes": 110016
+    },
+    "clips/friends_dashboard/00148.jpg": {
+      "sha256": "da9dc9a2d9f83c8c414e87da7ea370730111ad68647f4db85f4fc7be17cdf646",
+      "size_bytes": 112666
+    },
+    "clips/friends_dashboard/00149.jpg": {
+      "sha256": "d3a5fbf921b78b69cb75e7cdf7ce41041c96d469fe449099873bca6fd6cfcd13",
+      "size_bytes": 135927
+    },
+    "clips/friends_dashboard/00150.jpg": {
+      "sha256": "f5a153bbeeb2aa58c529db05f7ec6798acf339f4197dcf8766a74f76bd729f2d",
+      "size_bytes": 139748
+    },
+    "clips/friends_dashboard/00151.jpg": {
+      "sha256": "72d3b0bb8463678b333eb436d19a8fde6f2a4f34047e7a8da05906a0e0e572c0",
+      "size_bytes": 114191
+    },
+    "clips/friends_dashboard/00152.jpg": {
+      "sha256": "ab632e7128395d1e05ef47734bcef8f72057948971d7445863f824b2f3087df1",
+      "size_bytes": 112269
+    },
+    "clips/friends_dashboard/00153.jpg": {
+      "sha256": "5b931dcc30d5381260befccce25d62bb6e4f3c559689b4eadf32f281e4e0bfa5",
+      "size_bytes": 110788
+    },
+    "clips/friends_dashboard/00154.jpg": {
+      "sha256": "14dbb2fe573e342d6654353a09c0ca573b5b2ac742e0ebafacb38de3931c166f",
+      "size_bytes": 136398
+    },
+    "clips/friends_dashboard/00155.jpg": {
+      "sha256": "8f9459702eaa496b31f7dc0f4d7298ae6d6dcff49759f2083df9e88fc18f6e21",
+      "size_bytes": 135003
+    },
+    "clips/friends_dashboard/00156.jpg": {
+      "sha256": "b5879fee2abdab1210bae12af6e74aa268ac59a6e5c39fb084bba37c57dda5ce",
+      "size_bytes": 109506
+    },
+    "clips/friends_dashboard/00157.jpg": {
+      "sha256": "d18a5fed5d0d67cb07df1b7126432223c47cc0e8c7a21ce8f3ce65b59ec12d81",
+      "size_bytes": 108019
+    },
+    "clips/friends_dashboard/00158.jpg": {
+      "sha256": "1c908dc269d770e5c73a184199fc9630e6502ea36b2d2754af8332b38779452f",
+      "size_bytes": 109228
+    },
+    "clips/friends_dashboard/00159.jpg": {
+      "sha256": "1aecf8e8c61f6818ab5dd57747f0c139af52eccf7a765d28e7f7e36f804207cb",
+      "size_bytes": 129543
+    },
+    "clips/friends_dashboard/00160.jpg": {
+      "sha256": "32e291fbcf92ba14b09363f1a09365fdf2c81b320dc8134d92f1a62eace061a6",
+      "size_bytes": 133952
+    },
+    "clips/friends_dashboard/00161.jpg": {
+      "sha256": "e9a9e1bdf0832ab64d4acb94a505cdbb82d5b24206491fe37ca01c3dc8eb04c1",
+      "size_bytes": 109940
+    },
+    "clips/friends_dashboard/00162.jpg": {
+      "sha256": "1b5f41d304398633f34555597b356ba44731542d6ccdee43cfb94193aefbc234",
+      "size_bytes": 108661
+    },
+    "clips/friends_dashboard/00163.jpg": {
+      "sha256": "435a3d26b10496f08ecbcf1a37545cb843e876550574b5bb0e104c6237485ed4",
+      "size_bytes": 108125
+    },
+    "clips/friends_dashboard/00164.jpg": {
+      "sha256": "4a4d8f22b6526dbc363fbd551b56fb362257626c9d0102be557da9b60c70edd4",
+      "size_bytes": 136895
+    },
+    "clips/friends_dashboard/00165.jpg": {
+      "sha256": "edabbbf4677090b094b4c93f2924686a6d58a7004b1c7293e6fc93174edab41d",
+      "size_bytes": 138332
+    },
+    "clips/friends_dashboard/00166.jpg": {
+      "sha256": "9b3fe0408e3734be2b3de06829f8516dba36a0de9616f7b9414d33e152a71a22",
+      "size_bytes": 107839
+    },
+    "clips/friends_dashboard/00167.jpg": {
+      "sha256": "b609767552c848b86a540adea5d57364885e8f66907440950dcc41f273265f59",
+      "size_bytes": 105997
+    },
+    "clips/friends_dashboard/00168.jpg": {
+      "sha256": "32057521dcad4179945803a3122a22939e55bfe36f856a96eac84f96f444da34",
+      "size_bytes": 109478
+    },
+    "clips/friends_dashboard/00169.jpg": {
+      "sha256": "909b527c0f254ea29596f5278de6a82ed7fda8c67e7bbc2fa6c17948d8c9107f",
+      "size_bytes": 137343
+    },
+    "clips/friends_dashboard/00170.jpg": {
+      "sha256": "7150cd4ff0e1bb25b19d402f18318f55e6d11284fccd6cf3780cfa0803e5664e",
+      "size_bytes": 144241
+    },
+    "clips/friends_dashboard/00171.jpg": {
+      "sha256": "aba0f1e73601868ed4ced142fecd28cbd7dd47398b473ea7594bf469219ad61c",
+      "size_bytes": 112914
+    },
+    "clips/friends_dashboard/00172.jpg": {
+      "sha256": "4bb2795e3eb430e347591b5ba6e483930d99ac56c7414763067171f532e5a0b4",
+      "size_bytes": 114720
+    },
+    "clips/friends_dashboard/00173.jpg": {
+      "sha256": "f34e0b4a83bd2cb77d6bd32da6d0347d044d6c70bc96bf015fa5a84060d25e77",
+      "size_bytes": 114524
+    },
+    "clips/friends_dashboard/00174.jpg": {
+      "sha256": "573f32c3d2353084ddafb0935582323c25ae354c43cdafde78d17d62f4bbfe15",
+      "size_bytes": 136065
+    },
+    "clips/friends_dashboard/00175.jpg": {
+      "sha256": "2051eb58a0d721d20af1975e87987c7a88bc48f3fdb813e92174907ce679059e",
+      "size_bytes": 129048
+    },
+    "clips/friends_dashboard/00176.jpg": {
+      "sha256": "9550c62849a539843d4079f54df0a688b68e9a360ec62dbeebdaa7c99caedacb",
+      "size_bytes": 112962
+    },
+    "clips/friends_dashboard/00177.jpg": {
+      "sha256": "6bb48273baa0433d6e85801ecbe706e5d862de28eee40f15339b41b49c52799a",
+      "size_bytes": 111386
+    },
+    "clips/friends_dashboard/00178.jpg": {
+      "sha256": "65f887dd5d6dc1c49ffae4a0fb2c75cfb24224d486f94c9c8f98ef53ac5a5caa",
+      "size_bytes": 115553
+    },
+    "clips/friends_dashboard/00179.jpg": {
+      "sha256": "51d0b36902f22b81e03167cde7f808e91dd5d91e888efb9ae7d6ee2daeae63b7",
+      "size_bytes": 119182
+    },
+    "clips/friends_dashboard/00180.jpg": {
+      "sha256": "f35cd34a200b7cf7a0e48e092f5b2535aa0fa237569a1ab0dcf63e7c54641c7a",
+      "size_bytes": 116625
+    },
+    "clips/friends_dashboard/00181.jpg": {
+      "sha256": "1b7f4746b726047a81ae6cda5305a263bc05477a6be221fcceb582370042d67c",
+      "size_bytes": 111192
+    },
+    "clips/friends_dashboard/00182.jpg": {
+      "sha256": "f936b7efa88d6968953a17201f23434ec9d845945c1cda5d59117df9fc79fb4d",
+      "size_bytes": 112621
+    },
+    "clips/friends_dashboard/00183.jpg": {
+      "sha256": "afdea6411ba701cd19436814e0c08ca9c82eac9a8d93a11043b3df7b5dc9b066",
+      "size_bytes": 109514
+    },
+    "clips/friends_dashboard/00184.jpg": {
+      "sha256": "f2e271ff06998bfaa737189ef27d912f50ad0e7f9cff51b82a399ac091aca3a5",
+      "size_bytes": 121131
+    },
+    "clips/friends_dashboard/00185.jpg": {
+      "sha256": "70079f4514cd9ac9a41c5d5f672d8adf361bb832b963d943d323beadfa2ca1aa",
+      "size_bytes": 127519
+    },
+    "clips/friends_dashboard/00186.jpg": {
+      "sha256": "b702e217dbbfa53f187579072eff23c0d2c568e14c3e158c0e47cca17672f029",
+      "size_bytes": 109476
+    },
+    "clips/friends_dashboard/00187.jpg": {
+      "sha256": "49e74d701ceb4fa0448f7ebfa8d01767b3139500067f9c12268d855029684703",
+      "size_bytes": 107181
+    },
+    "clips/friends_dashboard/00188.jpg": {
+      "sha256": "21d8925ec78ff36d3a5a3d11b7f27acfd047de0c415ba57792dff943921c6185",
+      "size_bytes": 108474
+    },
+    "clips/friends_dashboard/00189.jpg": {
+      "sha256": "60a6c0aeb6183c7250e769772feeec104f64ba6992b617071b6442543fdf61f3",
+      "size_bytes": 135635
+    },
+    "clips/friends_dashboard/00190.jpg": {
+      "sha256": "8d8e1ae5389c0a5d6300a8df14345eb1430e10f6c557e81d8657aba774d2d5e7",
+      "size_bytes": 133843
+    },
+    "clips/friends_dashboard/00191.jpg": {
+      "sha256": "2bb4fc4b2698590d018d6784f47c3e01c760490790112f880ae74fd63ef184e7",
+      "size_bytes": 108085
+    },
+    "clips/friends_dashboard/00192.jpg": {
+      "sha256": "bc453d74f4c3431003f33b850e30140280f216f69d18ad47e0372b1aac047371",
+      "size_bytes": 107702
+    },
+    "clips/friends_dashboard/00193.jpg": {
+      "sha256": "f1f2ab292e1d043a996372c5754126de3a98e57bee83116775845f01da000f2b",
+      "size_bytes": 108521
+    },
+    "clips/friends_dashboard/00194.jpg": {
+      "sha256": "c70e6dafb0b06760d2052340b97481491657708a706cc4c9d882939f99f2f500",
+      "size_bytes": 127937
+    },
+    "clips/friends_dashboard/00195.jpg": {
+      "sha256": "ad7211ff64c6899cd364de9952a2e2b773d5035aa3c5e647e570563e1e30728f",
+      "size_bytes": 123474
+    },
+    "clips/friends_dashboard/00196.jpg": {
+      "sha256": "cd198591ecb123ae94e0ed638433a50bb043d5c2116bed6c440f52bf925c18fa",
+      "size_bytes": 106420
+    },
+    "clips/friends_dashboard/00197.jpg": {
+      "sha256": "6fe09a31c1338548cd2152518adf8e45f155d611c5af966cdfb2b479de68e277",
+      "size_bytes": 103716
+    },
+    "clips/friends_dashboard/00198.jpg": {
+      "sha256": "239edb6892a772c6c0503098359b59876ec889e38ce615b95bcc76b56f0d0acd",
+      "size_bytes": 104060
+    },
+    "clips/friends_dashboard/00199.jpg": {
+      "sha256": "397f665c917c1318f5f6aa69954e0853f6ed45fc1c04dcf5c5bcffe6c1a8ce18",
+      "size_bytes": 119818
+    },
+    "clips/friends_dashboard/00200.jpg": {
+      "sha256": "6613e4e735997f44e36ef89b01e40dac188988acbd3dcfb03e48b05a1fd24cc0",
+      "size_bytes": 123495
+    },
+    "clips/friends_dashboard/00201.jpg": {
+      "sha256": "8e6e1fc3acc4a2f3bbec85df61604c99c5bd1b3dc4afeab4b7c4964d148971b9",
+      "size_bytes": 106010
+    },
+    "clips/friends_dashboard/00202.jpg": {
+      "sha256": "9e881c615567f2f2772db566e67f7115e6976ca7aefc4173b9b568977bcd800f",
+      "size_bytes": 106695
+    },
+    "clips/friends_dashboard/00203.jpg": {
+      "sha256": "a7a70686ea3fee6d23b9277ed677051810bad384a414d442d6e03629f806cec2",
+      "size_bytes": 106400
+    },
+    "clips/friends_dashboard/00204.jpg": {
+      "sha256": "8ee11edc2a14874f3b01ce919702a483e4c3fe330dd074f28cdca32d6624e34e",
+      "size_bytes": 119179
+    },
+    "clips/friends_dashboard/00205.jpg": {
+      "sha256": "89ea1f89903abf594f95d9a60f092b0a52c39116115f5ad5c51bedd9e0f55e2b",
+      "size_bytes": 120354
+    },
+    "clips/friends_dashboard/00206.jpg": {
+      "sha256": "2de25a66d6f5d4004c4f5a90ec8c6d9be1d0caf01c948ededd4cb8068ede83b8",
+      "size_bytes": 106701
+    },
+    "clips/friends_dashboard/00207.jpg": {
+      "sha256": "8d531f39bdc1984b2a011ec13cbea23d5a7b83994bcfe06e99456aab890e191e",
+      "size_bytes": 104664
+    },
+    "clips/friends_dashboard/00208.jpg": {
+      "sha256": "a36b644a39b4ffc6928caec4173767f85c6e84f3f63254410fed9a3c0dd36ad9",
+      "size_bytes": 107018
+    },
+    "clips/friends_dashboard/00209.jpg": {
+      "sha256": "4948eb25c3492176dea5e33600902a6454c8169d75392d32cfef633475df4e82",
+      "size_bytes": 123969
+    },
+    "clips/friends_dashboard/00210.jpg": {
+      "sha256": "4f9afc26b49138d2e51c17ccb0acdd61655cb508fee3d4e5ba00b35b77a1413f",
+      "size_bytes": 125963
+    },
+    "clips/friends_dashboard/00211.jpg": {
+      "sha256": "8980d2695d82b9fdc9a74668461f98e5b5394a1b3212b47331b72aabff3a1b79",
+      "size_bytes": 107433
+    },
+    "clips/friends_dashboard/00212.jpg": {
+      "sha256": "ea4bdcf33e22d880b4c6b8dc163277776810eec5440ce3ce455c10a10476f71d",
+      "size_bytes": 107410
+    },
+    "clips/friends_dashboard/00213.jpg": {
+      "sha256": "11e5036abbe27e8275257932f709e65036af1bbe27f5ab760f6984c3c59dd03a",
+      "size_bytes": 105980
+    },
+    "clips/friends_dashboard/00214.jpg": {
+      "sha256": "48e6321b1de29c2613e46d86fb3a12e7c6c282f3ecfece010c19c87a5a879260",
+      "size_bytes": 131145
+    },
+    "clips/friends_dashboard/00215.jpg": {
+      "sha256": "1d56099146e1de489464303cd7c491e1b32527cfd43fabc03f03c59bdcd39fc8",
+      "size_bytes": 133264
+    },
+    "clips/friends_dashboard/00216.jpg": {
+      "sha256": "133276041393bf9e3c31c1c4a840fd24481a65eee145231277ca7901d82182c9",
+      "size_bytes": 104743
+    },
+    "clips/friends_dashboard/00217.jpg": {
+      "sha256": "c8d618f3f0685ff56e309a007962a30f72861cbc72b540ff8087cdc2ffe3f724",
+      "size_bytes": 102382
+    },
+    "clips/friends_dashboard/00218.jpg": {
+      "sha256": "89e1960542aad3d4d252c649b6dd5820279b6e87ab47f81b6444b781b8b70dc0",
+      "size_bytes": 101754
+    },
+    "clips/friends_dashboard/00219.jpg": {
+      "sha256": "08e73a196fb70150ee25456095582bcacd4e2e1e920f984a528db85c030222da",
+      "size_bytes": 133277
+    },
+    "clips/friends_dashboard/00220.jpg": {
+      "sha256": "7ed49845fc8edc86e650d0cb76b54e82afb2b28049c170897444d561158bc483",
+      "size_bytes": 131048
+    },
+    "clips/friends_dashboard/00221.jpg": {
+      "sha256": "15799d6aa3880f7beaf4d72f5f9d61dbf8476fd48389002728b25d4ae460febe",
+      "size_bytes": 104464
+    },
+    "clips/friends_dashboard/00222.jpg": {
+      "sha256": "f7406e5c421df684b4753c7d3dfd1971ac3fcc144758c85632366cf2139dc0e9",
+      "size_bytes": 102997
+    },
+    "clips/friends_dashboard/00223.jpg": {
+      "sha256": "81c21cbc34c67ea613d3ebdf4b79be9afef81c01c81de95dbfb438fff02b354e",
+      "size_bytes": 104920
+    },
+    "clips/friends_dashboard/00224.jpg": {
+      "sha256": "4db87f28b7e21edadb97f33ae730666991a7c2dfadd5a927aa9c32331d581011",
+      "size_bytes": 132928
+    },
+    "clips/friends_dashboard/00225.jpg": {
+      "sha256": "20feafe5482526203b2487c188fe2293a50c0510ae39052cf6316e7569b796b0",
+      "size_bytes": 130500
+    },
+    "clips/friends_dashboard/00226.jpg": {
+      "sha256": "b1524c0e2563b138a14d728cdc0b3fc96faf0f7d71759820686d50b232b23713",
+      "size_bytes": 102148
+    },
+    "clips/friends_dashboard/00227.jpg": {
+      "sha256": "9fc21cbd886a57d6a9f6b01b0f0083ae8a95703a2aed3459f6bf8caa43af5568",
+      "size_bytes": 101446
+    },
+    "clips/friends_dashboard/00228.jpg": {
+      "sha256": "e560a71564aecdb3106adb7a8e744d76dd271ccddea9e648914b0deee0cc375d",
+      "size_bytes": 104030
+    },
+    "clips/friends_dashboard/00229.jpg": {
+      "sha256": "2f6e316f90a82ad0ae3d01000e78b79af6d47ced5aee9b117564ef795ea5c210",
+      "size_bytes": 125021
+    },
+    "clips/friends_dashboard/00230.jpg": {
+      "sha256": "5d978b3c6bc01837a0398d0bbfdec3ea94a91d4853af5266d948b966c5037941",
+      "size_bytes": 126510
+    },
+    "clips/friends_dashboard/00231.jpg": {
+      "sha256": "85fd571010ee4a7009bb0b53e787370cb4df214fba62db792f411de25bac4ab3",
+      "size_bytes": 108125
+    },
+    "clips/friends_dashboard/00232.jpg": {
+      "sha256": "d7ec4162654da909ec9377aadfda64ee60af86429d94f3de9db232f993c5acec",
+      "size_bytes": 109592
+    },
+    "clips/friends_dashboard/00233.jpg": {
+      "sha256": "0ddd5a6e88ffff16c97dfd01423ef2caedf5b4f1c70f417b21d20b12516a74cc",
+      "size_bytes": 108282
+    },
+    "clips/friends_dashboard/00234.jpg": {
+      "sha256": "bcf4cd00db1cfe7b924efad32b3ae592893230abb6e73756de524b111b432f6a",
+      "size_bytes": 123977
+    },
+    "clips/friends_dashboard/00235.jpg": {
+      "sha256": "2c56def54fc8d7c915b9d8a7d1204332083ea8a0cd6fbe55a2374f422065d3ba",
+      "size_bytes": 122361
+    },
+    "clips/friends_dashboard/00236.jpg": {
+      "sha256": "8903ce1ae80084b8f39925b88f0b280eb0085d77ba116bb6a6c121afbd4139b0",
+      "size_bytes": 108391
+    },
+    "clips/friends_dashboard/00237.jpg": {
+      "sha256": "fc97dee954432648cc0cfe3de50c1af24a8c92f32d64999546b2d0b033216a81",
+      "size_bytes": 107300
+    },
+    "clips/friends_dashboard/00238.jpg": {
+      "sha256": "01363c51a2bfab219af748c288f46e6845ceb3d8c7a1d8251e197570e0bc0bfe",
+      "size_bytes": 110488
+    },
+    "clips/friends_dashboard/00239.jpg": {
+      "sha256": "e18120301d569280238c12d141fee179e61888cbbd45c5a0664cb609564c65b4",
+      "size_bytes": 123069
+    },
+    "clips/friends_dashboard/00240.jpg": {
+      "sha256": "3f49a3ec1e571cff49cd86d71025d7d634dd7f6376e4f79619edc316fc246c64",
+      "size_bytes": 123542
+    },
+    "clips/friends_dashboard/00241.jpg": {
+      "sha256": "0893a6b11613320f6852da63dccd389cbbf1b328fd82cff873c6f158b027de78",
+      "size_bytes": 107327
+    },
+    "clips/friends_dashboard/00242.jpg": {
+      "sha256": "16b50aff8cc37e6591d13b636e6b2ba270195485ac77d239b736fb1cff1960e6",
+      "size_bytes": 107953
+    },
+    "clips/friends_dashboard/00243.jpg": {
+      "sha256": "bf36e5f1f2472c5159bde6eb388b843d384dfbd6e9d148b33e2f302986321704",
+      "size_bytes": 106827
+    },
+    "clips/friends_dashboard/00244.jpg": {
+      "sha256": "5b8cbe0177f5a41a0e65d5afb6e5b7163bef2d59c1aac6ec6ab7c2a34051bfe8",
+      "size_bytes": 144184
+    },
+    "clips/friends_dashboard/00245.jpg": {
+      "sha256": "90d30570ba4ff37b1674c807a1478cab9ecd78d23da6fea8ad23118d3bf3a426",
+      "size_bytes": 129606
+    },
+    "clips/friends_dashboard/00246.jpg": {
+      "sha256": "64115b722d291fc1c89925395ca71612db24630fdec2954f3249e933594ac2c5",
+      "size_bytes": 135642
+    },
+    "clips/friends_dashboard/00247.jpg": {
+      "sha256": "0b68d13a51729f42e5a099390436512e8415d1cb550ac117eaf9b3961027c967",
+      "size_bytes": 135563
+    },
+    "clips/friends_dashboard/00248.jpg": {
+      "sha256": "1c35bab1cc6f54fe2bf743446ae14fb68699b0f554d238296835a168dbac239f",
+      "size_bytes": 134417
+    },
+    "clips/friends_dashboard/00249.jpg": {
+      "sha256": "cfe358e37ad10256fe2393bf033d38c13571d51315545da19f0b4a2ca3e49d33",
+      "size_bytes": 125346
+    },
+    "clips/friends_dashboard/00250.jpg": {
+      "sha256": "acae98c86afdb320cf9426f859f3a6352b4c9dee251e741d7b2f33dc4edb960a",
+      "size_bytes": 127435
+    },
+    "clips/friends_dashboard/00251.jpg": {
+      "sha256": "9a2197400d50b1a17b434252897b07947754dc6b9bc6ce7149f221ec7b3b9988",
+      "size_bytes": 130735
+    },
+    "clips/friends_dashboard/00252.jpg": {
+      "sha256": "32e1fe023a161046a752be093f98374fe07108a17ef5a609200961f24ff1eadd",
+      "size_bytes": 138411
+    },
+    "clips/friends_dashboard/00253.jpg": {
+      "sha256": "5fa3e7b1d95fb314c95dad638f9d4a9bf0f410f18cbf7e2c040f3d59c2f4171c",
+      "size_bytes": 126163
+    },
+    "clips/friends_dashboard/00254.jpg": {
+      "sha256": "726c24ae062b087890a2b2f251936ca51f271d7e5054894973f50bf76004ba62",
+      "size_bytes": 125147
+    },
+    "clips/friends_dashboard/00255.jpg": {
+      "sha256": "5c5012c5926e6a97acb34c25132dc43b39273df6f8854e588bba0c2c27461de5",
+      "size_bytes": 125564
+    },
+    "clips/friends_dashboard/00256.jpg": {
+      "sha256": "e91e5aefb3535f653cfeb11389e2b9f21159c41f56fa26b7b995bac090c386d8",
+      "size_bytes": 138181
+    },
+    "clips/friends_dashboard/00257.jpg": {
+      "sha256": "69043e0613ddef8b6cb140283589519bc9f0a192f1582e7d46117d9036fb4b34",
+      "size_bytes": 129195
+    },
+    "clips/friends_dashboard/00258.jpg": {
+      "sha256": "1cc37112669a0e55ed49fa7a07e4dc50f11942e5bf849ed73fc5306891be0f2e",
+      "size_bytes": 122733
+    },
+    "clips/friends_dashboard/00259.jpg": {
+      "sha256": "aa8d1f37cd06a70407f4abb15923eb368c03402590d972e79aa9475b90b1661e",
+      "size_bytes": 122053
+    },
+    "clips/friends_dashboard/00260.jpg": {
+      "sha256": "8a7eb87dceec2bbb6d5f77d2569595c49cbd25737fb254228b104b9c454b46bb",
+      "size_bytes": 127560
+    },
+    "clips/friends_dashboard/00261.jpg": {
+      "sha256": "de08cc7725e0e668474f27e8e56238eb80b9ededf4b39a689ba415ab2c9841d5",
+      "size_bytes": 126357
+    },
+    "clips/friends_dashboard/00262.jpg": {
+      "sha256": "90ea6ef15fd4dedba032bf1124f0b80fb496f57d72c0506266378a4d5b7694d9",
+      "size_bytes": 128384
+    },
+    "clips/friends_dashboard/00263.jpg": {
+      "sha256": "dd788ce9f1637328a5b958754d6597cda8c319acfa7e902f9bd83b92bd711b0a",
+      "size_bytes": 121381
+    },
+    "clips/friends_dashboard/00264.jpg": {
+      "sha256": "cc1b08d2339291a4664e0a61ffd2dfe97e6e1dd10994fcae891f86602038b33c",
+      "size_bytes": 124894
+    },
+    "clips/friends_dashboard/00265.jpg": {
+      "sha256": "cc73aa6c3ba626b26e409453b94ab432f7a5b5ea295deb3f19a3a84e332bde96",
+      "size_bytes": 121687
+    },
+    "clips/friends_dashboard/00266.jpg": {
+      "sha256": "b817b80fcb906253047b34eadd1d6e42deb06b7fc776a5b37b6cec7c2eee7987",
+      "size_bytes": 129271
+    },
+    "clips/friends_dashboard/00267.jpg": {
+      "sha256": "a904b09edb0da968a64741a94f0318b1727cad5420dee37fba9babd989de6b96",
+      "size_bytes": 131607
+    },
+    "clips/friends_dashboard/00268.jpg": {
+      "sha256": "bca531ffb126133e114c19623f4344ea6f37ce877788ec3aa4a7b4cf0b9b61d9",
+      "size_bytes": 125472
+    },
+    "clips/friends_dashboard/00269.jpg": {
+      "sha256": "61d4590582275cd64644f0f6b150cf360a0ce55812c5869145666cf12eeda0e8",
+      "size_bytes": 120320
+    },
+    "clips/friends_dashboard/00270.jpg": {
+      "sha256": "5a69f46b2744a6a1efc9f03325d7a37864ec8155bbc4199e6eb6e0e44f6dcf68",
+      "size_bytes": 122153
+    },
+    "clips/friends_dashboard/00271.jpg": {
+      "sha256": "b63c9609ffa3570a9fa1c4b306d612b18ac66c008d36424b59415f72e1194b25",
+      "size_bytes": 136249
+    },
+    "clips/friends_dashboard/00272.jpg": {
+      "sha256": "3fff1bfc1d9813a0017bce4509a0e24644073e34a882528253108fb1d934b767",
+      "size_bytes": 141287
+    },
+    "clips/friends_dashboard/00273.jpg": {
+      "sha256": "1e64bd2786acbc6c9f8b38369fbd0394f2814c62651ece3c2e58bd11d28f5ab6",
+      "size_bytes": 122567
+    },
+    "clips/friends_dashboard/00274.jpg": {
+      "sha256": "d73bdbb17ab54eabd14379f5adfb908a5be8bdecd61e46d27d3fcab4e5f3d3f2",
+      "size_bytes": 121769
+    },
+    "clips/friends_dashboard/00275.jpg": {
+      "sha256": "0211744ae90ef74ecb57500f04f9fddd312240e142dff56fbbe517d344abeb3c",
+      "size_bytes": 122341
+    },
+    "clips/friends_dashboard/00276.jpg": {
+      "sha256": "b81b235a85c80cf04bc7f01e26ceb001ee721fe08e2721fa18f412437dcc690c",
+      "size_bytes": 142816
+    },
+    "clips/friends_dashboard/00277.jpg": {
+      "sha256": "c17fff6ebe2d4a1e2b08d51384af57f8108e436fc956e7c6585e22a7145fb08a",
+      "size_bytes": 139451
+    },
+    "clips/friends_dashboard/00278.jpg": {
+      "sha256": "e3b179722c4478a7ac9e7232a14340389e5415e3527c04eb38326f9460c972f3",
+      "size_bytes": 121726
+    },
+    "clips/friends_dashboard/00279.jpg": {
+      "sha256": "a6017ee71af045e799736e499a473ab272fe3f5ac6ca72ef11460a29c4eea565",
+      "size_bytes": 120591
+    },
+    "clips/friends_dashboard/00280.jpg": {
+      "sha256": "2a3ae3456f75d99f94f68adbd0d0df14a43c8528e9ef961606c049e9a530e2b0",
+      "size_bytes": 125617
+    },
+    "clips/friends_dashboard/00281.jpg": {
+      "sha256": "6bb4613c6daf9a5c26dbb4ce7c736a4a4749ac38248f8b9739fe7f790a04b210",
+      "size_bytes": 136592
+    },
+    "clips/friends_dashboard/00282.jpg": {
+      "sha256": "20d0644c40d13f22e8f5f956b6022c8cd6c191da9864114e79f7298d927188b9",
+      "size_bytes": 137801
+    },
+    "clips/friends_dashboard/00283.jpg": {
+      "sha256": "ecd44969c3286975260e9fc1a501702c14cb36401523ef39e3e40c03baad7c31",
+      "size_bytes": 118926
+    },
+    "clips/friends_dashboard/00284.jpg": {
+      "sha256": "af86666ec3207a8c97709e9eeb46aed15cef852aaad7202bded98c0a4243a3d3",
+      "size_bytes": 119774
+    },
+    "clips/friends_dashboard/00285.jpg": {
+      "sha256": "57bb4208505eb47469757a8763da25e2601e2e64457f85164dda22918853e5fb",
+      "size_bytes": 117915
+    },
+    "clips/friends_dashboard/00286.jpg": {
+      "sha256": "0f6262b054617a4d0d345fd4fbaaaed6c3449e4af7ccdb0365173d5de1c71970",
+      "size_bytes": 131926
+    },
+    "clips/friends_dashboard/00287.jpg": {
+      "sha256": "79d7ccf046e02523a5c7d6a2727e92db9a0e7dd240932b4f41147f68650c189b",
+      "size_bytes": 129522
+    },
+    "clips/friends_dashboard/00288.jpg": {
+      "sha256": "c15660010d58887b9db5f0276464d116d56981cf4736dc096551e9f74bfccd27",
+      "size_bytes": 119968
+    },
+    "clips/friends_dashboard/00289.jpg": {
+      "sha256": "db965dd0c99be3d0fe577bcca2ef2b86c2b669af74579409e57b5455c1be3b21",
+      "size_bytes": 115588
+    },
+    "clips/friends_dashboard/00290.jpg": {
+      "sha256": "091e7c6648a5739d4e6418e0aef8ef6613908bb60e430f59fccfe68959150cf4",
+      "size_bytes": 118998
+    },
+    "clips/friends_dashboard/00291.jpg": {
+      "sha256": "38421a1e1c423637fc54dffa719cc093c934ab6d6e375745055ea1b63704f8bd",
+      "size_bytes": 164900
+    },
+    "clips/friends_dashboard/00292.jpg": {
+      "sha256": "6b16483419ba8c80821b41b6f33b4af15a1b11387be6b8988aaa2db7829a0f8c",
+      "size_bytes": 125679
+    },
+    "clips/friends_dashboard/00293.jpg": {
+      "sha256": "a822dbde4a72ef9ffa1897971dc25d0c420ed377351eb0f68349bda9de34cedd",
+      "size_bytes": 125919
+    },
+    "clips/friends_dashboard/00294.jpg": {
+      "sha256": "68fb931d6efa39983cb807776442b9d03a51637f81b309d1933acd5e9c45e0b2",
+      "size_bytes": 122985
+    },
+    "clips/friends_dashboard/00295.jpg": {
+      "sha256": "9452659a9444e7ca94b1c655fd601e14618c7aaf6e52dd5bec02f33a826a97a0",
+      "size_bytes": 157800
+    },
+    "clips/friends_dashboard/00296.jpg": {
+      "sha256": "b6a6afd7f392cf874feeabadc3d02ed87e7cdde2e0eb301b4c0f33827b45433e",
+      "size_bytes": 144938
+    },
+    "clips/friends_dashboard/00297.jpg": {
+      "sha256": "66ad0ed088f1bedb07819e514bef37d33f01815b84213fec62759c5b9426cb81",
+      "size_bytes": 120682
+    },
+    "clips/friends_dashboard/00298.jpg": {
+      "sha256": "13b3e361d2b91352ba2ce3d5b563b99e49ad29d41331561d314547f682e42156",
+      "size_bytes": 119078
+    },
+    "clips/friends_dashboard/00299.jpg": {
+      "sha256": "2dc2c884506352db145d84df52aac06dd3669251811c64a65041c118e01512ea",
+      "size_bytes": 123681
+    },
+    "clips/friends_dashboard/00300.jpg": {
+      "sha256": "e43736584d6638f637180618035f226dccfa25b326edc34b08b718de6be334db",
+      "size_bytes": 140926
+    },
+    "shots/friends_dashboard.mp4": {
+      "sha256": "4189a374f7a7c0a21b54cdfefefc812a61d649a8e58e39016df578cc789b01b0",
+      "size_bytes": 10785028
+    },
+    "video.mp4": {
+      "sha256": "66e3f1fd6b0d74b949a5152738e7e677d785e50a39828706e81d5b4446ae5c7a",
+      "size_bytes": 10785108
+    }
+  },
+  "recorded_at": "2026-12-10T14:41:08+00:00",
+  "repository": {
+    "branch": null,
+    "commit": null,
+    "dirty": true,
+    "remote": null,
+    "toplevel": "/home/pbellec/git/cneuromod.video"
+  },
+  "schema": "airoh/provenance/1",
+  "tasks": [
+    "run-clips",
+    "run-shots",
+    "run-video"
+  ]
+}
