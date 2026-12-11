@@ -7,7 +7,7 @@ source_data_dir: source_data
 output_data_dir: output_data
 
 # The scene pages (HTML + JS) that draw each frame, and the storyboard that
-# lists the shots.
+# lists the scenes, their narration and their shots.
 scenes_dir: scenes
 storyboard: storyboard.yaml
 
@@ -15,13 +15,30 @@ storyboard: storyboard.yaml
 # source. `verify` fails on a number of the storyboard that is not in it.
 claims: notes/claims.md
 
-# Narration. Until a voice exists, lengths are estimated from reading speed.
+# Narration (analysis/voice.py). `run-voice` writes one voice file per scene with the time of
+# every word; the length of each scene and the time of each visual beat come from those files.
 voice:
+  # edge: scratch voice from edge-tts (the script's text is sent to Microsoft's online voices);
+  # recorded: the narrator's file per scene, `recorded_dir/<scene>.*`;
+  # none: no sound, words timed from reading speed.
+  backend: edge
+  edge_voice: en-US-AndrewNeural
+  # At its own speed this voice reads the script in 1:38; slowed by 15% it is close to the 150
+  # words per minute of a person narrating, which the length of the script was set for.
+  edge_rate: "-15%"
+  # faster-whisper model that times the words (downloaded from Hugging Face on first use).
+  whisper_model: small.en
+  recorded_dir: source_data/narration
+  output_dir: output_data/voice
+  # Reading speed of `run-voice --dry-run` and of the `none` backend.
   words_per_minute: 150
   # Silence after a line that sets no pauseAfterMs.
   pause_ms: 300
-  # Accepted total length of the narration, in seconds [min, max].
-  total_s: [110, 130]
+  # Accepted total length of the video (the narration and the silent scenes), in seconds
+  # [min, max].
+  total_s: [125, 170]
+  # Loudness of the narration in the video (integrated, LUFS).
+  loudness_lufs: -14
 
 # Output video. Frames are drawn by a browser page and screenshot one by one,
 # so the frame rate is exact whatever the machine's speed.
@@ -29,11 +46,14 @@ video:
   width: 1920
   height: 1080
   fps: 30
+  # Height of the band at the bottom of the frame where the line being said is burned in
+  # (scenes/js/captions.js). A scene draws above it; `run-review` shades it on the contact sheets.
+  caption_height: 200
   crf: 16
   # Browser used to draw the frames: an installed Google Chrome ("chrome"), or
   # null for Playwright's own Chromium (`uv run playwright install chromium`).
   browser_channel: chrome
-  # A smoke run renders only this many seconds of each shot.
+  # A smoke run renders only this many seconds of each scene.
   smoke_seconds: 1.0
 
 # provenance records (see airoh.provenance)
@@ -64,3 +84,113 @@ files:
   friends_stimuli:
     source: ../cneuromod.all/friends/bids/stimuli
     output_file: source_data/stimuli/friends
+  # Original movie10 and ood stimulus files (.mkv) of the cneuromod.all superdataset.
+  movie10_stimuli:
+    source: ../cneuromod.all/movie10/bids/stimuli
+    output_file: source_data/stimuli/movie10
+  ood_stimuli:
+    source: ../cneuromod.all/ood/bids/stimuli
+    output_file: source_data/stimuli/ood
+  # Full dashboard bundles built by the videogame dashboards: brain, physio, events (game events
+  # and button presses) and atlas, with each run's gameplay video (the replays put back on the
+  # run clock, `stim/<segment>/video.mp4`), which is the stimulus file of the videogame shots.
+  shinobi_bundle:
+    source: ../shinobi.dash/output_data/bundle
+    output_file: source_data/bundles/shinobi
+  mario_bundle:
+    source: ../mario.dash/output_data/bundle
+    output_file: source_data/bundles/mario
+  mariostars_bundle:
+    source: ../mariostars.dash/output_data/bundle
+    output_file: source_data/bundles/mariostars
+  mario3_bundle:
+    source: ../mario3.dash/output_data/bundle
+    output_file: source_data/bundles/mario3
+  # Site of the fLoc page of the dashboard, built by floc.dash: per entry (sub-01, sub-02,
+  # sub-03, group) the surface montage and, per set of areas, a label picture with the name
+  # and colour of each area (`data/<entry>/entry.json`, see its output_data/CONTENT.md).
+  floc_site:
+    source: ../floc.dash/output_data/site
+    output_file: source_data/sites/floc
+  # Site of the THINGS page of the dashboard, built by things.dash: per entry the surface montage,
+  # the fLoc areas the pictures are ranked in (`data/<entry>/entry.json`, `layers` and
+  # `rankings`), and the picture of each ranked image (`data/index.json`): a public-domain
+  # picture of a concept (`data/concepts/`, THINGSplus CC0), an openly licensed picture close
+  # to the stimulus with its credit (`data/open/`), or none. Never the stimuli, see its
+  # analysis/thumbs.py.
+  things_site:
+    source: ../things.dash/output_data/site
+    output_file: source_data/sites/things
+  # The pictures the taskscapes scene shows large: written by `fetch-things-pictures` (see
+  # `things_pictures:` below) from the pictures things.dash downloaded (`source`, its
+  # source_data: the THINGSplus public-domain pictures and the openly licensed ones).
+  things_pictures:
+    source: ../things.dash/source_data
+    output_file: source_data/things_pictures
+  # Tables of the dataset comparison (Figure 1 of the paper): one row per dataset and
+  # modality, per subject and in total. Public numbers, curated from the publications.
+  comparison_tables:
+    source: ../dataset_comparison/output_data
+    output_file: source_data/tables/comparison
+  # Tables of cneuromod.all.statistics: the CNeuroMod hours per dataset, as quoted in the paper.
+  cneuromod_tables:
+    source: ../cneuromod.all.statistics/output_data
+    output_file: source_data/tables/cneuromod
+  # Content of the cneuromod.ca site, for the logos of the credits (NeuroMod, UdeM, CIUSSS).
+  logos:
+    source: ../cneuromod.ca/content
+    output_file: source_data/logos
+  # The three assets below (and `things_pictures` above) are not links: `fetch-sprites`,
+  # `fetch-authors` and `fetch-title-art` write them from their `source`.
+  # One character per game of the Algonauts 2027 card: pictures of a slide deck (slide 24 of
+  # `source`, see `sprites:` below) and one picture on its own. Game artwork: not tracked.
+  sprites:
+    source: ~/bellec_uss_202605.pptx
+    output_file: source_data/sprites
+  # The title of the paper (its first heading), its DOI and its authors, in its order, read
+  # from the paper's index.md: `{source, title, doi, authors: [name]}`.
+  authors:
+    source: ../cneuromod.paper/paper/index.md
+    output_file: source_data/credits/authors.json
+  # The pictures of the title, algonauts and takeaway cards, written by `fetch-title-art` (see
+  # `title_art:` below): the backdrop of the first slide of `source`, a slide deck, the
+  # NeuroMod logo as a drawing, and the logos of CONP and of the Algonauts Project, downloaded.
+  title_art:
+    source: ~/Desktop/bellec_simexp_roadmap_2026.pptx
+    output_file: source_data/title
+
+# What `fetch-sprites` writes under the asset `sprites`, and `fetch-title-art` under the asset
+# `title_art`, per file: `member`, a picture inside
+# the deck (a zip), `source`, a picture on disk, or `url`, a picture to download; `crop`, an
+# ffmpeg crop (w:h:x:y) that
+# removes a stray edge of the picture.
+sprites:
+  mario.png: {member: ppt/media/image53.png}
+  # The first row of this picture is a line of the slide's background.
+  mariostars.png: {member: ppt/media/image48.png, crop: "625:656:0:1"}
+  mario3.png: {source: ~/Desktop/mario3.png}
+  shinobi.png: {member: ppt/media/image58.png}
+
+title_art:
+  # The picture behind the first slide of the deck: the NeuroMod mark, in relief.
+  background.png: {member: ppt/media/image5.png}
+  logo_neuromod_white.svg: {source: ~/Desktop/logo_neuromod_white.svg}
+  # The logo of the Canadian Open Neuroscience Platform, in white, for the takeaway card.
+  logo_conp_white.png: {url: "https://conp.ca/wp-content/uploads/2018/04/logo-white.png"}
+  # The logo of the Algonauts Project with its name, for a dark background, from the page of
+  # the 2027 challenge: for the first card of the algonauts scene.
+  logo_algonauts.png: {url: "https://algonautsproject.com/2027/img/logos/logo_text_dark.png"}
+
+# What `fetch-things-pictures` writes under the asset `things_pictures`: for one entry of the
+# THINGS page (the asset `things_site`) and each of `areas`, the pictures of the top images of
+# its ranking, as that page chose them, from the files things.dash downloaded: `zip`, the
+# THINGSplus public-domain pictures, and `open_dir`, the openly licensed ones (both under the
+# `source` of the asset). Each picture is whole, only scaled down to fit `max_px`.
+things_pictures:
+  entry: sub-01
+  # The ranking of the page: the response averaged over the voxels of the area.
+  ranking: mean
+  areas: [FFA, EBA]
+  zip: thingsplus/images_THINGSplus-CC0.zip
+  open_dir: open_pictures
+  max_px: 640

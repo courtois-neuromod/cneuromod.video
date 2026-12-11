@@ -1,5 +1,75 @@
 {
   "assets": {
+    "authors": {
+      "datalad_id": null,
+      "declared_source": "../cneuromod.paper/paper/index.md",
+      "exists": true,
+      "git": null,
+      "is_symlink": false,
+      "mode": "copy",
+      "mtime": "2026-12-11T00:11:34+00:00",
+      "path": "source_data/credits/authors.json",
+      "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/credits/authors.json",
+      "sha256": "a4b3b7c16da4537a72a7febc2d2b0d7242d13c1957a25bba587a25405e37f3cd",
+      "size_bytes": 980
+    },
+    "cneuromod_tables": {
+      "datalad_id": null,
+      "declared_source": "../cneuromod.all.statistics/output_data",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "3fb6d567aa8fba27e0e4a1993eca1c44f1193f71",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/cneuromod.all.statistics.git",
+        "toplevel": "/home/pbellec/git/cneuromod.all.statistics"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-01T02:49:31+00:00",
+      "path": "source_data/tables/cneuromod",
+      "resolved_path": "/home/pbellec/git/cneuromod.all.statistics/output_data",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "comparison_tables": {
+      "datalad_id": null,
+      "declared_source": "../dataset_comparison/output_data",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "e1d46647ebcca0030ba24486035d50935a77b240",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/dataset_comparison.git",
+        "toplevel": "/home/pbellec/git/dataset_comparison"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-10-06T14:25:33+00:00",
+      "path": "source_data/tables/comparison",
+      "resolved_path": "/home/pbellec/git/dataset_comparison/output_data",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "floc_site": {
+      "datalad_id": null,
+      "declared_source": "../floc.dash/output_data/site",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "5bcfbdb3f056420832e778b0df391fcb200a2f7a",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/floc.dash.git",
+        "toplevel": "/home/pbellec/git/floc.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-10T18:26:47+00:00",
+      "path": "source_data/sites/floc",
+      "resolved_path": "/home/pbellec/git/floc.dash/output_data/site",
+      "sha256": null,
+      "size_bytes": null
+    },
     "friends_bundle": {
       "datalad_id": null,
       "declared_source": "../friends.dash/output_data/bundle",
@@ -7,13 +77,13 @@
       "git": {
         "branch": "main",
         "commit": "c9ea2df14ab22eff965fb0ceaebbd2df02a41d5f",
-        "dirty": false,
+        "dirty": true,
         "remote": "git@github.com:courtois-neuromod/friends.dash.git",
         "toplevel": "/home/pbellec/git/friends.dash"
       },
       "is_symlink": true,
       "mode": "symlink",
-      "mtime": "2026-12-07T05:01:27+00:00",
+      "mtime": "2026-12-10T20:24:35+00:00",
       "path": "source_data/bundles/friends",
       "resolved_path": "/home/pbellec/git/friends.dash/output_data/bundle",
       "sha256": null,
@@ -37,8 +107,199 @@
       "resolved_path": "/home/pbellec/git/cneuromod.all/friends/bids/stimuli",
       "sha256": null,
       "size_bytes": null
+    },
+    "logos": {
+      "datalad_id": null,
+      "declared_source": "../cneuromod.ca/content",
+      "exists": true,
+      "git": {
+        "branch": "master",
+        "commit": "492e5d8fccde495021583393f3718dbbacb13d2d",
+        "dirty": true,
+        "remote": "git@github.com:courtois-neuromod/cneuromod.ca.git",
+        "toplevel": "/home/pbellec/git/cneuromod.ca"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2024-11-07T16:28:39+00:00",
+      "path": "source_data/logos",
+      "resolved_path": "/home/pbellec/git/cneuromod.ca/content",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "mario3_bundle": {
+      "datalad_id": null,
+      "declared_source": "../mario3.dash/output_data/bundle",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "af52034d981d57ebfc17b6daab35c1ae33d6fbcd",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/mario3.dash.git",
+        "toplevel": "/home/pbellec/git/mario3.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-08T15:05:46+00:00",
+      "path": "source_data/bundles/mario3",
+      "resolved_path": "/home/pbellec/git/mario3.dash/output_data/bundle",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "mario_bundle": {
+      "datalad_id": null,
+      "declared_source": "../mario.dash/output_data/bundle",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "660d68deb8d5cd0e7471a0c9f4c4fe0a7e59b42f",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/mario.dash.git",
+        "toplevel": "/home/pbellec/git/mario.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-08T01:55:17+00:00",
+      "path": "source_data/bundles/mario",
+      "resolved_path": "/home/pbellec/git/mario.dash/output_data/bundle",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "mariostars_bundle": {
+      "datalad_id": null,
+      "declared_source": "../mariostars.dash/output_data/bundle",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "9dda03a4af30d57d46449753c9c350cb4be7d5fe",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/mariostars.dash.git",
+        "toplevel": "/home/pbellec/git/mariostars.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-08T14:31:01+00:00",
+      "path": "source_data/bundles/mariostars",
+      "resolved_path": "/home/pbellec/git/mariostars.dash/output_data/bundle",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "movie10_stimuli": {
+      "datalad_id": "a9ff7995-4d2d-4ea7-9b23-ec17f0c66a61",
+      "declared_source": "../cneuromod.all/movie10/bids/stimuli",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "d5c9b579495441cf10e7e0a2f991e9ae2b64c933",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/movie10.stimuli.git",
+        "toplevel": "/home/pbellec/git/cneuromod.all/movie10/bids/stimuli"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-07T02:19:07+00:00",
+      "path": "source_data/stimuli/movie10",
+      "resolved_path": "/home/pbellec/git/cneuromod.all/movie10/bids/stimuli",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "ood_stimuli": {
+      "datalad_id": "5cd5fe4c-93fb-4b34-bb8f-175e2cf5cb8f",
+      "declared_source": "../cneuromod.all/ood/bids/stimuli",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "d7d8c8d875b300b244763034b638c259086ad3c9",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/ood.stimuli",
+        "toplevel": "/home/pbellec/git/cneuromod.all/ood/bids/stimuli"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-11-03T14:58:34+00:00",
+      "path": "source_data/stimuli/ood",
+      "resolved_path": "/home/pbellec/git/cneuromod.all/ood/bids/stimuli",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "shinobi_bundle": {
+      "datalad_id": null,
+      "declared_source": "../shinobi.dash/output_data/bundle",
+      "exists": true,
+      "git": {
+        "branch": "main",
+        "commit": "6fd9825c64a585f2e3e469ebb8596231ac4f1cad",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/shinobi.dash.git",
+        "toplevel": "/home/pbellec/git/shinobi.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-07T17:24:28+00:00",
+      "path": "source_data/bundles/shinobi",
+      "resolved_path": "/home/pbellec/git/shinobi.dash/output_data/bundle",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "sprites": {
+      "datalad_id": null,
+      "declared_source": "~/bellec_uss_202605.pptx",
+      "exists": true,
+      "git": null,
+      "is_symlink": false,
+      "mode": "copy",
+      "mtime": "2026-12-11T00:11:34+00:00",
+      "path": "source_data/sprites",
+      "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/sprites",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "things_pictures": {
+      "datalad_id": null,
+      "declared_source": "../things.dash/source_data",
+      "exists": true,
+      "git": null,
+      "is_symlink": false,
+      "mode": "copy",
+      "mtime": "2026-12-11T00:11:38+00:00",
+      "path": "source_data/things_pictures",
+      "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/things_pictures",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "things_site": {
+      "datalad_id": null,
+      "declared_source": "../things.dash/output_data/site",
+      "exists": true,
+      "git": {
+        "branch": null,
+        "commit": null,
+        "dirty": true,
+        "remote": null,
+        "toplevel": "/home/pbellec/git/things.dash"
+      },
+      "is_symlink": true,
+      "mode": "symlink",
+      "mtime": "2026-12-10T23:51:36+00:00",
+      "path": "source_data/sites/things",
+      "resolved_path": "/home/pbellec/git/things.dash/output_data/site",
+      "sha256": null,
+      "size_bytes": null
+    },
+    "title_art": {
+      "datalad_id": null,
+      "declared_source": "~/Desktop/bellec_simexp_roadmap_2026.pptx",
+      "exists": true,
+      "git": null,
+      "is_symlink": false,
+      "mode": "copy",
+      "mtime": "2026-12-10T23:41:41+00:00",
+      "path": "source_data/title",
+      "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/title",
+      "sha256": null,
+      "size_bytes": null
     }
   },
-  "recorded_at": "2026-12-10T15:15:00+00:00",
+  "recorded_at": "2026-12-11T00:11:38+00:00",
   "schema": "airoh/manifest/1"
 }

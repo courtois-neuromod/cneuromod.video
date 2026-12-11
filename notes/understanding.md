@@ -33,6 +33,10 @@ is in the dataset, what makes it different, and where to look at it.
 
 ## Arc
 
-Hook (variety of what the participants did), the idea of an encoding model, where CNeuroMod sits
-among datasets, then the data as real recordings (movies, videogames, localizers), the omnimodal
-idea built from the streams just shown, the Algonauts challenges, the address of the dashboard.
+Hook (six people, one scanner, five years), the idea of an encoding model, which is what the
+dataset is for, where CNeuroMod sits among datasets and the domains it covers, then the data as
+real recordings (movies, videogames, localizers, taskscapes), the omnimodal idea built from the
+streams just shown, what the
+Algonauts challenge is and its two editions, where the open data are hosted (CONP) and for
+whom, the address of the dashboard, then a silent card of credits (authors, funders,
+institutions).

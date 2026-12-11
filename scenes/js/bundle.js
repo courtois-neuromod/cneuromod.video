@@ -66,6 +66,8 @@ export async function loadRun(bundle, { subject, run, segment }) {
     brain: { ...meta.brain, data: new Int8Array(brainBuf) },
     physio: meta.physio ? decodeSignal(meta.physio, physioBuf) : null,
     tracks,
+    // The same tracks in the order of the bundle, with their id, kind and label.
+    trackList: events ? events.tracks : [],
     surfBg,
     surfLabels,
   };
