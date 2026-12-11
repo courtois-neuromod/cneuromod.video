@@ -2,11 +2,25 @@
 
 Once the pipeline has run:
 
+- `voice/` — one `.json` per scene: the narration of each scene, by `invoke run-voice`: `backend`,
+  `script_sha` (fingerprint of the lines and voice settings it was made from), `audio`,
+  `duration_s`, and `lines`, each with `text`, `tts`, `start_s`, `end_s`, `pause_after_s`, `words`
+  (`text`, `start_s`, `end_s` of every caption word) and `anchors` (`word`, `t_s`). Times are in
+  seconds from the start of the scene. A scene with no line (`credits`) has no line here, and
+  lasts its `silence_s`.
+- `voice/` also holds one `.wav` per scene, its voice (mono, 48 kHz), absent with `voice.backend: none`;
+  for a scene with no line it is silence.
 - `clips/<shot>/00001.jpg ...` — the stimulus frames of each shot, one per frame of the video,
   written by `invoke run-clips`.
-- `shots/<shot>.mp4` — each shot rendered on its own (H.264, silent), by `invoke run-shots`.
-- `video.mp4` — the shots joined in storyboard order, by `invoke run-video`.
-- `smoke/` — the same three, for the first second of every shot, by `invoke run-smoke`.
+- `scenes/` — one `.mp4` per scene, each rendered on its own (H.264, silent), by `invoke run-scenes`.
+- `review/<scene>.png` — a contact sheet per scene, by `invoke run-review`: the first frame, the
+  frame 0.8 s after each anchor and the last frame, each stamped with its time.
+- `audio.wav` — the narration of the whole video on the timeline, at `voice.loudness_lufs`, by
+  `invoke run-audio`.
+- `video.mp4` — the scenes joined in storyboard order, with the narration as sound (AAC), by
+  `invoke run-video`.
+- `smoke/` — clips, scenes and a silent video for the first second of every scene, by
+  `invoke run-smoke`.
 - `PROVENANCE.json` — the commit, environment, inputs and output checksums, by `invoke run`.
 
 Nothing here is tracked by git except this file and `PROVENANCE.json`: the frames and videos

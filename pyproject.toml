@@ -5,6 +5,8 @@ description = "Code-generated video presenting the CNeuroMod dataset paper"
 requires-python = ">=3.11"
 dependencies = [
     "airoh>=0.5.0",
+    "edge-tts>=7.4.2",
+    "faster-whisper>=1.2.1",
     "invoke",
     "playwright>=1.47",
     "pyyaml>=6",

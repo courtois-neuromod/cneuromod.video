@@ -1,45 +1,85 @@
 # Storyboard: the scenes of the video, in order, with what is said and shown.
 #
-# A scene is one idea of the video:
+# A scene is one idea of the video and one continuous piece of it:
 #   title       short name
 #   picture     what is on screen (a description, for the people building it)
-#   target_s    length aimed for; the real length comes from the voice
+#   page        page that draws it (scenes/js/<page>.js); without one the scene is a placeholder
+#               card showing its title, this description and the caption being said
+#   target_s    length aimed for; the real length comes from the voice (output_data/voice)
 #   lines       the narration, one sentence or two per line:
 #     text          the caption, as written
 #     tts           the spoken form, when it differs from the caption (optional)
 #     anchors       words of the line that time a visual beat (optional)
 #     pauseAfterMs  silence after the line (optional, default voice.pause_ms)
-#   shots       the pieces of picture already built for the scene (optional)
+#   tables      the tables a chart of the scene is drawn from, {name: asset under files:} (optional)
+#   maps        the brain maps the scene draws, {name: asset under files:} (optional)
+#   assets      any other asset the page reads, {name: asset under files:} (optional)
+#   shots       the pieces of stimulus the scene shows, each with its recordings (optional)
+#   sprites     still pictures the page shows, in its order: {id: {label, file}}, `file` under
+#               the asset `sprites` (optional)
+#   silence_s   length of a scene with no line, which is silent. The one typed duration of the
+#               video: a scene with lines must not have it
 #
-# A shot is one continuous piece of the video drawn by one scene page:
-#   scene       page that draws it (scenes/js/<scene>.js)
-#   bundle      asset under files: holding the dashboard bundle (brain, physio, events)
+# A shot is a time range of one stimulus file, with or without the run of a dashboard bundle
+# recorded on it:
+#   bundle      asset under files: holding the dashboard bundle (brain, physio, events); a shot
+#               without one shows the stimulus alone
 #   stimuli     asset under files: holding the original stimulus files
 #   stimulus    stimulus file, relative to the stimuli asset
 #   subject, run, segment   what to read in the bundle
+#   group       the set of stimuli the shot stands for, for a page that lays shots out by set
 #   start_s     where the shot starts on the stimulus clock (= the bundle clock)
-#   duration_s  length of the shot
+#   offset_s    when the shot starts in its scene (optional, default 0)
+#   from_line   or: the line of the narration the shot starts with, counted from 1
+#   duration_s  length of the shot (optional, default: to the end of the scene)
 #   display     [width, height] the stimulus is shown at, in square pixels
+#   scaling     how the stimulus is brought to that size: lanczos (default), or neighbor for the
+#               pixel art of a game enlarged by a whole factor (optional)
+#   label       the name written with the shot (optional)
 #
 # Every number said here has a line in notes/claims.md; `invoke verify` checks the digits.
 scenes:
   hook:
     title: Hook
-    picture: Flying mosaic. Clips of films, games and tasks drift in and assemble.
-    target_s: 10
+    picture: >-
+      Six viewers come in with the first word, one per participant, three on each side of the
+      frame: a clip of Friends that holds on one of its six main characters and, beside it, the
+      cortical surface of the participant watching that clip, coloured by the activity of that
+      run. The three female participants are on the left, each with a female character, the
+      three male participants on the right, each with a male character. The four statements
+      of the line come between the two columns, one under the other, each as it is said:
+      6 people, 1 MRI scanner, 1–2 scans / week, 5+ years.
+    page: hook
+    target_s: 7
     lines:
-      - text: Six people. One MRI scanner. More than five years.
-        anchors: [Six, scanner, years]
+      - text: Six people. One MRI scanner. One or two scans a week. For more than five years.
+        anchors: [Six, scanner, scans, years]
         pauseAfterMs: 400
-      - text: >-
-          They watched films, listened to stories and played videogames, while we recorded
-          their brains.
-        anchors: [films, stories, videogames, brains]
-        pauseAfterMs: 400
+    # A viewer per participant: three shots of `group` left (the female participants, per the
+    # CNeuroMod documentation: sub-03, sub-04, sub-06) and three of group right (the male
+    # participants: sub-01, sub-02, sub-05), from the top, each with the run of the person
+    # shown beside it. A shot starts just after a cut, on a take that holds on one character
+    # for the length of the scene (in the order below: Rachel, Monica, Phoebe, then Ross,
+    # Chandler, Joey).
+    shots:
+      hook_rachel: {group: left, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s5/friends_s05e02a.mkv, subject: sub-03, run: s05e02a, segment: s05e02a, start_s: 313.5, display: [304, 228]}
+      hook_monica: {group: left, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s4/friends_s04e02a.mkv, subject: sub-04, run: s04e02a, segment: s04e02a, start_s: 101.0, display: [304, 228]}
+      hook_phoebe: {group: left, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s4/friends_s04e02a.mkv, subject: sub-06, run: s04e02a, segment: s04e02a, start_s: 320.8, display: [304, 228]}
+      hook_ross: {group: right, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s5/friends_s05e02a.mkv, subject: sub-01, run: s05e02a, segment: s05e02a, start_s: 191.0, display: [304, 228]}
+      hook_chandler: {group: right, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s1/friends_s01e02a.mkv, subject: sub-02, run: s01e02a, segment: s01e02a, start_s: 18.8, display: [304, 228]}
+      hook_joey: {group: right, bundle: friends_bundle, stimuli: friends_stimuli, stimulus: s6/friends_s06e02a.mkv, subject: sub-05, run: s06e02a, segment: s06e02a, start_s: 285.9, display: [304, 228]}
 
   title:
     title: Title card
-    picture: Paper title, institutions, first page of the preprint.
+    picture: >-
+      The NeuroMod mark in relief, as a backdrop on the right. On the left, one under the
+      other, each with a word of the line: the NeuroMod logo, the title of the paper (what
+      comes before its colon as the headline, the rest smaller) and the address of the
+      preprint on bioRxiv.
+    page: title
+    assets:
+      paper: authors
+      art: title_art
     target_s: 4
     lines:
       - text: This is the Courtois NeuroMod dataset.
@@ -49,26 +89,59 @@ scenes:
   encoding:
     title: "Concept: encoding"
     picture: >-
-      Schematic (roadmap slide 2, redrawn): a stimulus feeds an artificial network and a brain;
-      the network predicts the brain data.
-    target_s: 17
+      A diagram (roadmap slide 2, redrawn) whose stimulus, brain and measured activity are
+      recordings: the take of Friends of the hook, and the run of the participant watching it.
+      From the start, the cortical surface of that person, coloured by the activity of the
+      run, and beside it a row of measured activity: the traces of the parcels that vary most.
+      Then an artificial network on top and a row of predicted activity, both drawn and
+      labelled "(schematic)", with an arrow "predicts" from one row to the other. On "sees",
+      the clip comes on the left, with the sentence being said in it, and feeds the network
+      and the brain. With the last line the brain is named "One person", rows pile up behind
+      the measured one ("Many hours") and the icons of the categories of stimuli come under
+      the clip ("Many kinds"): the ones the landscape scene introduces next. The recording is
+      named in the corner.
+    page: schematic
+    target_s: 20
     lines:
+      - text: CNeuroMod was designed to train brain encoding models.
+        tts: C NeuroMod was designed to train brain encoding models.
       - text: >-
           A brain encoding model uses an artificial neural network to predict brain activity
           from what a person sees and hears.
         anchors: [network, predict, sees]
       - text: >-
-          But to imitate one person, a model needs many hours of data from that person,
-          across many kinds of experience.
+          To imitate one person, a model needs many hours of data from that person, across
+          many kinds of experience.
         anchors: [hours, kinds]
         pauseAfterMs: 500
+    # The one shot of the diagram, with its run: the take of `hook_rachel`, which has no cut
+    # from 313.1 to 333.1 s.
+    shots:
+      encoding_friends:
+        label: Friends
+        bundle: friends_bundle
+        stimuli: friends_stimuli
+        stimulus: s5/friends_s05e02a.mkv
+        subject: sub-03
+        run: s05e02a
+        segment: s05e02a
+        start_s: 313.2
+        display: [480, 360]
 
   landscape:
     title: Landscape
     picture: >-
       Figure 1 of the paper, animated from the dataset_comparison tables: hours per subject
-      against number of subjects, then the radar charts.
-    target_s: 20
+      against number of subjects, the broad datasets first, then the deep ones, then CNeuroMod,
+      each named by one word. Then the dot of CNeuroMod alone opens into its radar chart, and
+      the categories of stimuli (movies, stories, videogames, taskscapes, localizers) come
+      beside it as icons, one at a time, each lighting the axes of the chart it contributes to,
+      while the last line names them. Not built yet: each icon on its name.
+    page: landscape
+    tables:
+      comparison: comparison_tables
+      cneuromod: cneuromod_tables
+    target_s: 27
     lines:
       - text: Most datasets either scan many people briefly, or go deep in a single domain.
         anchors: [many, deep]
@@ -81,20 +154,24 @@ scenes:
         tts: >-
           Each participant was scanned for one hundred and eighty-three hours on average,
           the most among the datasets we compared.
-        anchors: ["183"]
+        anchors: ["183", most]
       - text: Those hours span 23 datasets.
         tts: Those hours span twenty-three datasets.
         anchors: ["23"]
-        pauseAfterMs: 500
+      - text: "They cover many domains: movies, stories, videogames, taskscapes and localizers."
+        anchors: [movies, stories, videogames, taskscapes, localizers]
+        pauseAfterMs: 800
 
   movies:
     title: Movies
     picture: >-
-      Opens on one frame combining clips of every movie source (friends, the four movie10
-      programmes, the six ood sources). Then the stylized dashboard, one view at a time:
-      stimulus, cortical surface, parcel trace, physiology. The stimulus carries the DeepGaze MR
-      marker from the bundle (stim/<segment>/gaze_model), labelled "model prediction": it is
-      gaze predicted from the video, not measured eye tracking.
+      Opens on the last picture of the landscape scene, of which only the movies icon stays.
+      Friends plays small on the right. The frame then moves to the left and the other
+      measures join it: the cortical surface, then the physiology streams. Last, these go and
+      the frame becomes one tile of a mosaic that fills one clip at a time: the Friends
+      seasons, the four movie10 films, the twelve ood segments. Not built yet: the DeepGaze MR
+      marker of the bundle (stim/<segment>/gaze_model) on the stimulus, labelled "model
+      prediction", as it is gaze predicted from the video, not measured eye tracking.
     target_s: 18
     lines:
       - text: >-
@@ -109,9 +186,18 @@ scenes:
       - text: A last set of very different films tests how far a model generalizes.
         anchors: [different]
         pauseAfterMs: 500
+    page: movies
+    tables:
+      comparison: comparison_tables
+      cneuromod: cneuromod_tables
+    # The mosaic is laid out in this order, set by set. The shot with a bundle is the one
+    # that plays from the start; the others start with the last line, as tiles.
     shots:
+      friends_s1: {group: friends, stimuli: friends_stimuli, stimulus: s1/friends_s01e02a.mkv, start_s: 200.0, from_line: 3, display: [256, 192]}
+      friends_s2: {group: friends, stimuli: friends_stimuli, stimulus: s2/friends_s02e02a.mkv, start_s: 200.0, from_line: 3, display: [256, 192]}
+      friends_s3: {group: friends, stimuli: friends_stimuli, stimulus: s3/friends_s03e02a.mkv, start_s: 200.0, from_line: 3, display: [256, 192]}
       friends_dashboard:
-        scene: dashboard
+        group: friends
         bundle: friends_bundle
         stimuli: friends_stimuli
         stimulus: s4/friends_s04e02a.mkv
@@ -119,14 +205,39 @@ scenes:
         run: s04e02a
         segment: s04e02a
         start_s: 14.0
-        duration_s: 10.0
         display: [1440, 1080]
+      friends_s5: {group: friends, stimuli: friends_stimuli, stimulus: s5/friends_s05e02a.mkv, start_s: 200.0, from_line: 3, display: [256, 192]}
+      friends_s6: {group: friends, stimuli: friends_stimuli, stimulus: s6/friends_s06e02a.mkv, start_s: 90.0, from_line: 3, display: [256, 192]}
+      movie10_bourne: {group: movie10, stimuli: movie10_stimuli, stimulus: bourne/bourne01.mkv, start_s: 200.0, from_line: 3, display: [390, 164]}
+      movie10_figures: {group: movie10, stimuli: movie10_stimuli, stimulus: figures/figures01.mkv, start_s: 200.0, from_line: 3, display: [390, 164]}
+      movie10_life: {group: movie10, stimuli: movie10_stimuli, stimulus: life/life01.mkv, start_s: 200.0, from_line: 3, display: [390, 164]}
+      movie10_wolf: {group: movie10, stimuli: movie10_stimuli, stimulus: wolf/wolf01.mkv, start_s: 200.0, from_line: 3, display: [390, 164]}
+      ood_chaplin1: {group: ood, stimuli: ood_stimuli, stimulus: chaplin/task-chaplin1_video.mkv, start_s: 200.0, from_line: 3, display: [192, 144]}
+      ood_chaplin2: {group: ood, stimuli: ood_stimuli, stimulus: chaplin/task-chaplin2_video.mkv, start_s: 90.0, from_line: 3, display: [192, 144]}
+      ood_mononoke1: {group: ood, stimuli: ood_stimuli, stimulus: mononoke/task-mononoke1_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_mononoke2: {group: ood, stimuli: ood_stimuli, stimulus: mononoke/task-mononoke2_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_passepartout1: {group: ood, stimuli: ood_stimuli, stimulus: passepartout/task-passepartout1_video.mkv, start_s: 200.0, from_line: 3, display: [192, 144]}
+      ood_passepartout2: {group: ood, stimuli: ood_stimuli, stimulus: passepartout/task-passepartout2_video.mkv, start_s: 200.0, from_line: 3, display: [192, 144]}
+      ood_planetearth1: {group: ood, stimuli: ood_stimuli, stimulus: planetearth/task-planetearth1_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_planetearth2: {group: ood, stimuli: ood_stimuli, stimulus: planetearth/task-planetearth2_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_pulpfiction1: {group: ood, stimuli: ood_stimuli, stimulus: pulpfiction/task-pulpfiction1_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_pulpfiction2: {group: ood, stimuli: ood_stimuli, stimulus: pulpfiction/task-pulpfiction2_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_wot1: {group: ood, stimuli: ood_stimuli, stimulus: wot/task-wot1_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
+      ood_wot2: {group: ood, stimuli: ood_stimuli, stimulus: wot/task-wot2_video.mkv, start_s: 200.0, from_line: 3, display: [256, 144]}
 
   videogames:
     title: Videogames
     picture: >-
-      Opens on one frame combining clips of the four games (shinobi, mario, mariostars,
-      mario3). Then the same dashboard grammar with the button roll and event badges.
+      The grammar of the movies scene. The videogames icon comes large on the left, and lights
+      up at the word controller. Shinobi then comes large beside it. As the Super Mario games
+      are named it moves into its quadrant of a frame of four clips, and the three Super Mario
+      games land in theirs, each with its name. With the
+      third line the Super Mario Bros. clip moves to the left and the three others go: the
+      level being played and the game events (kill, hit, power-up) show on the picture as a
+      chip and badges, a controller lights the buttons held, and the button presses scroll
+      below as a roll, under a row of the game events. With the last line the cortical surface
+      of the same run joins them.
+    page: videogames
     target_s: 17
     lines:
       - text: Then the participants start to act.
@@ -135,27 +246,119 @@ scenes:
           With a controller built for the scanner, they played Shinobi and three Super Mario
           games.
         anchors: [controller, Shinobi, Mario]
+        # Time to see the four games together before one stays.
+        pauseAfterMs: 1000
       - text: Every button press is recorded.
         anchors: [button]
       - text: Now a model has to predict a brain that makes decisions.
         anchors: [decisions]
         pauseAfterMs: 500
+    # The four clips are laid out in this order. Each is the gameplay video of a dashboard
+    # bundle (the replays of a run, on the run clock), cut at four times its size with square
+    # pixels. The shot with a bundle is the one that stays, with its events, buttons and brain.
+    shots:
+      game_shinobi:
+        label: Shinobi III
+        stimuli: shinobi_bundle
+        stimulus: stim/sub01-ses005-run01/video.mp4
+        start_s: 291.0
+        from_line: 2
+        duration_s: 7.5
+        display: [1280, 896]
+        scaling: neighbor
+      game_mario:
+        label: Super Mario Bros.
+        bundle: mario_bundle
+        stimuli: mario_bundle
+        stimulus: stim/sub01-ses001-run01/video.mp4
+        subject: sub-01
+        run: sub01-ses001-run01
+        segment: sub01-ses001-run01
+        start_s: 256.0
+        from_line: 2
+        display: [960, 896]
+        scaling: neighbor
+      game_mariostars:
+        label: Super Mario All-Stars
+        stimuli: mariostars_bundle
+        stimulus: stim/sub01-ses001-run02/video.mp4
+        start_s: 490.5
+        from_line: 2
+        duration_s: 7.5
+        display: [1024, 896]
+        scaling: neighbor
+      game_mario3:
+        label: Super Mario Bros. 3
+        stimuli: mario3_bundle
+        stimulus: stim/sub01-ses017-run03/video.mp4
+        start_s: 277.5
+        from_line: 2
+        duration_s: 7.5
+        display: [960, 896]
+        scaling: neighbor
 
   localizers:
     title: Localizers and the rest
-    picture: fLoc areas, retinotopy maps; then one card for stories, taskscapes and the others.
-    target_s: 5
+    picture: >-
+      The grammar of the movies and videogames scenes. The localizers icon comes large on the
+      left. As the localizers are named, the cortical surface of sub-01 comes beside it
+      (lateral, medial and ventral views) and the areas of the fLoc localizer light up on it
+      one category at a time, each with its names: faces, places, bodies. Not built yet: the
+      retinotopy maps, and a card for stories and the others.
+    page: localizers
+    maps:
+      floc: floc_site
+    target_s: 9
     lines:
-      - text: Classic localizers and controlled tasks anchor it all.
-        anchors: [localizers, tasks]
+      - text: Localizers map brain areas studied extensively in cognitive neuroscience.
+        anchors: [Localizers, neuroscience]
+      - text: With them, we can probe what these areas do during complex tasks.
         pauseAfterMs: 500
+
+  taskscapes:
+    title: Taskscapes
+    picture: >-
+      Opens where the localizers scene ends: the cortical surface of sub-01 with the fLoc areas
+      lit, and the taskscapes icon large on the left. The icon becomes a tag in the corner, the
+      surface moves to the left, and a wall of object pictures fills the right: concepts of
+      CNeuroMod-THINGS, as public-domain pictures (THINGSplus), never the stimuli. Then the
+      wall goes. The face area (FFA) stays lit on the surface and two of the pictures it
+      responds to most come large, then shrink into a pile of its top ten (ranking of the
+      THINGS page of the dashboard, mean over the voxels of the area). The same for the body
+      area (EBA), below. The pictures are openly licensed ones close to the stimuli, credited
+      under each pile; an image with no such picture is a card with its name.
+    page: taskscapes
+    maps:
+      things: things_site
+    assets:
+      pictures: things_pictures
+    target_s: 15
+    lines:
+      - text: >-
+          Taskscapes sample one task densely: here, participants viewed thousands of pictures
+          of objects.
+        anchors: [densely, thousands]
+      - text: For instance, the face area responds most to these images,
+        anchors: [face, images]
+      - text: while the body area responds more to these.
+        anchors: [body, more]
+        pauseAfterMs: 700
 
   omni:
     title: "Concept: omni"
     picture: >-
-      The schematic of the encoding scene grows into roadmap slide 3: gaze, action, physiology,
-      and the loop from action back to the stimulus.
-    target_s: 20
+      The diagram of the encoding scene fades in again (roadmap slide 3, redrawn), with a game
+      in it: the stimulus is a run of Super Mario Bros., with its level and game events on the
+      picture, and the brain is the cortical surface of the person playing it. On the right,
+      the streams recorded from that person, one under the other, each as it is named, on one
+      clock: the brain activity (traces of the parcels that vary most), the gaze (drawn,
+      labelled "(schematic)": no gaze is measured in the bundle), the body (pulse and
+      breathing) and the actions (the presses of each button). Then an arrow loops from the
+      actions back to the stimulus, "actions change the stimulus". Last, the network, drawn
+      and labelled "(schematic)", is renamed "Omnimodal model" and an arrow "predicts" goes
+      from it to a bracket over all the streams. The recording is named in the corner.
+    page: schematic
+    target_s: 22
     lines:
       - text: >-
           Put these streams together: the stimulus, the brain, the gaze, the body and the
@@ -163,15 +366,47 @@ scenes:
         anchors: [stimulus, brain, gaze, body, actions]
       - text: And in a game, the actions change what comes next on the screen.
         anchors: [change]
-      - text: That is what an omnimodal model of an individual brain is trained on.
+      - text: >-
+          That is what an omnimodal model of an individual brain is trained to do, precisely
+          and robustly.
         anchors: [omnimodal]
         pauseAfterMs: 600
+    # The one shot of the diagram, with its run: the run of `game_mario` in the videogames
+    # scene, two seconds after that shot stops (the same attempt at World 1-1, played until
+    # 299.3 s).
+    shots:
+      omni_mario:
+        label: Super Mario Bros.
+        bundle: mario_bundle
+        stimuli: mario_bundle
+        stimulus: stim/sub01-ses001-run01/video.mp4
+        subject: sub-01
+        run: sub01-ses001-run01
+        segment: sub01-ses001-run01
+        start_s: 270.6
+        display: [480, 448]
+        scaling: neighbor
 
   algonauts:
     title: Algonauts
-    picture: Two cards. Algonauts 2025 on the movies, Algonauts 2027 on the videogames.
-    target_s: 9
+    picture: >-
+      Two cards, one per edition, each with the icon of its category and the name of the
+      challenge. The 2025 card comes first, with the logo of the Algonauts Project while the
+      first line says what the challenge is; the logo then goes and the card
+      fills with clips of its three datasets, row by row: Friends, movie10, ood. Its year
+      appears as it is said. With the last line it dims, an arrow grows from it and the 2027
+      card comes, with the address of the challenge, algonautsproject.com/2027, and a place
+      for each of its four games (Super Mario Bros., Super Mario All-Stars, Super Mario Bros.
+      3, Shinobi III): a character of each game hops in from the right edge of the frame to
+      its place.
+    page: algonauts
+    assets:
+      art: title_art
+    target_s: 18
     lines:
+      - text: >-
+          Teams compete to build the best brain encoding model in the Algonauts
+          Project challenge.
       - text: The Algonauts challenge used the movies in 2025.
         tts: The Algonauts challenge used the movies in twenty twenty-five.
         anchors: ["2025"]
@@ -179,15 +414,60 @@ scenes:
         tts: Its twenty twenty-seven edition moves to the videogames.
         anchors: ["2027"]
         pauseAfterMs: 500
+    # A card per `group` (the year of the edition, an anchor of the narration), a row of clips
+    # per `label` (the dataset), in this order. The clips play for the whole scene.
+    shots:
+      algonauts_friends_s1: {group: "2025", label: Friends, stimuli: friends_stimuli, stimulus: s1/friends_s01e02a.mkv, start_s: 230.0, display: [224, 168]}
+      algonauts_friends_s3: {group: "2025", label: Friends, stimuli: friends_stimuli, stimulus: s3/friends_s03e02a.mkv, start_s: 230.0, display: [224, 168]}
+      algonauts_friends_s5: {group: "2025", label: Friends, stimuli: friends_stimuli, stimulus: s5/friends_s05e02a.mkv, start_s: 230.0, display: [224, 168]}
+      algonauts_figures: {group: "2025", label: movie10, stimuli: movie10_stimuli, stimulus: figures/figures01.mkv, start_s: 230.0, display: [342, 144]}
+      algonauts_life: {group: "2025", label: movie10, stimuli: movie10_stimuli, stimulus: life/life01.mkv, start_s: 230.0, display: [342, 144]}
+      algonauts_mononoke: {group: "2025", label: ood, stimuli: ood_stimuli, stimulus: mononoke/task-mononoke1_video.mkv, start_s: 230.0, display: [224, 126]}
+      algonauts_planetearth: {group: "2025", label: ood, stimuli: ood_stimuli, stimulus: planetearth/task-planetearth1_video.mkv, start_s: 230.0, display: [224, 126]}
+      algonauts_wot: {group: "2025", label: ood, stimuli: ood_stimuli, stimulus: wot/task-wot1_video.mkv, start_s: 230.0, display: [224, 126]}
+    # The 2027 card: a character per game, in the order of the challenge's page.
+    sprites:
+      mario: {label: Super Mario Bros., file: mario.png}
+      mariostars: {label: Super Mario All-Stars, file: mariostars.png}
+      mario3: {label: Super Mario Bros. 3, file: mario3.png}
+      shinobi: {label: "Shinobi III", file: shinobi.png}
 
   takeaway:
     title: Takeaway
-    picture: One sentence and the address, cneuromod.ca.
-    target_s: 8
+    picture: >-
+      Three rows, one under the other, each with a line: "Open data" and "5 of the 6
+      participants"; the logo of the Canadian Open Neuroscience Platform with its name, the
+      address of its portal, portal.conp.ca, and "A resource for the global neuroAI
+      community"; then the NeuroMod logo and the address, cneuromod.ca, the largest thing on
+      the frame.
+    page: takeaway
+    assets:
+      art: title_art
+    target_s: 16
     lines:
       - text: The data are open for five of the six participants.
         anchors: [open]
+      - text: >-
+          They are hosted on the Canadian Open Neuroscience Platform, as a resource for the
+          global neuroAI community.
+        tts: >-
+          They are hosted on the Canadian Open Neuroscience Platform, as a resource for the
+          global neuro AI community.
+        anchors: [Canadian, resource]
       - text: Explore them at cneuromod.ca.
         tts: Explore them at C NeuroMod dot C A.
         anchors: [cneuromod.ca]
         pauseAfterMs: 1000
+
+  credits:
+    title: Credits
+    picture: >-
+      Silent card, on the whole frame: the NeuroMod logo and cneuromod.ca, the authors of the
+      paper in its order, in columns, then "Funded by the Courtois Foundation, with support
+      from IVADO and NSERC" and the logos of Université de Montréal and of the CIUSSS du
+      Centre-Sud-de-l'Île-de-Montréal.
+    page: credits
+    silence_s: 6
+    assets:
+      logos: logos
+      authors: authors
