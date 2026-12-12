@@ -1,7 +1,7 @@
 // Scene "videogames", in the grammar of the scene "movies": an icon, the stimulus, then the
 // other measures of the same run.
 //
-// First: the videogames icon comes large on the left, and lights up as the controller is named.
+// First: the videogames icon comes large on the left, and lights up as the participants are said to play.
 // Then:  the first game named comes large beside it. With the next name it moves into its
 //        quadrant of a frame of four clips, and the three other games land in theirs, each
 //        with its name.
@@ -57,7 +57,7 @@ export async function load(config, canvas) {
   const lines = config.lines;
   if (lines.length < 4) throw new Error(`scene ${config.id}: the videogames page is timed on four lines`);
   const beats = {
-    controller: anchor(config, "controller"),
+    play: anchor(config, "play"),
     first: anchor(config, "Shinobi"),
     others: anchor(config, "Mario"),
     stay: lines[2].start_s,
@@ -106,7 +106,7 @@ export async function draw(state, { i, tau }) {
   g.imageSmoothingQuality = "high";
 
   const come = since(tau, 0, 0.5);              // the icon comes
-  const lit = since(tau, b.controller, 0.3) * (1 - since(tau, b.controller + 0.9, 0.6));
+  const lit = since(tau, b.play, 0.3) * (1 - since(tau, b.play + 0.9, 0.6));
   const move = since(tau, b.stay, 0.8);         // one clip moves left, the icon becomes a tag
   const gone = since(tau, b.stay, 0.4);         // the other clips go
   const into = since(tau, b.others, INTO);      // the first clip moves into its slot

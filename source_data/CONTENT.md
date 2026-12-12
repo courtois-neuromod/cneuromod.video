@@ -1,8 +1,8 @@
 # Source data contents
 
 After `invoke fetch`, the bundles, stimuli, sites, tables and logos symlink to data already on
-disk in sibling repositories, and the sprites, the authors, the pictures of the title card and those of the taskscapes scene
-are written from their source:
+disk in sibling repositories, and the sprites, the authors, the pictures of the title card, those of the taskscapes scene and
+the narration are written from their source:
 
 - `bundles/friends/` — the full dashboard bundle built by `friends.dash` (`output_data/bundle`):
   parcel time series, physiology, events and the surface atlas of the runs it holds.
@@ -62,8 +62,14 @@ are written from their source:
   NeuroMod logo), and `logo_algonauts.png`, the logo of the Algonauts Project with its name,
   downloaded from algonautsproject.com (the first card of the `algonauts` scene shows it).
   Not tracked.
-- `narration/` — the narrator's recording of each scene, one file named after the scene (any format ffmpeg reads), put
-  here by hand and read by `invoke run-voice` when `voice.backend` is `recorded`. Not there yet.
+- `narration/` — the narrator's recording of each scene, `<scene>.wav` (mono, 48 kHz), cut by
+  `invoke fetch-narration` out of the raw recordings (the `source` of the asset, a folder of
+  unedited files with several takes and scenes per file): the segments of `narration.cuts` in
+  `invoke.yaml`, each cut in the silence near its times, high-passed at 70 Hz and brought to a
+  common speech level. `cuts.json` records, per scene, the segments as cut, the gain, and the
+  words of the script that faster-whisper did not hear in the cut. Read by `invoke run-voice`
+  when `voice.backend` is `recorded`. The scenes `landscape` and `algonauts` have no file yet:
+  they are not recorded whole. Not tracked.
 - `MANIFEST.json` — what each asset resolved to, written by `invoke fetch`.
 
 This is registered-access CNeuroMod data and copyrighted stimuli. Nothing here is tracked by git

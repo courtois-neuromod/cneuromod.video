@@ -173,13 +173,14 @@ export async function load(config, canvas) {
     deep: anchor(config, "deep"),
     cneuromod: anchor(config, CNEUROMOD),
     hours: anchor(config, String(Math.round(hours))),
-    most: anchor(config, "most"),
+    most: anchor(config, "average"),
   };
-  beats.count = anchor(config, String(nDatasets));
   // Each category comes as the narration names it (the name shown, in lowercase, is an anchor
-  // of the last line), under a heading that comes with that line.
-  if (config.lines.length < 5) throw new Error(`scene ${config.id}: the landscape page is timed on five lines`);
-  beats.domains = config.lines[4].start_s;
+  // of the last line), under a heading that comes with that line, as does the number of
+  // datasets, which is counted from the tables and not said.
+  if (config.lines.length < 4) throw new Error(`scene ${config.id}: the landscape page is timed on four lines`);
+  beats.domains = config.lines[3].start_s;
+  beats.count = beats.domains;
   beats.categories = data.categories.map((c) => anchor(config, c.name.toLowerCase()));
   // The dots of a group come one at a time, spread over the time until the next beat: the broad
   // ones from the most participants down, the deep ones towards the most hours.

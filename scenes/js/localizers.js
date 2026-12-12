@@ -2,16 +2,17 @@
 // category, then real data of one of its datasets.
 //
 // First: the localizers icon comes large on the left, with its name.
-// Then:  as the localizers are named, the cortical surface of one participant comes beside it
+// Then:  as the maps are named, the cortical surface of one participant comes beside it
 //        (lateral, medial and ventral views), and the areas found by the fLoc localizer light
-//        up on it one category at a time (faces, places, bodies), each with its names.
+//        up on it one category at a time (faces, places, bodies), each with its names, as the
+//        narration names the category.
 //
 // The surface, the areas, their names and colours are read from the fLoc page of the dashboard
 // (floc.dash, `config.maps.floc`). Every beat is keyed to an anchor of the narration.
 import { image } from "./bundle.js";
 import { drawIcon } from "./icons.js";
 import { anchor, label, since } from "./movies.js";
-import { BACKGROUND, MUTED, font, mix } from "./theme.js";
+import { BACKGROUND, MUTED, font } from "./theme.js";
 import { makeRoiSurface } from "./viz.js";
 
 // Laid out above the caption band (see main.js).
@@ -52,11 +53,11 @@ export async function load(config, canvas) {
     group.rois.push({ k, name: roi.name, color: roi.color });
   });
 
-  // The surface comes with the localizers; the categories light up one after the other, the
-  // last one as the first line ends (on "neuroscience"). They stay lit for the second line.
-  const beats = { brain: anchor(config, "Localizers"), last: anchor(config, "neuroscience") };
+  // The surface comes with the maps; each category lights up as it is named (its name on
+  // the frame, in lowercase, is an anchor of the narration).
+  const beats = { brain: anchor(config, "maps") };
   groups.forEach((group, n) => {
-    group.t = mix(beats.brain + 0.4, beats.last, groups.length > 1 ? n / (groups.length - 1) : 0);
+    group.t = anchor(config, group.name.toLowerCase());
     group.y = LEGEND.y + n * LEGEND.pitch;
   });
 

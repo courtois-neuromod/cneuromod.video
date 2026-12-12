@@ -294,19 +294,85 @@ def fetch_authors(c, source=None):
     print(f"🖋️  {out} ({len(names)} authors)")
 
 @task(help={
+    "source": "Path to the folder of raw recordings (default: the one in invoke.yaml).",
+    "scene": "Only this scene of the cut list (default: all).",
+})
+def fetch_narration(c, source=None, scene=None):
+    """
+    Cut the narrator's recording of each scene out of the raw recordings,
+    `source_data/narration/<scene>.wav`: the segments of `narration.cuts` in
+    invoke.yaml, each cut in the silence near its times, joined, and brought
+    to `narration.level_dbfs`. Always rewritten.
+
+    Each cut is heard with faster-whisper and compared with the script: the
+    scripted words not heard and the words heard that are not in the script
+    are printed, and `cuts.json` records, per scene, the segments as cut, the
+    gain and that comparison. Fails when a cut starts or ends in sound, or
+    when none of the first or of the last words of a scene is heard. A scene
+    with lines and no entry in the cut list is named, and has no file.
+    """
+    import json
+
+    from analysis.narration import make_scene
+    from analysis.storyboard import load_scenes
+    from analysis.voice import write_wav
+
+    entry = c.config.get("files")["narration"]
+    spec = c.config.get("narration")
+    src = Path(source or entry["source"]).expanduser()
+    out = Path(entry["output_file"])
+    scenes = load_scenes(c)
+    cuts = spec["cuts"]
+    unknown = [name for name in cuts if name not in scenes or not scenes[name]["lines"]]
+    if unknown:
+        raise SystemExit(f"narration.cuts names no scene with lines: {', '.join(unknown)}")
+    if scene and scene not in cuts:
+        raise SystemExit(f"No scene named '{scene}' in narration.cuts.")
+    log = out / "cuts.json"
+    if scene and log.is_file():
+        reports = json.loads(log.read_text())["scenes"]
+    else:
+        _remove(out)
+        reports = {}
+    out.mkdir(parents=True, exist_ok=True)
+    recordings, failed = {}, []
+    for name, segments in cuts.items():
+        if scene and name != scene:
+            continue
+        samples, report = make_scene(scenes[name], segments, src, spec["level_dbfs"], spec["gap_ms"],
+                                     c.config.get("voice")["whisper_model"], recordings)
+        write_wav(out / f"{name}.wav", samples)
+        reports[name] = report
+        spans = ", ".join(f"{s['file']} {s['start_s']:.2f}-{s['end_s']:.2f} s" for s in report["segments"])
+        print(f"🎤 {out / name}.wav ({report['duration_s']:.1f} s, {report['gain_db']:+.1f} dB, from {spans})")
+        if report["missing"] or report["extra"]:
+            print(f"   not heard: {' '.join(report['missing']) or '-'} | heard instead: {' '.join(report['extra']) or '-'}")
+        for problem in report["problems"]:
+            print(f"❌ {name}: {problem}")
+        if report["problems"]:
+            failed.append(name)
+    log.write_text(json.dumps({"source": entry["source"], "scenes": {k: reports[k] for k in cuts if k in reports}},
+                              indent=1, ensure_ascii=False) + "\n")
+    absent = [name for name, s in scenes.items() if s["lines"] and name not in cuts]
+    if absent:
+        print(f"⚠️  no recording for: {', '.join(absent)} (no entry in narration.cuts)")
+    if failed:
+        raise SystemExit(f"The cut of {', '.join(failed)} does not pass: change its times in narration.cuts.")
+
+@task(help={
     "friends_bundle_source": "Path to the full friends.dash bundle to symlink.",
     "friends_stimuli_source": "Path to the Friends stimuli folder to symlink.",
     "copy": "Copy source data instead of symlinking it.",
 })
 def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False):
     """
-    Link all data assets, write the four that are made from their source (the
-    sprites, the authors, the pictures of the title card and the pictures of the
-    taskscapes scene), then record what each resolved to in
+    Link all data assets, write the five that are made from their source (the
+    sprites, the authors, the pictures of the title card, the pictures of the
+    taskscapes scene and the narration), then record what each resolved to in
     source_data/MANIFEST.json.
 
-    Nothing is downloaded: every asset is data already on disk, most in a
-    sibling repository (see `files:` in invoke.yaml).
+    Every asset is data already on disk, most in a sibling repository (see
+    `files:` in invoke.yaml), but two logos of the title card, downloaded.
     """
     from airoh.provenance import record_sources
 
@@ -327,6 +393,7 @@ def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False
     fetch_authors(c)
     fetch_title_art(c)
     fetch_things_pictures(c)
+    fetch_narration(c)
     record_sources(c)
 
 # --------------------------------------------------------------------------- #
@@ -775,11 +842,18 @@ def clean_things_pictures(c):
     _remove(c.config.get("files")["things_pictures"]["output_file"])
 
 @task
+def clean_narration(c):
+    """
+    Remove the recordings cut by `fetch-narration` (never the raw recordings).
+    """
+    _remove(c.config.get("files")["narration"]["output_file"])
+
+@task
 def clean_source(c):
     """
-    Remove the links to all source assets, and the three written from their
-    source (the sprites, the authors and the pictures of the title card). Not
-    called by `clean`.
+    Remove the links to all source assets, and the five written from their
+    source (the sprites, the authors, the pictures of the title card, the
+    pictures of the taskscapes scene and the narration). Not called by `clean`.
     """
     clean_friends_bundle(c)
     clean_friends_stimuli(c)
@@ -798,3 +872,4 @@ def clean_source(c):
     clean_authors(c)
     clean_title_art(c)
     clean_things_pictures(c)
+    clean_narration(c)

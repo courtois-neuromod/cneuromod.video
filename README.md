@@ -30,6 +30,11 @@ Hugging Face on first use.
   a scratch voice from edge-tts, the narrator's recording per scene
   (one file per scene under `source_data/narration/`), or no sound at all (`voice.backend`). Word times come from
   faster-whisper, aligned to the script.
+- `fetch-narration` cuts those recordings out of the narrator's raw files (`analysis/narration.py`):
+  `narration.cuts` in `invoke.yaml` names, per scene, a file and rough times around the take
+  to use. The cut is made in the silence near those times, levelled, then heard with
+  faster-whisper and compared with the script. Listen to the files: tone, breaths and clicks
+  are not checked.
 - The timeline (`analysis/timeline.py`) comes from the voice files: a scene lasts as long as its
   voice, and the anchors of its lines give the times of its visual beats. Nothing is timed by a
   typed duration, so replacing the scratch voice with the recording retimes the video. The one
@@ -70,6 +75,7 @@ narration or a voice setting, `invoke clean-voice`, which removes everything tim
 | `fetch-logos` | Links the content of the cneuromod.ca site, for the logos of the credits (`--source PATH`) |
 | `fetch-sprites` | Writes the picture of a character per game, from a slide deck and a picture on disk (`--source PATH`: the deck) |
 | `fetch-authors` | Writes the title, the DOI and the authors of the paper, from its `index.md` (`--source PATH`) |
+| `fetch-narration` | Cuts the narrator's recording of each scene out of the raw recordings, levels it and compares it with the script (`--source PATH`: the folder of raw recordings; `--scene`) |
 | `fetch-title-art` | Writes the pictures of the title, algonauts and takeaway cards, from a slide deck, a picture on disk and two downloaded, from conp.ca and algonautsproject.com (`--source PATH`: the deck) |
 | `run` | `run-voice`, `run-clips`, `run-scenes`, `run-audio`, `run-video`; `--force` cleans first |
 | `run-voice` | Makes the voice and word times of each scene (`--scene`); `--dry-run` only prints lengths from reading speed |
@@ -83,9 +89,9 @@ narration or a voice setting, `invoke clean-voice`, which removes everything tim
 | `clean` | Removes all computed outputs |
 | `clean-voice` | Removes the voice files and everything timed by them (clips, scenes, audio, video) |
 | `clean-clips`, `clean-scenes`, `clean-audio`, `clean-video` | Remove one step's outputs (and the video joined from them) |
-| `clean-source` | Removes the links to the source assets, and the sprites, authors, title pictures and taskscapes pictures written from theirs |
+| `clean-source` | Removes the links to the source assets, and the sprites, authors, title pictures, taskscapes pictures and narration written from theirs |
 | `clean-friends-bundle`, `clean-friends-stimuli`, `clean-movie10-stimuli`, `clean-ood-stimuli`, `clean-shinobi-bundle`, `clean-mario-bundle`, `clean-mariostars-bundle`, `clean-mario3-bundle`, `clean-floc-site`, `clean-things-site`, `clean-comparison-tables`, `clean-cneuromod-tables`, `clean-logos` | Remove one asset's link |
-| `clean-sprites`, `clean-authors`, `clean-title-art`, `clean-things-pictures` | Remove what `fetch-sprites`, `fetch-authors`, `fetch-title-art` and `fetch-things-pictures` wrote |
+| `clean-sprites`, `clean-authors`, `clean-title-art`, `clean-things-pictures`, `clean-narration` | Remove what `fetch-sprites`, `fetch-authors`, `fetch-title-art`, `fetch-things-pictures` and `fetch-narration` wrote |
 
 ## Status
 
@@ -105,16 +111,16 @@ three parcels that vary most, a drawn network and its drawn prediction, then "Ma
 the icons of the categories as "Many kinds"; in `omni`, a run of Super Mario Bros. (sub-01)
 with its brain traces, a drawn gaze (no gaze is measured in the bundles), its pulse and
 breathing and its button presses on one clock, the loop from the actions back to the game, and
-the network renamed "Omnimodal model", which predicts every stream; `landscape` is Figure 1 of the paper drawn
+the network renamed "Omnimodal model", which predicts every stream, in the silence after the last line; `landscape` is Figure 1 of the paper drawn
 from its tables (hours per participant against participants, the broad datasets, then the deep
 ones, then CNeuroMod, each named by one word, as the narration is burned in below; then the CNeuroMod dot alone opens into its radar chart, and the
 categories of stimuli come beside it as icons, each lighting the axes of the chart its datasets
-contribute to; the number of datasets comes above them as it is said, then the
+contribute to; the number of datasets, which is not said, comes above them with the
 heading "Domains", and each category as the narration names it); `movies` opens on that last picture and keeps its movies icon,
 plays Friends (sub-03) small on the right, moves the frame to the left and adds the cortical
 surface, then the physiology streams, and ends on a mosaic that fills one clip at a time (the
 Friends seasons, the movie10 films and the ood segments whose files are on disk); `videogames`
-follows the same grammar: its icon comes large and lights up as the controller is named,
+follows the same grammar: its icon comes large and lights up as the participants are said to play,
 Shinobi III comes large beside it, then moves into its quadrant of a frame of four clips as the
 three others land (Super Mario Bros., Super Mario All-Stars, Super
 Mario Bros. 3), then the Super Mario Bros. clip (sub-01, World 1-1) stays with the level being
@@ -135,7 +141,7 @@ Friends, movie10 and ood, then dims as an arrow leads to the 2027 card, with the
 challenge and a character of each of its four games, which hops in from the right edge of the
 frame to its place, each year appearing as it is said; `credits` is a silent card on the whole
 frame, with the NeuroMod logo, cneuromod.ca, the authors of the paper, the funders and the logos
-of the two institutions; `takeaway` is three rows, each with a line: "Open data", the logo and
+of the two institutions; `takeaway` is three rows, each with a part of the narration: "Open data", the logo and
 the portal of the Canadian Open Neuroscience Platform, then the NeuroMod logo and cneuromod.ca; `title` is the title card: the NeuroMod mark in relief as a backdrop,
 the NeuroMod logo, the title of the paper and the address of its preprint, each with a word of
 the line. Not built yet: the narrator's recording and the cover. The line being said is burned into the

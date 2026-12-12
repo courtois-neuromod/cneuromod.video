@@ -140,8 +140,8 @@ files:
   logos:
     source: ../cneuromod.ca/content
     output_file: source_data/logos
-  # The three assets below (and `things_pictures` above) are not links: `fetch-sprites`,
-  # `fetch-authors` and `fetch-title-art` write them from their `source`.
+  # The four assets below (and `things_pictures` above) are not links: `fetch-sprites`,
+  # `fetch-authors`, `fetch-title-art` and `fetch-narration` write them from their `source`.
   # One character per game of the Algonauts 2027 card: pictures of a slide deck (slide 24 of
   # `source`, see `sprites:` below) and one picture on its own. Game artwork: not tracked.
   sprites:
@@ -158,6 +158,12 @@ files:
   title_art:
     source: ~/Desktop/bellec_simexp_roadmap_2026.pptx
     output_file: source_data/title
+  # The narrator's recording of each scene, `<scene>.wav`, cut by `fetch-narration` (see
+  # `narration:` below) out of the raw recordings of `source`, a folder of unedited files.
+  # Read by `run-voice` when `voice.backend` is `recorded`. A voice: not tracked.
+  narration:
+    source: ~/tmp/raw_audio_announcement_video
+    output_file: source_data/narration
 
 # What `fetch-sprites` writes under the asset `sprites`, and `fetch-title-art` under the asset
 # `title_art`, per file: `member`, a picture inside
@@ -194,3 +200,32 @@ things_pictures:
   zip: thingsplus/images_THINGSplus-CC0.zip
   open_dir: open_pictures
   max_px: 640
+
+# What `fetch-narration` writes under the asset `narration` (analysis/narration.py): per scene,
+# the segments of the raw recordings that make its narration, in order, each a `file` of the
+# asset's `source` with rough times: `start_s` and `end_s` only have to fall in the silence
+# around the read, the cut is made where the recording is quietest within 0.4 s of each. To
+# take another take of a scene, change its entry.
+narration:
+  # Level the speech of every scene is brought to (RMS of the frames that are speech, dBFS).
+  level_dbfs: -23
+  # Silence between two segments of a scene.
+  gap_ms: 400
+  cuts:
+    hook: [{file: intro_2.mkv, start_s: 3.95, end_s: 9.5}]
+    title: [{file: intro_2.mkv, start_s: 11.05, end_s: 13.6}]
+    # brain_encoding_1.mkv and brain_encoding2.mkv also hold this scene, recorded before the
+    # filter was put in front of the microphone: louder noise, and samples over full scale.
+    encoding: [{file: brain_encoding_3_deep_wide_2.mkv, start_s: 7.0, end_s: 23.1}]
+    # No entry for `landscape` nor `algonauts`: not recorded whole yet. The first three lines
+    # of `landscape` are in brain_encoding_3_deep_wide_2.mkv from 23.6 s, but that recording
+    # stops on the last word of the third; its second line alone is in deep_wide_1.mkv.
+    # movies_videogames.mkv holds two more takes: one says "The last set ... can generalize",
+    # the other stops short.
+    movies: [{file: movies.mkv, start_s: 6.4, end_s: 22.4}]
+    # videogames.mkv holds another take, which says "Then, participants".
+    videogames: [{file: movies_videogames.mkv, start_s: 26.8, end_s: 39.3}]
+    localizers: [{file: localizers_taskscapes.mkv, start_s: 7.6, end_s: 13.55}]
+    taskscapes: [{file: localizers_taskscapes.mkv, start_s: 13.7, end_s: 28.4}]
+    omni: [{file: omnimodel.mkv, start_s: 6.1, end_s: 18.6}]
+    takeaway: [{file: conp.mkv, start_s: 4.55, end_s: 17.4}]

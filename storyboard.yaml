@@ -96,12 +96,13 @@ scenes:
       Then an artificial network on top and a row of predicted activity, both drawn and
       labelled "(schematic)", with an arrow "predicts" from one row to the other. On "sees",
       the clip comes on the left, with the sentence being said in it, and feeds the network
-      and the brain. With the last line the brain is named "One person", rows pile up behind
-      the measured one ("Many hours") and the icons of the categories of stimuli come under
-      the clip ("Many kinds"): the ones the landscape scene introduces next. The recording is
+      and the brain. With the last line, which only says that the data are of a special kind,
+      the picture says which: the brain is named "One person", rows pile up behind the
+      measured one ("Many hours") and the icons of the categories of stimuli come under the
+      clip ("Many kinds"): the ones the landscape scene introduces next. The recording is
       named in the corner.
     page: schematic
-    target_s: 20
+    target_s: 17
     lines:
       - text: CNeuroMod was designed to train brain encoding models.
         tts: C NeuroMod was designed to train brain encoding models.
@@ -109,11 +110,10 @@ scenes:
           A brain encoding model uses an artificial neural network to predict brain activity
           from what a person sees and hears.
         anchors: [network, predict, sees]
-      - text: >-
-          To imitate one person, a model needs many hours of data from that person, across
-          many kinds of experience.
-        anchors: [hours, kinds]
-        pauseAfterMs: 500
+      - text: Training a personalized brain model takes a special kind of data.
+        anchors: [special, data]
+        # Time for the five icons of "Many kinds" to come, after the last word.
+        pauseAfterMs: 1200
     # The one shot of the diagram, with its run: the take of `hook_rachel`, which has no cut
     # from 313.1 to 333.1 s.
     shots:
@@ -136,29 +136,25 @@ scenes:
       each named by one word. Then the dot of CNeuroMod alone opens into its radar chart, and
       the categories of stimuli (movies, stories, videogames, taskscapes, localizers) come
       beside it as icons, one at a time, each lighting the axes of the chart it contributes to,
-      while the last line names them. Not built yet: each icon on its name.
+      while the last line names them; the number of datasets, which is not said, is written
+      above them. Not built yet: each icon on its name.
     page: landscape
     tables:
       comparison: comparison_tables
       cneuromod: cneuromod_tables
-    target_s: 27
+    target_s: 20
     lines:
       - text: Most datasets either scan many people briefly, or go deep in a single domain.
         anchors: [many, deep]
       - text: CNeuroMod goes deep and wide.
         tts: C NeuroMod goes deep and wide.
         anchors: [CNeuroMod]
+      - text: Each participant was scanned for 183 hours on average.
+        tts: Each participant was scanned for one hundred and eighty-three hours on average.
+        anchors: ["183", average]
       - text: >-
-          Each participant was scanned for 183 hours on average, the most among the datasets
-          we compared.
-        tts: >-
-          Each participant was scanned for one hundred and eighty-three hours on average,
-          the most among the datasets we compared.
-        anchors: ["183", most]
-      - text: Those hours span 23 datasets.
-        tts: Those hours span twenty-three datasets.
-        anchors: ["23"]
-      - text: "They cover many domains: movies, stories, videogames, taskscapes and localizers."
+          Those hours of experiments span many domains: movies, stories, videogames,
+          taskscapes and localizers.
         anchors: [movies, stories, videogames, taskscapes, localizers]
         pauseAfterMs: 800
 
@@ -181,7 +177,7 @@ scenes:
           The largest part is movies, with about sixty hours of the sitcom Friends per
           participant.
         anchors: [movies, Friends]
-      - text: Here is one brain, on the same clock as the video, with heartbeat and breathing.
+      - text: Here is one brain, on the same clock as a video, with the heartbeat and breathing.
         anchors: [brain, heartbeat]
       - text: A last set of very different films tests how far a model generalizes.
         anchors: [different]
@@ -229,7 +225,7 @@ scenes:
     title: Videogames
     picture: >-
       The grammar of the movies scene. The videogames icon comes large on the left, and lights
-      up at the word controller. Shinobi then comes large beside it. As the Super Mario games
+      up at the word play. Shinobi then comes large beside it. As the Super Mario games
       are named it moves into its quadrant of a frame of four clips, and the three Super Mario
       games land in theirs, each with its name. With the
       third line the Super Mario Bros. clip moves to the left and the three others go: the
@@ -238,14 +234,12 @@ scenes:
       below as a roll, under a row of the game events. With the last line the cortical surface
       of the same run joins them.
     page: videogames
-    target_s: 17
+    target_s: 14
     lines:
       - text: Then the participants start to act.
         anchors: [act]
-      - text: >-
-          With a controller built for the scanner, they played Shinobi and three Super Mario
-          games.
-        anchors: [controller, Shinobi, Mario]
+      - text: They play Shinobi and three Super Mario games.
+        anchors: [play, Shinobi, Mario]
         # Time to see the four games together before one stays.
         pauseAfterMs: 1000
       - text: Every button press is recorded.
@@ -301,18 +295,17 @@ scenes:
     title: Localizers and the rest
     picture: >-
       The grammar of the movies and videogames scenes. The localizers icon comes large on the
-      left. As the localizers are named, the cortical surface of sub-01 comes beside it
-      (lateral, medial and ventral views) and the areas of the fLoc localizer light up on it
-      one category at a time, each with its names: faces, places, bodies. Not built yet: the
+      left. At the word maps, the cortical surface of sub-01 comes beside it (lateral, medial
+      and ventral views) and the areas of the fLoc localizer light up on it one category at a
+      time, each with its names and on its word: faces, places, bodies. Not built yet: the
       retinotopy maps, and a card for stories and the others.
     page: localizers
     maps:
       floc: floc_site
-    target_s: 9
+    target_s: 5
     lines:
-      - text: Localizers map brain areas studied extensively in cognitive neuroscience.
-        anchors: [Localizers, neuroscience]
-      - text: With them, we can probe what these areas do during complex tasks.
+      - text: "Personalized maps locate key brain areas: for faces, places and bodies."
+        anchors: [maps, faces, places, bodies]
         pauseAfterMs: 500
 
   taskscapes:
@@ -332,12 +325,12 @@ scenes:
       things: things_site
     assets:
       pictures: things_pictures
-    target_s: 15
+    target_s: 16
     lines:
       - text: >-
-          Taskscapes sample one task densely: here, participants viewed thousands of pictures
-          of objects.
-        anchors: [densely, thousands]
+          We can then track how these areas respond across an entire landscape of tasks, such
+          as thousands of pictures.
+        anchors: [track, thousands]
       - text: For instance, the face area responds most to these images,
         anchors: [face, images]
       - text: while the body area responds more to these.
@@ -354,23 +347,20 @@ scenes:
       clock: the brain activity (traces of the parcels that vary most), the gaze (drawn,
       labelled "(schematic)": no gaze is measured in the bundle), the body (pulse and
       breathing) and the actions (the presses of each button). Then an arrow loops from the
-      actions back to the stimulus, "actions change the stimulus". Last, the network, drawn
+      actions back to the stimulus, "actions change the stimulus". Last, in the silence that follows the last line, the network, drawn
       and labelled "(schematic)", is renamed "Omnimodal model" and an arrow "predicts" goes
       from it to a bracket over all the streams. The recording is named in the corner.
     page: schematic
-    target_s: 22
+    target_s: 15
     lines:
       - text: >-
           Put these streams together: the stimulus, the brain, the gaze, the body and the
           actions, all from the same person.
         anchors: [stimulus, brain, gaze, body, actions]
       - text: And in a game, the actions change what comes next on the screen.
-        anchors: [change]
-      - text: >-
-          That is what an omnimodal model of an individual brain is trained to do, precisely
-          and robustly.
-        anchors: [omnimodal]
-        pauseAfterMs: 600
+        anchors: [change, screen]
+        # Silence in which the network is renamed and its arrow grows, then holds.
+        pauseAfterMs: 2000
     # The one shot of the diagram, with its run: the run of `game_mario` in the videogames
     # scene, two seconds after that shot stops (the same attempt at World 1-1, played until
     # 299.3 s).
@@ -435,7 +425,7 @@ scenes:
   takeaway:
     title: Takeaway
     picture: >-
-      Three rows, one under the other, each with a line: "Open data" and "5 of the 6
+      Three rows, one under the other, each with a part of the narration: "Open data" and "5 of the 6
       participants"; the logo of the Canadian Open Neuroscience Platform with its name, the
       address of its portal, portal.conp.ca, and "A resource for the global neuroAI
       community"; then the NeuroMod logo and the address, cneuromod.ca, the largest thing on
@@ -443,19 +433,17 @@ scenes:
     page: takeaway
     assets:
       art: title_art
-    target_s: 16
+    target_s: 15
     lines:
-      - text: The data are open for five of the six participants.
-        anchors: [open]
       - text: >-
-          They are hosted on the Canadian Open Neuroscience Platform, as a resource for the
-          global neuroAI community.
+          Five of the six participants have shared their data on the Canadian Open
+          Neuroscience Platform, as a resource for the global neuroAI community.
         tts: >-
-          They are hosted on the Canadian Open Neuroscience Platform, as a resource for the
-          global neuro AI community.
-        anchors: [Canadian, resource]
-      - text: Explore them at cneuromod.ca.
-        tts: Explore them at C NeuroMod dot C A.
+          Five of the six participants have shared their data on the Canadian Open
+          Neuroscience Platform, as a resource for the global neuro AI community.
+        anchors: [Five, Canadian, resource]
+      - text: Explore the data at cneuromod.ca.
+        tts: Explore the data at C NeuroMod dot C A.
         anchors: [cneuromod.ca]
         pauseAfterMs: 1000
 

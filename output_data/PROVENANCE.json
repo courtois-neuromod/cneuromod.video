@@ -108,8 +108,8 @@
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "669ab007d844f6692a524c197b4bb2a8f617598a20e7b7648499273f9606b4aa",
-      "size_bytes": 15635278
+      "sha256": "72ffc17d566d6e19572e4546d7c467e1378fe3fc1405258a4d5c6aea4e3ffb1a",
+      "size_bytes": 13763278
     },
     "clips/algonauts_figures/00001.jpg": {
       "sha256": "c63023ca6b453d9b8b1085e5afa140ae15416013e16ae4246fc4eb8a90df5687",
@@ -14491,394 +14491,6 @@
       "sha256": "37499faa9755c802a55c588e80fc0aded49aed88c0a9d79d0f8aa94582d28722",
       "size_bytes": 46162
     },
-    "clips/encoding_friends/00500.jpg": {
-      "sha256": "66e009bf93d700947983d50e020f95dfc2db63ec4ceb15aa1fa9094d0d509d35",
-      "size_bytes": 44445
-    },
-    "clips/encoding_friends/00501.jpg": {
-      "sha256": "4ef04ba20f1699e7ac393c04f3d48998da9a25e56857ec152a49ffa837744457",
-      "size_bytes": 45178
-    },
-    "clips/encoding_friends/00502.jpg": {
-      "sha256": "20bc2b07909c4d529aeb6cf8f54c89d0bc0904fc2dc32e509ed133272280bd4c",
-      "size_bytes": 44905
-    },
-    "clips/encoding_friends/00503.jpg": {
-      "sha256": "2d2b7766b3128a99b9fc5a493a9fcd29d1167e31f3a08ecca66323960a6c4ea9",
-      "size_bytes": 46693
-    },
-    "clips/encoding_friends/00504.jpg": {
-      "sha256": "6acbca8ab8241de4067b47948e794f6a18ac4a4c97a382656c154d899a54a558",
-      "size_bytes": 46563
-    },
-    "clips/encoding_friends/00505.jpg": {
-      "sha256": "47772decc5431868cd8bb56086665a4737214d5cc4f239ea9e5ac6d5f8c41946",
-      "size_bytes": 43674
-    },
-    "clips/encoding_friends/00506.jpg": {
-      "sha256": "6d73a4aeb87c8983efd9143c68ba077acc3645b5261c5c36f6aa943c29df21af",
-      "size_bytes": 43100
-    },
-    "clips/encoding_friends/00507.jpg": {
-      "sha256": "1880657fc088d4ddb1b15a99d6af4a87dac3a7d6efa6a88d6669a3cfd8569cf0",
-      "size_bytes": 43216
-    },
-    "clips/encoding_friends/00508.jpg": {
-      "sha256": "53040489c90d578fbb0b7398485b7d91007eaabde4b39556bae04df449320e60",
-      "size_bytes": 43124
-    },
-    "clips/encoding_friends/00509.jpg": {
-      "sha256": "097ad6fd4199179c11df568a4f73da67d6496ab51be24376904f6e3cf5005218",
-      "size_bytes": 43565
-    },
-    "clips/encoding_friends/00510.jpg": {
-      "sha256": "683b3ce8e221a2be2ad728441df2079e39abbc1b895dc6f2aea465ba76b4cd15",
-      "size_bytes": 43463
-    },
-    "clips/encoding_friends/00511.jpg": {
-      "sha256": "966bfe91ac7cdf27859c8ec5d5f412234a7205fc4f8f5051987b2d0dac5be9d7",
-      "size_bytes": 44713
-    },
-    "clips/encoding_friends/00512.jpg": {
-      "sha256": "37510593e4452664d425560dd231c038a5b1ef385405cae8aea57cc25a54e66e",
-      "size_bytes": 43467
-    },
-    "clips/encoding_friends/00513.jpg": {
-      "sha256": "37510593e4452664d425560dd231c038a5b1ef385405cae8aea57cc25a54e66e",
-      "size_bytes": 43467
-    },
-    "clips/encoding_friends/00514.jpg": {
-      "sha256": "c4d705df6bca9ebb4c4bc5b39e222e6ac28dd0aff42aaa8d4067839e4c534385",
-      "size_bytes": 44727
-    },
-    "clips/encoding_friends/00515.jpg": {
-      "sha256": "560018c15c1af62f1fb72d836c6612a6632e719d268a8de43b763f7e1e54fcfb",
-      "size_bytes": 44523
-    },
-    "clips/encoding_friends/00516.jpg": {
-      "sha256": "d3a8f39b97837e33da4110803cf57a6aad2b1690465625821bbfd5cf055c34a2",
-      "size_bytes": 44906
-    },
-    "clips/encoding_friends/00517.jpg": {
-      "sha256": "bc2c19000366c9d68d3576f08800c57e6f8c57d2ba043070e959301fe8c27ec7",
-      "size_bytes": 43194
-    },
-    "clips/encoding_friends/00518.jpg": {
-      "sha256": "ba99783f0837521bbaca74f55710b321fe81e1f85856584018528242c609b129",
-      "size_bytes": 43912
-    },
-    "clips/encoding_friends/00519.jpg": {
-      "sha256": "5f240a3dc2ea19a05f8f091b8d13e74d62880b57e7fd2e4e930d5976ac72e9bb",
-      "size_bytes": 43349
-    },
-    "clips/encoding_friends/00520.jpg": {
-      "sha256": "d364aca38d99c07e734fe89bf19755f5ca5578373999d36aec999e7d1126c004",
-      "size_bytes": 44083
-    },
-    "clips/encoding_friends/00521.jpg": {
-      "sha256": "0a79cf298b693d26eb5260b320e9088b59d738eb4ec1c0f5927fc32469f50443",
-      "size_bytes": 43172
-    },
-    "clips/encoding_friends/00522.jpg": {
-      "sha256": "6a45c03e8bd6e47e6aed0dd736b1896fd4a71396741cb3d2079666a716a2705b",
-      "size_bytes": 43728
-    },
-    "clips/encoding_friends/00523.jpg": {
-      "sha256": "cc677e2ad90f3b5db52c4a802c0857fea79c02a9cc9d9517f0dd258e48f8de71",
-      "size_bytes": 43559
-    },
-    "clips/encoding_friends/00524.jpg": {
-      "sha256": "0fdd67ecd252f59e90c2cf9511eaf043c7710d3e801283c4000ea8961622c3d3",
-      "size_bytes": 44432
-    },
-    "clips/encoding_friends/00525.jpg": {
-      "sha256": "f5419dde8a2a35df057dc83e4a938612992b28655c15abed8bf64ecf55c38b3c",
-      "size_bytes": 43182
-    },
-    "clips/encoding_friends/00526.jpg": {
-      "sha256": "1bf1262f3242a85dd8920bf3658943ea2c810d76875e93327943b855f2ff4239",
-      "size_bytes": 43482
-    },
-    "clips/encoding_friends/00527.jpg": {
-      "sha256": "b607a4b59fadb7098e5847de1ed4286442987fbbf0eca95c7273fd51d3511951",
-      "size_bytes": 43251
-    },
-    "clips/encoding_friends/00528.jpg": {
-      "sha256": "7ffd17225dc0de442a7d4bf4a54be6d8b5f31070af639f2cea1be8811cd5047f",
-      "size_bytes": 45554
-    },
-    "clips/encoding_friends/00529.jpg": {
-      "sha256": "c7675f999747e6dc1971df24c5aac3147196e9840fa622e5f5e21f14cf5f0079",
-      "size_bytes": 44267
-    },
-    "clips/encoding_friends/00530.jpg": {
-      "sha256": "e7d1f66d367f7f6c7caddf6f81bcbd80aff6dbfac9029ec3665fd0b5ff20d839",
-      "size_bytes": 43066
-    },
-    "clips/encoding_friends/00531.jpg": {
-      "sha256": "4f56b52fa89227703cc38ae0b13ef0cfd4a4d3c9230f1ec1cdf6bb1f4bdad684",
-      "size_bytes": 41440
-    },
-    "clips/encoding_friends/00532.jpg": {
-      "sha256": "b1f06436ce291bdc9aacf113547e87692f58ace1058cfa0809b2488175544dfb",
-      "size_bytes": 44004
-    },
-    "clips/encoding_friends/00533.jpg": {
-      "sha256": "532afa2e7c39aecec8d6dfdfbc3cf8848d8cc3006651595dd0e230889f4e91e2",
-      "size_bytes": 43699
-    },
-    "clips/encoding_friends/00534.jpg": {
-      "sha256": "5a268b409c438a361bf2cdcceba86c88a0e818e55b4ef44c07f78b56d2b7bb0c",
-      "size_bytes": 44128
-    },
-    "clips/encoding_friends/00535.jpg": {
-      "sha256": "26dbb2b443c3f357765e96e97715a5f6932f3fef2f557816804dfc3537b34181",
-      "size_bytes": 42933
-    },
-    "clips/encoding_friends/00536.jpg": {
-      "sha256": "27b2703a134438e14fb070c01c67d6f1942108e512e00291170e74dac22dfc69",
-      "size_bytes": 44705
-    },
-    "clips/encoding_friends/00537.jpg": {
-      "sha256": "27b2703a134438e14fb070c01c67d6f1942108e512e00291170e74dac22dfc69",
-      "size_bytes": 44705
-    },
-    "clips/encoding_friends/00538.jpg": {
-      "sha256": "0555c151caca962e1493fdf54f5049423ee8f86caba1e8eaef3811d8f663a64c",
-      "size_bytes": 43329
-    },
-    "clips/encoding_friends/00539.jpg": {
-      "sha256": "aeee7a8788f9735cefc62f586fb7ecdd2a245692f0b3983eb938103c7c8b3994",
-      "size_bytes": 43945
-    },
-    "clips/encoding_friends/00540.jpg": {
-      "sha256": "85c2b1a23176bc7792b9dd81d07744ec1fc5f26b2c7ae246aae9762649ef9563",
-      "size_bytes": 44027
-    },
-    "clips/encoding_friends/00541.jpg": {
-      "sha256": "3e918e567a3960110ac1f8a7e198523f408ccd619c53ce159827ae9df0c12eb9",
-      "size_bytes": 44887
-    },
-    "clips/encoding_friends/00542.jpg": {
-      "sha256": "c7dedbd25dcffebca74aa10aad81327c746c78400b1cc99ff51cbcb7117e3f69",
-      "size_bytes": 43065
-    },
-    "clips/encoding_friends/00543.jpg": {
-      "sha256": "751e1d0afc68e7984d879a699268b05fa3376acd320ec1c826327cc6cec4db6f",
-      "size_bytes": 42551
-    },
-    "clips/encoding_friends/00544.jpg": {
-      "sha256": "c6342073da2cd6ac34ce64a63b59a27feb50cf512a366bde335abfbf3a0a42d3",
-      "size_bytes": 43055
-    },
-    "clips/encoding_friends/00545.jpg": {
-      "sha256": "4b25fbbeda2dac9a0e198043e6a1897cab3917b1503c57286934abc882065373",
-      "size_bytes": 44907
-    },
-    "clips/encoding_friends/00546.jpg": {
-      "sha256": "f7b0ea4d71b81f5b65985b727cd7236f2a4b49faf563ce73d2efc13156b43bb6",
-      "size_bytes": 44492
-    },
-    "clips/encoding_friends/00547.jpg": {
-      "sha256": "a2d6d17b6ce7904f4dac588f0a98da891b2762212489486ac5f316080f7dc52f",
-      "size_bytes": 45172
-    },
-    "clips/encoding_friends/00548.jpg": {
-      "sha256": "58515647398df489edefa090b9c69681aa385a53abd05db54935261d34ed2b03",
-      "size_bytes": 46266
-    },
-    "clips/encoding_friends/00549.jpg": {
-      "sha256": "acf95daf3a45dc1eb9a0bac3beee80f9633e284702e991c981b1d07ddfc95ded",
-      "size_bytes": 47057
-    },
-    "clips/encoding_friends/00550.jpg": {
-      "sha256": "1d4f0ca5c35fac04f0f4c9345013714f9a894f865b8f2fc5cf6c8c2b1c9e856a",
-      "size_bytes": 44400
-    },
-    "clips/encoding_friends/00551.jpg": {
-      "sha256": "eac63e5c72bd70c29ce5d6f451384fa38a2c58b833f3a578c5bf0767aacbe3ec",
-      "size_bytes": 45537
-    },
-    "clips/encoding_friends/00552.jpg": {
-      "sha256": "2a91b7c882e299585588ad80dc90d16e823e7869351bb2063e0c796ca979eb21",
-      "size_bytes": 45483
-    },
-    "clips/encoding_friends/00553.jpg": {
-      "sha256": "32054a1d635908c0cab990f56bee9c2d01e206797cb15048dded1c8a649b4edd",
-      "size_bytes": 46438
-    },
-    "clips/encoding_friends/00554.jpg": {
-      "sha256": "371f092b7b10ffecb6182fa32eb54c806c79b8bfc2663dec6726804cfd34f4a5",
-      "size_bytes": 45671
-    },
-    "clips/encoding_friends/00555.jpg": {
-      "sha256": "6fcbab36654057d369bd5c638c269027ab23fc15791ca87d134b1e53276f67fc",
-      "size_bytes": 43821
-    },
-    "clips/encoding_friends/00556.jpg": {
-      "sha256": "79a85b6ec4250b7d4ecf41f4aec4137e26fdd534bd7805307f72a062ee55a295",
-      "size_bytes": 44200
-    },
-    "clips/encoding_friends/00557.jpg": {
-      "sha256": "84062c83226e1a12d14c27090b3bb889ed1a166c9031424bae470405065c9d77",
-      "size_bytes": 45964
-    },
-    "clips/encoding_friends/00558.jpg": {
-      "sha256": "86e83bf0243ec086404fe258ddb4e6741f1a9143e087092ac00cb182e3600847",
-      "size_bytes": 45586
-    },
-    "clips/encoding_friends/00559.jpg": {
-      "sha256": "98248fed1e5ffb4f33a68688573c029476fd88b20feb0fc713413aa5d389a026",
-      "size_bytes": 45792
-    },
-    "clips/encoding_friends/00560.jpg": {
-      "sha256": "c35babb19c2cb215e656b0ead39235a4750896788c52eb74c79b0c15675e7880",
-      "size_bytes": 45621
-    },
-    "clips/encoding_friends/00561.jpg": {
-      "sha256": "c35babb19c2cb215e656b0ead39235a4750896788c52eb74c79b0c15675e7880",
-      "size_bytes": 45621
-    },
-    "clips/encoding_friends/00562.jpg": {
-      "sha256": "417939cc53a1bf4d873fd44a28de72a737bb97ecec2b791b3e6ac974d8697bc4",
-      "size_bytes": 47505
-    },
-    "clips/encoding_friends/00563.jpg": {
-      "sha256": "91ffef5f787b75f92569a8304e08d1ef2eb3d7a1a07190cd91bd932d37561a4e",
-      "size_bytes": 45490
-    },
-    "clips/encoding_friends/00564.jpg": {
-      "sha256": "973c1be066871f86f2b0d40164a69c8d25e27ac4102204cb8f1c72d94fef09f2",
-      "size_bytes": 46438
-    },
-    "clips/encoding_friends/00565.jpg": {
-      "sha256": "a7f967321f30435b1dc84d2bc10e8e22b5a0d64c227d6ba9c558875f744ef7e7",
-      "size_bytes": 46781
-    },
-    "clips/encoding_friends/00566.jpg": {
-      "sha256": "a896641b70998d261c3bde4e43e93392fc00316e12633158fe4938aad2def5b2",
-      "size_bytes": 47238
-    },
-    "clips/encoding_friends/00567.jpg": {
-      "sha256": "014ebb06e35424f90ebb4e98a4ad877fdd1ff2fc6d5432dd489b99a33d27fa1d",
-      "size_bytes": 44510
-    },
-    "clips/encoding_friends/00568.jpg": {
-      "sha256": "64fbabda8203f048fac043f74eb702998f02adc9801ccf0ba49211711c8f96ad",
-      "size_bytes": 46737
-    },
-    "clips/encoding_friends/00569.jpg": {
-      "sha256": "f158efc1784d3ec73c60b6612a02c14b850b4e74e2a4eb8bded4024f01abec16",
-      "size_bytes": 46745
-    },
-    "clips/encoding_friends/00570.jpg": {
-      "sha256": "819c6c633d92f9c90483b75afdd48b45b603e83a3596f6adb7381fe1fc0f34c6",
-      "size_bytes": 48656
-    },
-    "clips/encoding_friends/00571.jpg": {
-      "sha256": "3269113dfc6c02ee3908b25344d37b7643b0564b05ec5fd346a849264c1667f7",
-      "size_bytes": 46342
-    },
-    "clips/encoding_friends/00572.jpg": {
-      "sha256": "485654118acb76e0b2aacc0894c3c1bd89f76601a8748c75c13007d9d73c0dad",
-      "size_bytes": 46990
-    },
-    "clips/encoding_friends/00573.jpg": {
-      "sha256": "b2bf48ac47201fe339fcf55a0e17ee24c0185e729b8a5b0cacfbd9e570409c6e",
-      "size_bytes": 48051
-    },
-    "clips/encoding_friends/00574.jpg": {
-      "sha256": "cf1afa3340411c504df9f418a4c9ece89b0df5a72f0a5beffab5858f185ac811",
-      "size_bytes": 48563
-    },
-    "clips/encoding_friends/00575.jpg": {
-      "sha256": "115b5259d77eebbaed1183d2789d0a73db5cd3343536ac90b90f5d5a6c020621",
-      "size_bytes": 46727
-    },
-    "clips/encoding_friends/00576.jpg": {
-      "sha256": "f91b4b9f165430998de67cf457c9fa8ca2808f3df6ae80a4b137570c2ba2e18e",
-      "size_bytes": 47499
-    },
-    "clips/encoding_friends/00577.jpg": {
-      "sha256": "7888955a129b7e67aeb2ba6c11d72ac98b068045fd35fef31bfd12c2c64617a6",
-      "size_bytes": 46562
-    },
-    "clips/encoding_friends/00578.jpg": {
-      "sha256": "9090fa23f214fdbb21bcd6e7882b155f36e0604c680e62e5fa49443c9eb25c3c",
-      "size_bytes": 47602
-    },
-    "clips/encoding_friends/00579.jpg": {
-      "sha256": "db877c4d35d75bb62faee9ff7706742565cd9c18004092d0c918e0377eaf2c57",
-      "size_bytes": 46409
-    },
-    "clips/encoding_friends/00580.jpg": {
-      "sha256": "6272a0ac58095b65c42d8d3baf117618964046c306c5a4da2caae2afd2929d8e",
-      "size_bytes": 46728
-    },
-    "clips/encoding_friends/00581.jpg": {
-      "sha256": "b47af34dabd376c83bbaafa61e378fd6a391ca9cc304d14d87796fe8d483a706",
-      "size_bytes": 46279
-    },
-    "clips/encoding_friends/00582.jpg": {
-      "sha256": "ee218267dc2e7d57680d9966d8832a819a45bbf74c75bd20a3f5b6adb88c51a1",
-      "size_bytes": 48677
-    },
-    "clips/encoding_friends/00583.jpg": {
-      "sha256": "c663f66aa695891d43dea51d895b156150895281f428d66a6a436ee721e23fe3",
-      "size_bytes": 47126
-    },
-    "clips/encoding_friends/00584.jpg": {
-      "sha256": "21766e40b8b8e84d7c450956fb1461ca29558432820556e8608b54230c2a9987",
-      "size_bytes": 47638
-    },
-    "clips/encoding_friends/00585.jpg": {
-      "sha256": "21766e40b8b8e84d7c450956fb1461ca29558432820556e8608b54230c2a9987",
-      "size_bytes": 47638
-    },
-    "clips/encoding_friends/00586.jpg": {
-      "sha256": "c786d2031fc124be797595373c635b37628e540e094c4d518ee7b5a608848303",
-      "size_bytes": 47167
-    },
-    "clips/encoding_friends/00587.jpg": {
-      "sha256": "d2f197875592b34881bcf6b65ec52b594e2d960abcf634bff85dc5fdc41a9af2",
-      "size_bytes": 48223
-    },
-    "clips/encoding_friends/00588.jpg": {
-      "sha256": "72cf7fdc60d1a267d843cb07e809c1ab13d0e19c92536891010017a67016a059",
-      "size_bytes": 46861
-    },
-    "clips/encoding_friends/00589.jpg": {
-      "sha256": "019971c5deea3b546757e6e1e59ad7db0b4f46952b4f874e44604a8814d7180b",
-      "size_bytes": 47802
-    },
-    "clips/encoding_friends/00590.jpg": {
-      "sha256": "35dec72ba8ec957b13dace3ce159ceb81e8793c99093d92bb398b18231ec34c7",
-      "size_bytes": 45652
-    },
-    "clips/encoding_friends/00591.jpg": {
-      "sha256": "40dc1e7d099d1baa87eb4c5985ea591e5ee793503e4010e95442afc8a7f4a4b1",
-      "size_bytes": 46575
-    },
-    "clips/encoding_friends/00592.jpg": {
-      "sha256": "f693ab0f5f082686292f5960a8c510f1c3c35b9b61e101f79a5807a351dd49a8",
-      "size_bytes": 46130
-    },
-    "clips/encoding_friends/00593.jpg": {
-      "sha256": "fc2b27a47457b76a6bdb671d71a66a97a1a7138709e1a64e12912a640a03792e",
-      "size_bytes": 47078
-    },
-    "clips/encoding_friends/00594.jpg": {
-      "sha256": "0ff51fe1211d708c9e18fd877adc291cdbef5215ed9f7b4fa97466a6e47df855",
-      "size_bytes": 47587
-    },
-    "clips/encoding_friends/00595.jpg": {
-      "sha256": "013d49004e58c9f5755b6ff083a83f276a1ba89d1b020bd3a8610da0a6d7915e",
-      "size_bytes": 47581
-    },
-    "clips/encoding_friends/00596.jpg": {
-      "sha256": "33c27c1b9a1c161c168059933f505ddd2469a98e3225fc40d001c3194a2e1bd1",
-      "size_bytes": 46937
-    },
     "clips/friends_dashboard/00001.jpg": {
       "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
       "size_bytes": 180885
@@ -20966,310 +20578,6 @@
     "clips/game_mario/00298.jpg": {
       "sha256": "ebd5f65035cbf89dff6c0619d5dc684c34a6ca89da438206475f16ea52842c8c",
       "size_bytes": 59714
-    },
-    "clips/game_mario/00299.jpg": {
-      "sha256": "c0f320c2a8576027027c544d2b1fed5ffe55648eb8bdcc347bafa9c0824ebd3e",
-      "size_bytes": 60438
-    },
-    "clips/game_mario/00300.jpg": {
-      "sha256": "b63180891a150868e9d71c66248144fc79794382bb1348c318e620e18802dcc9",
-      "size_bytes": 60946
-    },
-    "clips/game_mario/00301.jpg": {
-      "sha256": "1cc9b33a0e12edaf7accb7d98291e4f784e37bf486808fb8ae4bbcd500e5b2d1",
-      "size_bytes": 61487
-    },
-    "clips/game_mario/00302.jpg": {
-      "sha256": "7450054e4b74d78a640d2acdcbbbd8eda888817a3ca2dfa055bbafc2a148837e",
-      "size_bytes": 60413
-    },
-    "clips/game_mario/00303.jpg": {
-      "sha256": "5e7ec29fb79b4f27c0ecf46cb9d774a99ab6c00f84e657ffa26a87a92791b7a9",
-      "size_bytes": 60685
-    },
-    "clips/game_mario/00304.jpg": {
-      "sha256": "bf29b086275331ee35f75e7fb6174addfa77381a7abc0e4dc1d0bcef72fd0d6a",
-      "size_bytes": 61018
-    },
-    "clips/game_mario/00305.jpg": {
-      "sha256": "c1097d3e55fc24c2371aa351739dab78d148a78d5f95866bf6426456ef7dd06f",
-      "size_bytes": 61106
-    },
-    "clips/game_mario/00306.jpg": {
-      "sha256": "22e2385df61d7a9c31122bda2369b0568d7caef771d0b62c0db28e353c03c0e2",
-      "size_bytes": 61146
-    },
-    "clips/game_mario/00307.jpg": {
-      "sha256": "9dd06fdb0c3644e127aa218612c958d2c1f0c429911bd7bde0d0b0795901b382",
-      "size_bytes": 60817
-    },
-    "clips/game_mario/00308.jpg": {
-      "sha256": "637f6faf85b87354aabcaa9fc1f0c7bb552abaa3568b39151ac17dda6e2f780a",
-      "size_bytes": 60689
-    },
-    "clips/game_mario/00309.jpg": {
-      "sha256": "fc5b0ecdc95f83cf5fecd773be1e4d8879eb1963fa6f1e088d6ecdcd7086e9e4",
-      "size_bytes": 61569
-    },
-    "clips/game_mario/00310.jpg": {
-      "sha256": "d469a82779d5a82df492bb800fba23680ecde285326f6fc7bd3588c372e3c3f5",
-      "size_bytes": 62495
-    },
-    "clips/game_mario/00311.jpg": {
-      "sha256": "b2b8903b1fa7160997b3a02896269709a3aa2c4fdda4776239dff88dfb4d8854",
-      "size_bytes": 62580
-    },
-    "clips/game_mario/00312.jpg": {
-      "sha256": "e51c792e0f8ecf7f677dd9a47693677e2fb74bb8596d12f5d9ad396cd9746dbc",
-      "size_bytes": 62470
-    },
-    "clips/game_mario/00313.jpg": {
-      "sha256": "612f1f24c2f05eb29bd668fcb4be6c1a16d896979f67612da1bd1c8c87690cb5",
-      "size_bytes": 62283
-    },
-    "clips/game_mario/00314.jpg": {
-      "sha256": "e88f29ed1883dced48fa55a8af9572d3d5e85ca4092793bf4ea8b07decf8141c",
-      "size_bytes": 61340
-    },
-    "clips/game_mario/00315.jpg": {
-      "sha256": "0bc3de445109cfc25cc8524f6811d4a3085862cb298a0e32ac779a7f3bc91dfc",
-      "size_bytes": 59693
-    },
-    "clips/game_mario/00316.jpg": {
-      "sha256": "7166a1b67d19890756e50a3b2eecdff71c8483b8798a12272b766502a424b205",
-      "size_bytes": 59691
-    },
-    "clips/game_mario/00317.jpg": {
-      "sha256": "a8985a8647319fe190bb31be33407c8cbab46738b5cd4dfed78c9893d4793b61",
-      "size_bytes": 59445
-    },
-    "clips/game_mario/00318.jpg": {
-      "sha256": "f9fe54cfcd857d28d98d7b3c656de85105a9b37ff28dd40178a0702797430847",
-      "size_bytes": 59468
-    },
-    "clips/game_mario/00319.jpg": {
-      "sha256": "fd2025a213eec853333bb166a2c12bfe98a60efd568ed1f8320fada4be702321",
-      "size_bytes": 58863
-    },
-    "clips/game_mario/00320.jpg": {
-      "sha256": "859297bbc8e0e14be8b79ba86e59b0b929922502449abd7150c2473381e46946",
-      "size_bytes": 56950
-    },
-    "clips/game_mario/00321.jpg": {
-      "sha256": "71616c01aaac770893dedf1d0b5a9dbc04d93c6b494fc773c0de5642d6e02a8a",
-      "size_bytes": 57493
-    },
-    "clips/game_mario/00322.jpg": {
-      "sha256": "0685a4c41b97b1308a0c9257fbc9b238570ced1e6dd49716eb6a227738123dfd",
-      "size_bytes": 57201
-    },
-    "clips/game_mario/00323.jpg": {
-      "sha256": "650e6d2020524c6d5f3082bd1d508c81bdeae4fd3fc19ece3b81b8581606a0f4",
-      "size_bytes": 57469
-    },
-    "clips/game_mario/00324.jpg": {
-      "sha256": "491e10b13779221aecbab74917bbd212bbdda50df00bcb27b564565536628ca7",
-      "size_bytes": 57191
-    },
-    "clips/game_mario/00325.jpg": {
-      "sha256": "a7621dc266e786710d89b7a73c2754c7a1cb601e048263b584fe31ef29884bbf",
-      "size_bytes": 57589
-    },
-    "clips/game_mario/00326.jpg": {
-      "sha256": "dc807cac28416670549a71346cd3d3422236294adb0ce91fd2d471918826c56d",
-      "size_bytes": 57529
-    },
-    "clips/game_mario/00327.jpg": {
-      "sha256": "45bb758b5d2313f29d11bb0db7c76f4a882a3dedb683313f906cebd4cd7a5d43",
-      "size_bytes": 57148
-    },
-    "clips/game_mario/00328.jpg": {
-      "sha256": "25841a189a892c654d51fa08d9751dac3cb8b4e4290afa427e76b469031727ca",
-      "size_bytes": 57189
-    },
-    "clips/game_mario/00329.jpg": {
-      "sha256": "47b7c5c236fbfabd19c7581dc018e07ecd1cc755c00b9335df26009b59fe586d",
-      "size_bytes": 57224
-    },
-    "clips/game_mario/00330.jpg": {
-      "sha256": "9e40771a3ee35a2177d944f6286c63f314e6c909c81436cae593efb4fb2bfa44",
-      "size_bytes": 57171
-    },
-    "clips/game_mario/00331.jpg": {
-      "sha256": "162acb7b8e2748fb1c85404293880ef06e9cabd3406c98863be4562632da52ae",
-      "size_bytes": 57166
-    },
-    "clips/game_mario/00332.jpg": {
-      "sha256": "fe91e25fc84965ea9b8c629c87c212373fa83e8f24f904a84cbf631286e50c2f",
-      "size_bytes": 57184
-    },
-    "clips/game_mario/00333.jpg": {
-      "sha256": "43e5fffa49ec41b989a71b4478f9c4ccae936106aa72172cd4e1aabe84dc7dee",
-      "size_bytes": 57157
-    },
-    "clips/game_mario/00334.jpg": {
-      "sha256": "49857d4dc1d7377df443f5f99767b9946e06ea9d1e3e65ddeb95e99f1b3854d1",
-      "size_bytes": 57140
-    },
-    "clips/game_mario/00335.jpg": {
-      "sha256": "8570d859181411a3054ab9b6093cefb08846241dc6c2d8076305cfc064e11a46",
-      "size_bytes": 57154
-    },
-    "clips/game_mario/00336.jpg": {
-      "sha256": "e4f68d86d9b7b3615e4ba9241d6a1387be55d89ac78ceca080d9648245a22929",
-      "size_bytes": 57156
-    },
-    "clips/game_mario/00337.jpg": {
-      "sha256": "14a025f41223eea43c18f95182dd9690c321b1bde42ce4d40cfc6432d4614513",
-      "size_bytes": 57168
-    },
-    "clips/game_mario/00338.jpg": {
-      "sha256": "6c21e77adf1b30dd5aba29c2565122057bb749cd9920045a6d5a58d58b18bd5d",
-      "size_bytes": 57155
-    },
-    "clips/game_mario/00339.jpg": {
-      "sha256": "53c0d864ec926e5e39e8dd010d33eba0be822e7de755bd79a5a954771d87b4d1",
-      "size_bytes": 57138
-    },
-    "clips/game_mario/00340.jpg": {
-      "sha256": "d89bfbcaf7a347598fe7734afeaf07e03834f00bc61fc4ce0d42fa5ccb0390a2",
-      "size_bytes": 57249
-    },
-    "clips/game_mario/00341.jpg": {
-      "sha256": "8f7eb45c790d0df18529167a100c472ac437b369a63d89111cb4826e0540d594",
-      "size_bytes": 57187
-    },
-    "clips/game_mario/00342.jpg": {
-      "sha256": "b0ef1a29fbf16d46f98e5dd293e4948e65d88a4a2d0810b8ef99ec2e15190674",
-      "size_bytes": 57147
-    },
-    "clips/game_mario/00343.jpg": {
-      "sha256": "8bba7ba49e6f2f423f098e464aa2c21fe23c89dfeb81a071e711441b88d6b5a3",
-      "size_bytes": 57188
-    },
-    "clips/game_mario/00344.jpg": {
-      "sha256": "9ad6b4589f490f23d42f9e026d50b3c6b794019bcce3d9a28ae3b2cf1b6abee9",
-      "size_bytes": 57196
-    },
-    "clips/game_mario/00345.jpg": {
-      "sha256": "9660e5e505c6e9190483890447690d1f1f90a21667f0ce74e70a48e8c7b1374b",
-      "size_bytes": 55993
-    },
-    "clips/game_mario/00346.jpg": {
-      "sha256": "d335aaee26b83c46ab634432490199b28959df0814486c6972757cef57666b48",
-      "size_bytes": 56111
-    },
-    "clips/game_mario/00347.jpg": {
-      "sha256": "c95d7ae91f157bc6708c6590561a4f67917fe42991faeda659276f05785079fa",
-      "size_bytes": 56209
-    },
-    "clips/game_mario/00348.jpg": {
-      "sha256": "31897040a33669069cc52c70befd5f7b4df29ecf9d440f31f15ec70f555238d6",
-      "size_bytes": 56006
-    },
-    "clips/game_mario/00349.jpg": {
-      "sha256": "5a40060fe28a4fa8da665ed68ff01c259cf68cd0a580bc59b7b43a4ae90526e8",
-      "size_bytes": 55999
-    },
-    "clips/game_mario/00350.jpg": {
-      "sha256": "b83f2c8f3e1518a669c744d98a4833482fe636b6135661170410bcf5ae1ffdfa",
-      "size_bytes": 56040
-    },
-    "clips/game_mario/00351.jpg": {
-      "sha256": "5d1a26ec5269f09af27ffa55873b3668353f36b255aac3e96af28510e8bd9631",
-      "size_bytes": 56139
-    },
-    "clips/game_mario/00352.jpg": {
-      "sha256": "ab2a230e5ffa669f082b3575dcefe454b809cde05ed1d042608efa1665c82e81",
-      "size_bytes": 56218
-    },
-    "clips/game_mario/00353.jpg": {
-      "sha256": "c62992a59152d97fc1b9a5def0b01a429189fe3f9b8958132eea7cc24c434b96",
-      "size_bytes": 56210
-    },
-    "clips/game_mario/00354.jpg": {
-      "sha256": "dc7a2c28f3cf27bf8649cec71220d7ecbed6364fd3c445e5a60ae91f7feb77d3",
-      "size_bytes": 56308
-    },
-    "clips/game_mario/00355.jpg": {
-      "sha256": "c8fcb67c5f0cff96f2396ef031bf0884ca6a688f818da001a6d8f15dd9620e44",
-      "size_bytes": 56433
-    },
-    "clips/game_mario/00356.jpg": {
-      "sha256": "c2488c7c8a98a36e693cacc1c99bf0a817b04da0b2f0d362274e1614fc3e40a1",
-      "size_bytes": 56095
-    },
-    "clips/game_mario/00357.jpg": {
-      "sha256": "614d7d5b2e140fa362dd3b423d90297402e2c1ae2b41bc557af9eca5d63f5fca",
-      "size_bytes": 56170
-    },
-    "clips/game_mario/00358.jpg": {
-      "sha256": "16174412143efc44a5bba46de5df2f600209b79f5ab8db8119ac1adccaba8459",
-      "size_bytes": 56313
-    },
-    "clips/game_mario/00359.jpg": {
-      "sha256": "f88e4216cfb555a7ebfda1a7ce8a796b503f2bae15c5a84418bc45aafaa867c0",
-      "size_bytes": 56069
-    },
-    "clips/game_mario/00360.jpg": {
-      "sha256": "31293fd55d02f3dbb3adb7f22c6d434d5ef90e4eb76400f3269a6412149bd487",
-      "size_bytes": 56162
-    },
-    "clips/game_mario/00361.jpg": {
-      "sha256": "9dab1dc0bd89829d9aa0b45e72a8891f6263db1e320c5ed04b77bc5e64c1bc0e",
-      "size_bytes": 56067
-    },
-    "clips/game_mario/00362.jpg": {
-      "sha256": "d24e53a30b217cefada7f249a1bcf6f15c08572de7a82bb8350523c6c7cec1a9",
-      "size_bytes": 56124
-    },
-    "clips/game_mario/00363.jpg": {
-      "sha256": "27a7dcd10def0af5de1aa02dd6b29309cd055a47523846682d02bc21af2ff0b0",
-      "size_bytes": 56041
-    },
-    "clips/game_mario/00364.jpg": {
-      "sha256": "94e9e911e616d359340dcbc11d6e7929c6546c15054c658fa3ce1182677ae237",
-      "size_bytes": 56062
-    },
-    "clips/game_mario/00365.jpg": {
-      "sha256": "e99bbbe4034731ffaf01317b41ef6047790293953b67fadff1c2f05390a13665",
-      "size_bytes": 56045
-    },
-    "clips/game_mario/00366.jpg": {
-      "sha256": "a1479c9ce70c5ef99dbae872170309835d1e23d909cce1d2a3a4416343acf263",
-      "size_bytes": 56088
-    },
-    "clips/game_mario/00367.jpg": {
-      "sha256": "6fbf89181ddcc2e0c427e0acc0c8f2189428a5b1df8d6ad6fd38741da74a16d4",
-      "size_bytes": 55971
-    },
-    "clips/game_mario/00368.jpg": {
-      "sha256": "1b49b43b831ffdf06cc60661cef3620405071276da804d2d4a2f8681cb89d3d9",
-      "size_bytes": 56090
-    },
-    "clips/game_mario/00369.jpg": {
-      "sha256": "8a4d6374acd2d4db1756d99105ba594caed8d0c9cfaaa5dff84afb148cc9359b",
-      "size_bytes": 56103
-    },
-    "clips/game_mario/00370.jpg": {
-      "sha256": "cf196ec541109feca0d3b932e08042be874f64644e7dc6986289751af2a9525b",
-      "size_bytes": 56176
-    },
-    "clips/game_mario/00371.jpg": {
-      "sha256": "ee67d6dca91cd5b462c657f0ff221c006b09011f1e38a1020cd694d776c3a199",
-      "size_bytes": 55993
-    },
-    "clips/game_mario/00372.jpg": {
-      "sha256": "d20f821bb348dfd75dc531bd7ad47519cafb5d73aaedd322a30a87c7a9f112b3",
-      "size_bytes": 56021
-    },
-    "clips/game_mario/00373.jpg": {
-      "sha256": "4e459949756a125181d3dfe6d670b5d3a0974ec537aaecb79909da5906a62951",
-      "size_bytes": 56063
-    },
-    "clips/game_mario/00374.jpg": {
-      "sha256": "39ced89f648346714adcaa1eb643086640cb2689314a9dcb8ff1d72d4bcc9cad",
-      "size_bytes": 56074
     },
     "clips/game_mario3/00001.jpg": {
       "sha256": "8b598193430376bc52268af162918855cf199726853252ab8f8c7c91e2201b00",
@@ -33127,642 +32435,6 @@
       "sha256": "bf1376b01a05288a5c2d11e35d62ec16fc573d778b396868c6a6bc83c5bed4b0",
       "size_bytes": 30930
     },
-    "clips/omni_mario/00414.jpg": {
-      "sha256": "79f92a779d95e557234146d946c3b04a79c10d8aec2001bdcbc2646da556f422",
-      "size_bytes": 32001
-    },
-    "clips/omni_mario/00415.jpg": {
-      "sha256": "ff031d1a8dca374fff99b2c18e49f5682dc96808ed1ba7238b87467423666f54",
-      "size_bytes": 31346
-    },
-    "clips/omni_mario/00416.jpg": {
-      "sha256": "38d2b7a75486fb7d7df58eeae1caeb31988f29dbeae3be3ef547bffe900fe76d",
-      "size_bytes": 30904
-    },
-    "clips/omni_mario/00417.jpg": {
-      "sha256": "6b1aef70d2f4bc5ac9bb4d20e5d5f5b2eb262508a5ad3f2968c18740a86467e0",
-      "size_bytes": 31445
-    },
-    "clips/omni_mario/00418.jpg": {
-      "sha256": "2b0a5876f2983798601bf57163f45d3cf26f0ea70893bdebb4a81eae90193ee2",
-      "size_bytes": 32521
-    },
-    "clips/omni_mario/00419.jpg": {
-      "sha256": "9459965941772142f72355d33bbfbe5b446c35bc9acbb5c7602de9e02b5c9a77",
-      "size_bytes": 33190
-    },
-    "clips/omni_mario/00420.jpg": {
-      "sha256": "74013e3072f0e563ec536aa8a65ddd4e38ddf78ab9d3b09c6d211a1f141c4a59",
-      "size_bytes": 31905
-    },
-    "clips/omni_mario/00421.jpg": {
-      "sha256": "b3f43d218ec5ef04af7d3cf33bf661b7021262d1e08d682d89711024ed7eef94",
-      "size_bytes": 31031
-    },
-    "clips/omni_mario/00422.jpg": {
-      "sha256": "d9bdf6f985ec6a2c560ce260d744acc38de93b598587606896df711181b4687b",
-      "size_bytes": 32902
-    },
-    "clips/omni_mario/00423.jpg": {
-      "sha256": "6b33a927bfd0bf30c17448762e4dc3cf8b503f3b6b8b336fc6a365501c724b9a",
-      "size_bytes": 32226
-    },
-    "clips/omni_mario/00424.jpg": {
-      "sha256": "8a2de7b7ab545ab4f6ac39b6beb187546f575c6e00a8822c5d66063a3de13489",
-      "size_bytes": 31271
-    },
-    "clips/omni_mario/00425.jpg": {
-      "sha256": "62a9df2c8796e0cb66243cdd00fef43b617ef6d65503e2c6c1df964cc44aadbb",
-      "size_bytes": 31151
-    },
-    "clips/omni_mario/00426.jpg": {
-      "sha256": "e9ab99ae4c402f4f23efa8210dd84dab4b2e733ee5835120a8502ad17ba83dfb",
-      "size_bytes": 32722
-    },
-    "clips/omni_mario/00427.jpg": {
-      "sha256": "e0708d4c0d56d878d9dd118ab222e3a3f4cb45df73ffdcbdf21733cdb36c1c7f",
-      "size_bytes": 32225
-    },
-    "clips/omni_mario/00428.jpg": {
-      "sha256": "722f7f94d9f907ddfa65a78e481e8aaf4451dcbeb290152b33d36051806eb4b4",
-      "size_bytes": 31184
-    },
-    "clips/omni_mario/00429.jpg": {
-      "sha256": "f4e8d3071575394552b13c055772f81a8bf8bee3f4508d90e8fd4b0b8b16bb4d",
-      "size_bytes": 31063
-    },
-    "clips/omni_mario/00430.jpg": {
-      "sha256": "72b059996b5205aa481acbebdc4608c8da2a6aaf00935a32754d5d2a71aab11d",
-      "size_bytes": 31754
-    },
-    "clips/omni_mario/00431.jpg": {
-      "sha256": "76c8a3e6dfc9c0e17ac0e7962798dc3c42a348e4890f475a4b3bc7d678fc7ea9",
-      "size_bytes": 31952
-    },
-    "clips/omni_mario/00432.jpg": {
-      "sha256": "35895113a5583b968b14bbf2e8ba90d88eb0ecf09dca920e9f35ab91e2c850c3",
-      "size_bytes": 30539
-    },
-    "clips/omni_mario/00433.jpg": {
-      "sha256": "6f97cbc6d4856e1aa52a8de78c2acab05357035a975bdd0ad940afc185f54714",
-      "size_bytes": 31221
-    },
-    "clips/omni_mario/00434.jpg": {
-      "sha256": "1d587c8e8c6d778239bd307e26fe5ba7d303fbf43b683f094661ad33155b9396",
-      "size_bytes": 31238
-    },
-    "clips/omni_mario/00435.jpg": {
-      "sha256": "7f8f0f2314e88d4f104fd65f8013909696dfe63b703db49db9e488342f8ac5a2",
-      "size_bytes": 31337
-    },
-    "clips/omni_mario/00436.jpg": {
-      "sha256": "42ba537b2f20254e16c4b1a49df71467084239ed43237ebc29df19e80e10321f",
-      "size_bytes": 30366
-    },
-    "clips/omni_mario/00437.jpg": {
-      "sha256": "c72eb3c75415aab39ee83e7a23b401af37ac167b923e1e67596de647ccebaeea",
-      "size_bytes": 31036
-    },
-    "clips/omni_mario/00438.jpg": {
-      "sha256": "a87c61f9e043732e5f81b9a39ab505966f6f668e5c3e1243fd3a2656fba8962a",
-      "size_bytes": 32423
-    },
-    "clips/omni_mario/00439.jpg": {
-      "sha256": "b87206e52e0b1cc8cfcb0c0b28e7014b77a2554662f8719c03fb8f0b3825b08c",
-      "size_bytes": 32747
-    },
-    "clips/omni_mario/00440.jpg": {
-      "sha256": "92e6db20f52e748c9be5c6a03c458e46c4941b0f3288e2fea37b5804304111e2",
-      "size_bytes": 31513
-    },
-    "clips/omni_mario/00441.jpg": {
-      "sha256": "cc8b6b2c4ab07ec66dea04ea17d5f0957eeacf9893fdc8a2a094d90f6941bb83",
-      "size_bytes": 33467
-    },
-    "clips/omni_mario/00442.jpg": {
-      "sha256": "bcf3c0ed5291a5baeee87855c90455df5ebc951ec926b035f544f22e6c492950",
-      "size_bytes": 33974
-    },
-    "clips/omni_mario/00443.jpg": {
-      "sha256": "99c118d858332ef3704dc8bacb5eaa3d8b942f67651396ba4ac0b98eaeb20a85",
-      "size_bytes": 34370
-    },
-    "clips/omni_mario/00444.jpg": {
-      "sha256": "b4fe237f5275a949319ce8b25d9d8e27e44857bcd6a1246ae874b792c7d18e19",
-      "size_bytes": 33241
-    },
-    "clips/omni_mario/00445.jpg": {
-      "sha256": "eab9128e6cb49dda093f0ba1881f1a20f7574c3019f7ac4fbe3bde9517ae285d",
-      "size_bytes": 33472
-    },
-    "clips/omni_mario/00446.jpg": {
-      "sha256": "6099c3881e475a4399476b95e1443c8d4cc411884937b3c394d6ff6b088a42c7",
-      "size_bytes": 35124
-    },
-    "clips/omni_mario/00447.jpg": {
-      "sha256": "cedfd552d1895a16857c582003c5edc3500dcd510774d3712253298530f9a838",
-      "size_bytes": 33849
-    },
-    "clips/omni_mario/00448.jpg": {
-      "sha256": "aeb2632075e13c81ef5f04ce81337660bca8780f0ce22dda8f6f21f25cae2c43",
-      "size_bytes": 33613
-    },
-    "clips/omni_mario/00449.jpg": {
-      "sha256": "d37d959492a4cdbe3472f21c204c3713becbd593fd99fa032f6d67425b734327",
-      "size_bytes": 35467
-    },
-    "clips/omni_mario/00450.jpg": {
-      "sha256": "3b9e5e5d696d6bdf7135fd129b3fa00dcfd3c275f0c18af9f3e0b18f61724918",
-      "size_bytes": 36156
-    },
-    "clips/omni_mario/00451.jpg": {
-      "sha256": "9497e3e466b0a08538cc509aef50699c7d94a10f4cb765e58d011d05fffe28aa",
-      "size_bytes": 34695
-    },
-    "clips/omni_mario/00452.jpg": {
-      "sha256": "0a3d2d5a79db0b501ddd2f8d23fb36cbed2797e534f127f62a3b7ff4e2a65400",
-      "size_bytes": 34555
-    },
-    "clips/omni_mario/00453.jpg": {
-      "sha256": "a9f06204711ccdc4dfd1d359f62b0ced04042cbf48e0d591a5763c9b88dd8a33",
-      "size_bytes": 37373
-    },
-    "clips/omni_mario/00454.jpg": {
-      "sha256": "48c621da9a39c941641a80f0599d9e4774011be31782962c0a993d9de0931095",
-      "size_bytes": 39112
-    },
-    "clips/omni_mario/00455.jpg": {
-      "sha256": "fec2c17d248e227e1737756bba2614b4c05c95448de1fef5de8a0037486dc7fc",
-      "size_bytes": 36214
-    },
-    "clips/omni_mario/00456.jpg": {
-      "sha256": "961529b2ed70b869a27a2049db79a34ee1390036a0569558f5c9a019947b38c3",
-      "size_bytes": 35001
-    },
-    "clips/omni_mario/00457.jpg": {
-      "sha256": "d0479fd3ca14441004f3589c8bf2ad025b0b50009919b549d1bd6cbf031c0333",
-      "size_bytes": 39867
-    },
-    "clips/omni_mario/00458.jpg": {
-      "sha256": "1c382f6af3cb91804403abbc856a3164798b18fcc6099f57ce1d1cc2c6a49af4",
-      "size_bytes": 39301
-    },
-    "clips/omni_mario/00459.jpg": {
-      "sha256": "d5e16fc0772849cf4471dd65e0d445394a725c727b76e647a925df2111e38346",
-      "size_bytes": 37498
-    },
-    "clips/omni_mario/00460.jpg": {
-      "sha256": "0504a7f37a6f242c37f18cbfe36bfdcae42376419ef19ff8fdd3f80c3f2f1587",
-      "size_bytes": 36509
-    },
-    "clips/omni_mario/00461.jpg": {
-      "sha256": "8777a2e5970d5103eb967ff0efaf0f9f43b3a930d0924193163e6d0fe74b3511",
-      "size_bytes": 40736
-    },
-    "clips/omni_mario/00462.jpg": {
-      "sha256": "1d9fd610f22cfdd1bef8d399b34cae1c535b21a88b95df837b6296f827975a7e",
-      "size_bytes": 42301
-    },
-    "clips/omni_mario/00463.jpg": {
-      "sha256": "80f058ee86ac6a5b04d41178bdcd4cb9e189db6170bf3115066f11dab3b9694e",
-      "size_bytes": 40203
-    },
-    "clips/omni_mario/00464.jpg": {
-      "sha256": "03a4a11e405f1d325435d63770a03f6d212c0701e6c95c44fd8f4a1b7399581e",
-      "size_bytes": 38366
-    },
-    "clips/omni_mario/00465.jpg": {
-      "sha256": "e7284059961917c30eb1493bbf52eccea580464b6ccbeef149df11e3ae7d40bb",
-      "size_bytes": 43869
-    },
-    "clips/omni_mario/00466.jpg": {
-      "sha256": "9a2252da82c94ef9b8b4e6bc7c378400cbbdade906ff0a9a4601ea3c3d5b6b39",
-      "size_bytes": 45166
-    },
-    "clips/omni_mario/00467.jpg": {
-      "sha256": "5981f775e8722603ca6bc297357b4f3a9a26fc4c3d252ae2a9966e2227c703da",
-      "size_bytes": 42783
-    },
-    "clips/omni_mario/00468.jpg": {
-      "sha256": "163cb8430caa8a0c8443e770be2c7461340490f0ed48514c480025142dcac51e",
-      "size_bytes": 38208
-    },
-    "clips/omni_mario/00469.jpg": {
-      "sha256": "2806653671967b59c9501aed0d7de1d8b6e3cd93bc5197f9679d77b0f1473a41",
-      "size_bytes": 44236
-    },
-    "clips/omni_mario/00470.jpg": {
-      "sha256": "e56018d6df40995f1da14494a77b3ebdd2aa94f457622ec659129672ad4f28bd",
-      "size_bytes": 45486
-    },
-    "clips/omni_mario/00471.jpg": {
-      "sha256": "cb974a65c869d49aff5b0ff2057e5010f959c7fd2066bedd9f53e2a5641eea1a",
-      "size_bytes": 41603
-    },
-    "clips/omni_mario/00472.jpg": {
-      "sha256": "5e4cd2f0d98bc91cdb738cd1bd9e2fa0fa229a595f61a532e62698c3fc0259da",
-      "size_bytes": 38981
-    },
-    "clips/omni_mario/00473.jpg": {
-      "sha256": "5be44da42b6210e5756c7428709232209e90d2c8e9b5c659c6015c35b850bd00",
-      "size_bytes": 44730
-    },
-    "clips/omni_mario/00474.jpg": {
-      "sha256": "736f64b5a4cc3e02fc6e69d1aba33482001ba994ac7285bc017481bca6695222",
-      "size_bytes": 45436
-    },
-    "clips/omni_mario/00475.jpg": {
-      "sha256": "9df179b49784aed3086f4677846d80298da2df9238ef9c4f58381e0cd3f0d154",
-      "size_bytes": 45633
-    },
-    "clips/omni_mario/00476.jpg": {
-      "sha256": "be6a2c7eda26c9e1eb216044837a8d22eb6545dbc3a82628b82dd622f5566393",
-      "size_bytes": 45797
-    },
-    "clips/omni_mario/00477.jpg": {
-      "sha256": "2362ff89f4ff88fc34ee189c57c00e17f326f2516f046d2a32f2e81a2cff45a1",
-      "size_bytes": 44604
-    },
-    "clips/omni_mario/00478.jpg": {
-      "sha256": "b9618c3b7476abf1618d4d105d9010b0dcee87b14ad954762ca799d553bc4d92",
-      "size_bytes": 44576
-    },
-    "clips/omni_mario/00479.jpg": {
-      "sha256": "fbab2c225194216f876c975dea77b5e63e9f61d6d002ba0f1150c040de597840",
-      "size_bytes": 44648
-    },
-    "clips/omni_mario/00480.jpg": {
-      "sha256": "b01e88aadcb726bff73b5aba620ebe1c85fb26779fafcff9040c1e0a6e118bf3",
-      "size_bytes": 44643
-    },
-    "clips/omni_mario/00481.jpg": {
-      "sha256": "4aa9a6982b6f5e0d1c5927aa1934ea31cb839f8c4ea0bf9d838c699fd0f9641f",
-      "size_bytes": 44554
-    },
-    "clips/omni_mario/00482.jpg": {
-      "sha256": "7019ee76bbfef9365b2f7ddabbb672aac8868784fd1e00ed249bea909cb6f3df",
-      "size_bytes": 43885
-    },
-    "clips/omni_mario/00483.jpg": {
-      "sha256": "5654ec0ff74e0ef23bfe8556542558c7aabacfb835467bebe52a7b192b3dd968",
-      "size_bytes": 40285
-    },
-    "clips/omni_mario/00484.jpg": {
-      "sha256": "39ca75914673430f27a803e2261dd372fa67524f6f1ff0dde3b9c1565ec90764",
-      "size_bytes": 44720
-    },
-    "clips/omni_mario/00485.jpg": {
-      "sha256": "5f65b160c527f24ae04bca9403e2e657f1d4d7eb6c929f33a28a2ca459690180",
-      "size_bytes": 38769
-    },
-    "clips/omni_mario/00486.jpg": {
-      "sha256": "c45385413616549afe7a7072a64670dbbd3ab37737cf78b96b1a7d20bf4245a4",
-      "size_bytes": 43401
-    },
-    "clips/omni_mario/00487.jpg": {
-      "sha256": "18041583081e55ff4e9523fe5c68f9440aa9e7d3379f559897bfe4d7b5ff4373",
-      "size_bytes": 45311
-    },
-    "clips/omni_mario/00488.jpg": {
-      "sha256": "de673c9ed610166680cb98766423d511bab7daa44dfdd655947a1635a86ff48a",
-      "size_bytes": 38881
-    },
-    "clips/omni_mario/00489.jpg": {
-      "sha256": "676190ae9dfbd34edb1749cc3f8646b464b4c41b99a1d0d866c24954efe62f21",
-      "size_bytes": 43459
-    },
-    "clips/omni_mario/00490.jpg": {
-      "sha256": "b99a41579d335622e896052396c35fd7d9ecc9eae3707dcb5e503bba4d8e8df1",
-      "size_bytes": 44729
-    },
-    "clips/omni_mario/00491.jpg": {
-      "sha256": "932162754643a493a7fac92cafe000b20a567cdb9a151907948b23658b94b61a",
-      "size_bytes": 45099
-    },
-    "clips/omni_mario/00492.jpg": {
-      "sha256": "af06d145fa6e9f650bca3eb9b1027241df6defef3b8ed2885619adc5e5d1fe3f",
-      "size_bytes": 38479
-    },
-    "clips/omni_mario/00493.jpg": {
-      "sha256": "9d14ef801078cbb6aafd6b02442b5f34160aebfacf2324f6b11f6a1aed24e864",
-      "size_bytes": 44213
-    },
-    "clips/omni_mario/00494.jpg": {
-      "sha256": "73eb41ebf21f5b4ab0e793dc220919364de5b2b5e6c1c811565354209c5f797d",
-      "size_bytes": 44583
-    },
-    "clips/omni_mario/00495.jpg": {
-      "sha256": "e8a4f61e5e424c2e32b7327d4bef73408acd40f48252985d601300770c782414",
-      "size_bytes": 45773
-    },
-    "clips/omni_mario/00496.jpg": {
-      "sha256": "b77bd1fe5447fc7ad072f216f1d9d196faa5363ce603387d0687978a9edb6fbb",
-      "size_bytes": 38618
-    },
-    "clips/omni_mario/00497.jpg": {
-      "sha256": "1c48a3a9455b4364c84780da0b692d61c1d4d4dc66b9568194dcb2db6dea6944",
-      "size_bytes": 43610
-    },
-    "clips/omni_mario/00498.jpg": {
-      "sha256": "7288d01f15fb8c855d20fa80a2f56ebc2a1e0495d7bd0c0f867fc938670b3d4e",
-      "size_bytes": 45930
-    },
-    "clips/omni_mario/00499.jpg": {
-      "sha256": "9c7ecd8aba6f08ec70f751502ae1d0bd9e0c44cff5f27cf2ba6c0cd0464a52c0",
-      "size_bytes": 45950
-    },
-    "clips/omni_mario/00500.jpg": {
-      "sha256": "0cc6cf1eae19270ec90b8cf68400c9c7643f566122f1e4ff238dc3314dfaed39",
-      "size_bytes": 45980
-    },
-    "clips/omni_mario/00501.jpg": {
-      "sha256": "ddfc75077b8e1cfe9a2d1c2a26fd9ffccdc5ccb1be873eb0d3eb67e7b667f475",
-      "size_bytes": 45972
-    },
-    "clips/omni_mario/00502.jpg": {
-      "sha256": "0cb1889483508765633512667e2a1cbad3917ea6125dd94130883cf9aada1123",
-      "size_bytes": 46068
-    },
-    "clips/omni_mario/00503.jpg": {
-      "sha256": "734cf7d640fde2e8e9a7d48eac0259776c1741fe62018baba5c9da151134868f",
-      "size_bytes": 46169
-    },
-    "clips/omni_mario/00504.jpg": {
-      "sha256": "96d7ea84d2db2a2727fcc9b11e04fd3c272e10d616921ab91c9e923c673998d8",
-      "size_bytes": 46328
-    },
-    "clips/omni_mario/00505.jpg": {
-      "sha256": "c41543fbc1abf3d81c51c1126cbdaebdd80f341b4d8dd2a3d021e6019ad56693",
-      "size_bytes": 46311
-    },
-    "clips/omni_mario/00506.jpg": {
-      "sha256": "c6817a079538dd54ca578820f9432a82bf1e3e3bc644010e621ffb63a15f8148",
-      "size_bytes": 46356
-    },
-    "clips/omni_mario/00507.jpg": {
-      "sha256": "e29a79dca1aedc4e56ce11fd7ef68bc67d7ec1d6749aad2ce16b321e507f868a",
-      "size_bytes": 46415
-    },
-    "clips/omni_mario/00508.jpg": {
-      "sha256": "975b29e0990a81a75617ad1b6c451e2276427bd4929293eff18ca595bd62a121",
-      "size_bytes": 46505
-    },
-    "clips/omni_mario/00509.jpg": {
-      "sha256": "c416f67c2449f4520d4a958abbcb39c4ee14c966ded50832c93026c95d241d12",
-      "size_bytes": 46580
-    },
-    "clips/omni_mario/00510.jpg": {
-      "sha256": "0812ec5a22fd63a88483dd5853e83fe2b2dfcbd14b42d177416984de46e4219b",
-      "size_bytes": 46496
-    },
-    "clips/omni_mario/00511.jpg": {
-      "sha256": "0672c94aa2e3c23f337e13f3b97c7bc1470134ee6a3229238a12a9081f6b149e",
-      "size_bytes": 46459
-    },
-    "clips/omni_mario/00512.jpg": {
-      "sha256": "f694bc8e231dd21f309150b1702a21ea8db02646174dbd76313d2f29b91358dd",
-      "size_bytes": 46471
-    },
-    "clips/omni_mario/00513.jpg": {
-      "sha256": "9d1a501e217fc34c9c5b79da64e39a96fdcf9a7418637422e57b4a4d4ea05267",
-      "size_bytes": 45101
-    },
-    "clips/omni_mario/00514.jpg": {
-      "sha256": "8d1fc63614419648c0799f697834d6070a588159576d8d3984a44c999577d2a0",
-      "size_bytes": 45089
-    },
-    "clips/omni_mario/00515.jpg": {
-      "sha256": "96886abcac2383f983ad51428a1f98965081a0ba1fb2baafbc512c3cb1826969",
-      "size_bytes": 39254
-    },
-    "clips/omni_mario/00516.jpg": {
-      "sha256": "82ef5151d746027d5050cb34d60ec39fa37f3fdea65174cfa7702672ff7a7f3f",
-      "size_bytes": 45681
-    },
-    "clips/omni_mario/00517.jpg": {
-      "sha256": "42f1b279f6331e3e8f3232aa6eef179a4926aa2a1db2dd4e6c010b825d7c1649",
-      "size_bytes": 44797
-    },
-    "clips/omni_mario/00518.jpg": {
-      "sha256": "6592491cbe9b6c4a7c7f0cf1af4d1864525fafc2680681b10ed1db12268a73b1",
-      "size_bytes": 44121
-    },
-    "clips/omni_mario/00519.jpg": {
-      "sha256": "cb7422407b84cae817bbbe7c64426f1b5c1874b8400f4a5a7563e7a4835302a7",
-      "size_bytes": 45946
-    },
-    "clips/omni_mario/00520.jpg": {
-      "sha256": "69d1a7badb7f96574dbe7810df41c96fd27acb83e662ab285f7fbda428c1596f",
-      "size_bytes": 43835
-    },
-    "clips/omni_mario/00521.jpg": {
-      "sha256": "a9a05de511b7cf3942c929d2ed56dd4cb0c406f8f4e7b7cf711734f581ade93d",
-      "size_bytes": 44964
-    },
-    "clips/omni_mario/00522.jpg": {
-      "sha256": "e1bc74f4416fb90be396431f0c4a4bfe9224a00d1428929de07aa15b34355c51",
-      "size_bytes": 43260
-    },
-    "clips/omni_mario/00523.jpg": {
-      "sha256": "49a734eed03e57af9c3e2bac0fad152cf2c6731acb184fe82a91500c514c2568",
-      "size_bytes": 44943
-    },
-    "clips/omni_mario/00524.jpg": {
-      "sha256": "ed7004ac27e9eb6e50c461eada7a6ada25cc8b006f313d41c31062330935979c",
-      "size_bytes": 37518
-    },
-    "clips/omni_mario/00525.jpg": {
-      "sha256": "5e85c22d33b004ae543e97b50839a0276f7827f95e47806a771059718e6bdf8e",
-      "size_bytes": 41788
-    },
-    "clips/omni_mario/00526.jpg": {
-      "sha256": "268bc6b7627dd04fa4a18a94ccf21d52d90f8193398226541621281e0ef0852a",
-      "size_bytes": 44365
-    },
-    "clips/omni_mario/00527.jpg": {
-      "sha256": "872e0d782bd55789ed97b2253da90a2b4e999d4ebdf63e5ce3ba8e0acbe71420",
-      "size_bytes": 43950
-    },
-    "clips/omni_mario/00528.jpg": {
-      "sha256": "164777bc1fd346316cbe25460e69161cc49fa0b6edf6b5bf7d7dab02ef4a8f5f",
-      "size_bytes": 43343
-    },
-    "clips/omni_mario/00529.jpg": {
-      "sha256": "1f6377bee156dbe64d909385075fad1f6d92fd82090c74dd213bd6bdc24b3761",
-      "size_bytes": 36899
-    },
-    "clips/omni_mario/00530.jpg": {
-      "sha256": "1906c094adc223e7084e7f3ae0903a9c78ffd9e40563bb6d9558e9f99c901381",
-      "size_bytes": 36717
-    },
-    "clips/omni_mario/00531.jpg": {
-      "sha256": "38a46c4035a051518d9d13b3971552dc5b6f3eb2770d05bebf5761eb490b0efe",
-      "size_bytes": 36243
-    },
-    "clips/omni_mario/00532.jpg": {
-      "sha256": "533e685427cdc1c57d3061eaf14d5d5114f41f6add90cf294f4ff224f65584ff",
-      "size_bytes": 42460
-    },
-    "clips/omni_mario/00533.jpg": {
-      "sha256": "779945ab60f8094d86b1537fc627ea6c9b029780d3b8c539cd61c139c44e1187",
-      "size_bytes": 42945
-    },
-    "clips/omni_mario/00534.jpg": {
-      "sha256": "675122acb7b1602a3b6b86af473854cbedbcc2c459136db7fc68fafe8b8cdcff",
-      "size_bytes": 43031
-    },
-    "clips/omni_mario/00535.jpg": {
-      "sha256": "8234d48202d5f9a9b5f4853b98868addb624a09dfb62e8ba66fdc347e68c1b0f",
-      "size_bytes": 40202
-    },
-    "clips/omni_mario/00536.jpg": {
-      "sha256": "17ab32693c630af2e225dd60775c9067db0b58a0029f2256aa83d1dc876f594e",
-      "size_bytes": 36356
-    },
-    "clips/omni_mario/00537.jpg": {
-      "sha256": "0a867ed9e4332a9097b1649dd09cfe8a96d32d87aaefc1996298d4abec12576e",
-      "size_bytes": 39099
-    },
-    "clips/omni_mario/00538.jpg": {
-      "sha256": "c34f7b778612ddc916410f0d852b0f721de96bc460067f02feb78c457ffd5841",
-      "size_bytes": 39602
-    },
-    "clips/omni_mario/00539.jpg": {
-      "sha256": "3396afaafbe02171dd00c64a06005059cee762a41a12b74234f48aead44488cc",
-      "size_bytes": 38208
-    },
-    "clips/omni_mario/00540.jpg": {
-      "sha256": "f8cbb24651c1e317490539ed1e274eb990f67a038c31b70e5f7e29db7995f7d8",
-      "size_bytes": 33470
-    },
-    "clips/omni_mario/00541.jpg": {
-      "sha256": "683281d09736f3a372ab0ea4bf87f41591188db8d7e80ea5d91a92ef714c1adb",
-      "size_bytes": 36346
-    },
-    "clips/omni_mario/00542.jpg": {
-      "sha256": "740d14b4ca7155ce57220d101de8cd9c833669c1e518809d6337c64c983a1d09",
-      "size_bytes": 37562
-    },
-    "clips/omni_mario/00543.jpg": {
-      "sha256": "c62da80e4546bbaa93ac266392b8e174f419f899b17e800d675ec0d80d233c0f",
-      "size_bytes": 35601
-    },
-    "clips/omni_mario/00544.jpg": {
-      "sha256": "3e84e32ddc982b294454952f35ed73deba2b83833d8a2dac4d2b6d95aa2000ec",
-      "size_bytes": 31802
-    },
-    "clips/omni_mario/00545.jpg": {
-      "sha256": "3f150d630f444eeef7a95b9f89e240aacf7d7ae0aa226ccf2644e23004399b6a",
-      "size_bytes": 35220
-    },
-    "clips/omni_mario/00546.jpg": {
-      "sha256": "b06b2d17a30894e63d2997dadcb41eba3284f41982789784bdcb9ce44f98068b",
-      "size_bytes": 36336
-    },
-    "clips/omni_mario/00547.jpg": {
-      "sha256": "4b5584ed6e5efcf67a2ad1f7d883063325fd3ca045270cb1cf891c5a404bccf0",
-      "size_bytes": 35476
-    },
-    "clips/omni_mario/00548.jpg": {
-      "sha256": "2bbb6c0f315ed9e118983b82b8f8998c6247f879d3e718b970171d7977bf8ce2",
-      "size_bytes": 31822
-    },
-    "clips/omni_mario/00549.jpg": {
-      "sha256": "4c370ef4b8a1fd455389468a3c66053efd1f031ee6e6457403a9435c27a8e587",
-      "size_bytes": 34667
-    },
-    "clips/omni_mario/00550.jpg": {
-      "sha256": "a6c6aafe33c3bffc00639a36c0fb0b4046a11074e2befb3795fb4d4a38c25c47",
-      "size_bytes": 36014
-    },
-    "clips/omni_mario/00551.jpg": {
-      "sha256": "1e230a726dd35f7d0853e660acc3c1c16c135f8962bd842e5b9681bd1bee8c57",
-      "size_bytes": 34600
-    },
-    "clips/omni_mario/00552.jpg": {
-      "sha256": "53e10718a0c67424abdb568c2836ce922311842c35259b971dda4d420acc9d6f",
-      "size_bytes": 32510
-    },
-    "clips/omni_mario/00553.jpg": {
-      "sha256": "b4bbe08ff4589ae459429e1cec053b7287823db1291c4f1a8339c050165fabc4",
-      "size_bytes": 35926
-    },
-    "clips/omni_mario/00554.jpg": {
-      "sha256": "5ae15be6750b9c49fd6024277252d1d40f7e88259481f9009d53d01ec57d152e",
-      "size_bytes": 35159
-    },
-    "clips/omni_mario/00555.jpg": {
-      "sha256": "4484563ee28fbdc5b9cd74e12a67eae19e2cbadea0072e7f303e3a26f244b0a0",
-      "size_bytes": 34460
-    },
-    "clips/omni_mario/00556.jpg": {
-      "sha256": "654d4ee99590a4a1b2481c927304e42d134536c520fcf9c78e5fcf1110571510",
-      "size_bytes": 36777
-    },
-    "clips/omni_mario/00557.jpg": {
-      "sha256": "daa2d8a5f6bd113b97bb156db8d6e25f1d7452826358cf50d737d2044e839fd1",
-      "size_bytes": 36998
-    },
-    "clips/omni_mario/00558.jpg": {
-      "sha256": "90c76cbf37a687f596544c91dc6942d89fefb0168142b97d7b741db4457110bb",
-      "size_bytes": 36991
-    },
-    "clips/omni_mario/00559.jpg": {
-      "sha256": "dcc5bda14d95114572c04d0e3add5f91b97002d7ab93a33430012561d0077c67",
-      "size_bytes": 37060
-    },
-    "clips/omni_mario/00560.jpg": {
-      "sha256": "f20f72d660f72ff33d7ab4b2223dd45284fe31aaf7b1da5b75fbaa140711fcaa",
-      "size_bytes": 36949
-    },
-    "clips/omni_mario/00561.jpg": {
-      "sha256": "d4f2abcf1e29e23b63f2fcab465337ada27be28832aab7ba32bc4e123916267a",
-      "size_bytes": 37043
-    },
-    "clips/omni_mario/00562.jpg": {
-      "sha256": "91109ef9cc0560dfd4d605a1607b0077cc31c446d1a5fab7ee0713df0b2bea14",
-      "size_bytes": 36981
-    },
-    "clips/omni_mario/00563.jpg": {
-      "sha256": "f2b0f20a81ff7a25e50b4ec571b1f774482f202648b79a50133f0e882a5516d3",
-      "size_bytes": 37096
-    },
-    "clips/omni_mario/00564.jpg": {
-      "sha256": "07ecbd79f1278fb8ec2c2a27bba1298dde01784f158b83ae2c51c8b85e527b63",
-      "size_bytes": 36999
-    },
-    "clips/omni_mario/00565.jpg": {
-      "sha256": "7343d8d8ea87a91f4c4cac261788598f4c2054d1f42a4c7a55c1910e938e7f79",
-      "size_bytes": 37083
-    },
-    "clips/omni_mario/00566.jpg": {
-      "sha256": "383ff9075af708c684d51381b4e16530212ff38e6696621f95d090a78ca20f2b",
-      "size_bytes": 36992
-    },
-    "clips/omni_mario/00567.jpg": {
-      "sha256": "48cf7cbd1cb8e5c67e86e223517d57600d7ff4bfb2cc5e1611a848a178f583ee",
-      "size_bytes": 35703
-    },
-    "clips/omni_mario/00568.jpg": {
-      "sha256": "904e285ab389f5f76f95c7961cd1c21ea00bac914bbeef44f29e93255138110a",
-      "size_bytes": 35697
-    },
-    "clips/omni_mario/00569.jpg": {
-      "sha256": "c5da8aaee8d1e81e9452c5760c74e38d88dfc716cd0593aa328180145daa23e0",
-      "size_bytes": 35811
-    },
-    "clips/omni_mario/00570.jpg": {
-      "sha256": "a0348607abafc1ce651b71aa1d3a563e113ebcd51d46ce174728626bb499e0fd",
-      "size_bytes": 35758
-    },
-    "clips/omni_mario/00571.jpg": {
-      "sha256": "f144abc98daa7a00f27690b862f5ea091df7747a10507efed6082124e34bfe7e",
-      "size_bytes": 35790
-    },
-    "clips/omni_mario/00572.jpg": {
-      "sha256": "e1b5b7fb8d130de641f3c555c91d9acd2df0567ebca713907a71b92408519747",
-      "size_bytes": 35757
-    },
     "clips/ood_chaplin1/00001.jpg": {
       "sha256": "109e069ca63f78cf98866688ac487faaa9faaea1c7a1f74e2d4fe781e4c9754a",
       "size_bytes": 7865
@@ -40868,60 +39540,60 @@
       "size_bytes": 2199
     },
     "review/encoding.png": {
-      "sha256": "a2e287e2be29552a8c7813d82db08c5549774acebb0892fbc213e6cc65eb6405",
-      "size_bytes": 597022
+      "sha256": "bad3709c34e235af605a81fc6b493923288a59dd165e1ffe02682a19d77b3be0",
+      "size_bytes": 618314
     },
     "review/omni.png": {
-      "sha256": "b16d32e2c5c4d7e9b17152e8e0adb87752d9af00ad8e6fc72844ce58b7025442",
-      "size_bytes": 755494
+      "sha256": "02e6b8394882601d4361d3dd513e950d34643c20b28c07f5a168956d7e4730d6",
+      "size_bytes": 741156
     },
     "scenes/algonauts.mp4": {
-      "sha256": "b2c817a97458a0625fcaa5b70fda3e891766904c861b679dafa0cdd6b8b22fdd",
-      "size_bytes": 2211576
+      "sha256": "4983f7864bd8f9a4b8b4572c735b588557e76ede12833981439a8253ac4e6607",
+      "size_bytes": 2211469
     },
     "scenes/credits.mp4": {
       "sha256": "2c0a2d58fc909b3a4e63593547ffe1809532c3374af45eaac5a1b397f7388d04",
       "size_bytes": 215498
     },
     "scenes/encoding.mp4": {
-      "sha256": "4bef4c7d43af698b8caae063eaee6029a228137a5f66f5535aa2cb54c5435953",
-      "size_bytes": 5410472
+      "sha256": "464a9ed564d5f26a492810852f285309777982c906d4fdef383824a977fa6b77",
+      "size_bytes": 3761040
     },
     "scenes/hook.mp4": {
-      "sha256": "13ba21a866eb3e4fa21d3b1cdf62e769f1694668dc96ea579eb7453286814522",
-      "size_bytes": 3785197
+      "sha256": "cc1655f52c8e0764a4153ae34325970acb192c0789f46aeed7b9317fbb975e43",
+      "size_bytes": 3728931
     },
     "scenes/landscape.mp4": {
-      "sha256": "c778aa1ad6870377dfe39235a870e0d28720a2206848b716da328d84c1d004ac",
-      "size_bytes": 1378784
+      "sha256": "a710502aae21d08a736e3c0caacb3ec29b83594298080adb03a05c62067a74f5",
+      "size_bytes": 1261156
     },
     "scenes/localizers.mp4": {
-      "sha256": "f42b38a9f219814dde21b045de0464d09fbdbe247b1e5ecc25bcfe957f2e1b2a",
-      "size_bytes": 543530
+      "sha256": "6a2891f1c61634c3a8e3a88bc9ead2fdacdb6be45c63626939a8e2192b9948e7",
+      "size_bytes": 385987
     },
     "scenes/movies.mp4": {
-      "sha256": "f1c43e0395f2fedc1a9c0656b52d407e234440ac968fdeadac815e112f29ceb0",
-      "size_bytes": 7242109
+      "sha256": "c0e01648154465096876a5a6d4319cc55a69effcf6ae8187282bbdc8e9c2fcf0",
+      "size_bytes": 7242209
     },
     "scenes/omni.mp4": {
-      "sha256": "3dd2eb6dcbeeefed77a88f19f256cb02870d577e2d2c33ed1c7a6b6b1991aac0",
-      "size_bytes": 5712854
+      "sha256": "05d573e01ef91ab146725c8936bf64b1fddd332f9bd73f43b00f32a0a1816aa1",
+      "size_bytes": 4036381
     },
     "scenes/takeaway.mp4": {
-      "sha256": "59558bf7218d7c9329db7c2ea114e560bdd872215aa274ae294d0c99390e05f7",
-      "size_bytes": 366100
+      "sha256": "ebb313d6d0a376f853fc0a716a4ec24ee407ee0bfcfa740567fb1b41ebb95a2e",
+      "size_bytes": 368928
     },
     "scenes/taskscapes.mp4": {
-      "sha256": "869c357e4f3e5b2ff01eb68fc5da4e3af64f25109a8283927e42a592afbed652",
-      "size_bytes": 2241788
+      "sha256": "5e9537d3961eb0bfb0b30b357911a2006ed8b18f1234ee795f2f2ee68a9ccf2e",
+      "size_bytes": 2319325
     },
     "scenes/title.mp4": {
       "sha256": "8b916e9feb1c5cad617bcd620cda6a5f7017f5bb315bcbd6c82f64da90c4663e",
       "size_bytes": 374306
     },
     "scenes/videogames.mp4": {
-      "sha256": "e8673df73a1c92bc61e64af8c3cb27769255c928ced5aa6b632df109104ebd3f",
-      "size_bytes": 5209148
+      "sha256": "76fe1ff14b980ca4ee4627becfe2e4fc707df9ca10f1269e96164f2ccba06e76",
+      "size_bytes": 4695826
     },
     "smoke/clips/friends_dashboard/00001.jpg": {
       "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
@@ -41088,15 +39760,15 @@
       "size_bytes": 1711533
     },
     "video.mp4": {
-      "sha256": "309fea1ffe220359d70c5437f6a80627247d59b08b4497f07e20c42662fc86be",
-      "size_bytes": 38539149
+      "sha256": "bf5f1273f9f111e338b761c6c9999fd3d0ddd1dd45e1409dcfc0067aba50baf5",
+      "size_bytes": 33903876
     },
     "voice/algonauts.json": {
-      "sha256": "fdb130c33a44a92bfcd5090e6a28cccd756b432933a3d2ee4c227056615a1ef9",
-      "size_bytes": 3296
+      "sha256": "5660a0c266f9e9b8b2e6af3a0c68c2d23c8e4e902bc21edbb93293cfe93bf312",
+      "size_bytes": 3298
     },
     "voice/algonauts.wav": {
-      "sha256": "0ccbf7444769cddb8e0739578fdbf232161605e27f5ea1e778e5b25fd6527a82",
+      "sha256": "97dab91fb9387146a47ced74ef4473f42eaa68446e7bf92079766e7532690f12",
       "size_bytes": 1237362
     },
     "voice/credits.json": {
@@ -41108,90 +39780,90 @@
       "size_bytes": 576044
     },
     "voice/encoding.json": {
-      "sha256": "88fbb345c3d7dd57a4cf6fdfa28cfb8ca41b63ee8742d0df9f6aaee84d5c8473",
-      "size_bytes": 5074
+      "sha256": "9a6bbf8525195630abb087ef0a3f44118db5cb42d315333130719b7e8873834b",
+      "size_bytes": 4341
     },
     "voice/encoding.wav": {
-      "sha256": "bfc491fdb7476b899b87f3223f04950772919be7707ade38e4303d22a7eaed12",
-      "size_bytes": 1905552
+      "sha256": "eca56461f5d7e20317086d51270d6295420af49809f2eafd6292c75f2948b982",
+      "size_bytes": 1595832
     },
     "voice/hook.json": {
-      "sha256": "630b0df85753488bcbfdb0712ac8348e676c2d2827105336bd314ae9f928f36f",
-      "size_bytes": 1820
+      "sha256": "fa90970b382dae8420683f7811a817a68667a457e509508bdf68fd8c38c646d7",
+      "size_bytes": 1819
     },
     "voice/hook.wav": {
-      "sha256": "fd0d11d39e686d83041e05ff08a1808f2ba919f1a72d0be9eab2ad93b93f2f9d",
+      "sha256": "3d3def2f69a1071a00aa05703572ee201902f0f11d48a5296c612e96b12fa3bf",
       "size_bytes": 682764
     },
     "voice/landscape.json": {
-      "sha256": "32ecd22a45a6659cf6617b837ee12dd1d2c4ec9b7cd44fdf851af88842bd0bb3",
-      "size_bytes": 6028
+      "sha256": "c4f663d6dd1f6759ce7a8d38a1701dc7d6699a6380bd8de1df090ce74cf9105c",
+      "size_bytes": 5032
     },
     "voice/landscape.wav": {
-      "sha256": "e2a39a741c817a6573a251dbc328d90487a23b8c66723681df08a646f180e4bb",
-      "size_bytes": 2459742
+      "sha256": "478fa6f67a3c4eacfdffbe400ed495455947ec8fe82320eab42d21dd0beb5a65",
+      "size_bytes": 2069854
     },
     "voice/localizers.json": {
-      "sha256": "7b5933a86649e8d5e3dcefd9336267abc1feb2b1fa4bed545ab6dcaa59b14e28",
-      "size_bytes": 2446
+      "sha256": "fce47b85e1be81e3401e6297aa9d70e1212dd8021f5d4f4b1269278b8893a8de",
+      "size_bytes": 1471
     },
     "voice/localizers.wav": {
-      "sha256": "f5348511de36c7c28d1fbb83875e5605cf68217a2e36ba45f55134ecd2231c41",
-      "size_bytes": 954438
+      "sha256": "9579a025893190b0469bce506e2c6630ff275da05f8530e3b33f5c754568c2ca",
+      "size_bytes": 616464
     },
     "voice/movies.json": {
-      "sha256": "5837d5e9c217869a9d07b1998fb722517a358737ccdd96e7e78aa0ad647255cc",
-      "size_bytes": 4642
+      "sha256": "3ae96701fc2b0a065e218b8fbd12ea3151afc749bf069e7b37ff443cf3e21624",
+      "size_bytes": 4643
     },
     "voice/movies.wav": {
-      "sha256": "e13389b27daa81ab4092c56675d9ace0b726a3ea7d17971b40a5608f62202e7a",
-      "size_bytes": 1548654
+      "sha256": "e2d156aa995d1a8de02284586b625e4ea715afea2f3994be24568485d983750b",
+      "size_bytes": 1548652
     },
     "voice/omni.json": {
-      "sha256": "7260e482622af69dc55da00a2dd87f2a15c2f1316df3cdec6c662eda63030232",
-      "size_bytes": 5363
+      "sha256": "eca97b34e97c117d328d13a43c72d2937a1de079a5452c288160641f50079243",
+      "size_bytes": 3668
     },
     "voice/omni.wav": {
-      "sha256": "e340e43c31acf234b3ae7308edad784f913b683974070fc2291b219a6a15ac54",
-      "size_bytes": 1829402
+      "sha256": "c5e1bceefa200c45c218ed820793cf41d32382e449b6ed3e8fb3dcf372cd9a5d",
+      "size_bytes": 1318986
     },
     "voice/takeaway.json": {
-      "sha256": "f9bef3e544b380b376d5a66eec432f180369c2fbd492d6b838c0effdb25fcded",
-      "size_bytes": 3536
+      "sha256": "faec0e599a5cc1d30e3b3be08f7f91c3b0d600bd6b30eda78a9c2eda60f08f8e",
+      "size_bytes": 3134
     },
     "voice/takeaway.wav": {
-      "sha256": "d2c4f6f4c5e13bb2e80a1fbb7746ff5927031f687af5ac35a54e171b5f97c9e0",
-      "size_bytes": 1381380
+      "sha256": "b6f0126792ce266c085d18463c0bee8342705318f85b12606d6c2a1d8303a5cd",
+      "size_bytes": 1263314
     },
     "voice/taskscapes.json": {
-      "sha256": "720286336654b319d3339cb417a7dc22a608c7da84bea56028897d0e292451e3",
-      "size_bytes": 3695
+      "sha256": "4bf47a97047bcd44d6b5eff83f5b5e5bf4bf8814473efd99d6b1dca3496db977",
+      "size_bytes": 4162
     },
     "voice/taskscapes.wav": {
-      "sha256": "9cb86b3d5382c2bdb2926f760168829d89894e0a1059b4b0911a4aa393bbea45",
-      "size_bytes": 1362296
+      "sha256": "d9ebc1f255e671372e514f2b032d71b241d11995e007b934cf6360fbe2d305d8",
+      "size_bytes": 1398624
     },
     "voice/title.json": {
       "sha256": "97c0d008ff239270872e4b639ccb8c29ffd0ab2c9e0f33ca12207aac116d0c83",
       "size_bytes": 862
     },
     "voice/title.wav": {
-      "sha256": "05f26b1063e1c16584963cba07e18de2aea6968a5a4717e3f6b6a0af39d9444d",
+      "sha256": "2461109a3062b053a5f9009dec4f059758c96c938e29b64359a431243d49ac32",
       "size_bytes": 278840
     },
     "voice/videogames.json": {
-      "sha256": "e9bbe53a7967930f78e623c75beaa1ff333a74528c30da3240e4323441915cf2",
-      "size_bytes": 4351
+      "sha256": "e21ad8e79aa906bedeef048f95778526a0a24e895396daa70b670170d01667eb",
+      "size_bytes": 3690
     },
     "voice/videogames.wav": {
-      "sha256": "1f14343bb16a8ce138af92b6bfabc0f18840473922134100cd01d504a56385f3",
-      "size_bytes": 1403982
+      "sha256": "b1d322e6e13d9abde94a14d6f998d3fd71ce5d46d99bbe652898c3b15ea78ab3",
+      "size_bytes": 1161652
     }
   },
-  "recorded_at": "2026-12-11T03:56:38+00:00",
+  "recorded_at": "2026-12-11T15:40:52+00:00",
   "repository": {
-    "branch": "main",
-    "commit": "0b63667d8321dd9d07cfabfce315d1c4d39d7efc",
+    "branch": "full-video-scenes",
+    "commit": "537bcfcf71af0477ad152f6e3493aee7cab29038",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"

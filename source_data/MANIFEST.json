@@ -7,11 +7,11 @@
       "git": null,
       "is_symlink": false,
       "mode": "copy",
-      "mtime": "2026-12-11T00:11:34+00:00",
+      "mtime": "2026-12-12T16:41:49+00:00",
       "path": "source_data/credits/authors.json",
       "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/credits/authors.json",
-      "sha256": "a4b3b7c16da4537a72a7febc2d2b0d7242d13c1957a25bba587a25405e37f3cd",
-      "size_bytes": 980
+      "sha256": "2c7239ab7e47669117f70eb41e21d65b50f8f6b1f212a7e329765d84e2c42b8e",
+      "size_bytes": 1018
     },
     "cneuromod_tables": {
       "datalad_id": null,
@@ -203,6 +203,19 @@
       "sha256": null,
       "size_bytes": null
     },
+    "narration": {
+      "datalad_id": null,
+      "declared_source": "~/tmp/raw_audio_announcement_video",
+      "exists": true,
+      "git": null,
+      "is_symlink": false,
+      "mode": "copy",
+      "mtime": "2026-12-12T16:42:10+00:00",
+      "path": "source_data/narration",
+      "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/narration",
+      "sha256": null,
+      "size_bytes": null
+    },
     "ood_stimuli": {
       "datalad_id": "5cd5fe4c-93fb-4b34-bb8f-175e2cf5cb8f",
       "declared_source": "../cneuromod.all/ood/bids/stimuli",
@@ -248,7 +261,7 @@
       "git": null,
       "is_symlink": false,
       "mode": "copy",
-      "mtime": "2026-12-11T00:11:34+00:00",
+      "mtime": "2026-12-12T16:41:49+00:00",
       "path": "source_data/sprites",
       "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/sprites",
       "sha256": null,
@@ -261,7 +274,7 @@
       "git": null,
       "is_symlink": false,
       "mode": "copy",
-      "mtime": "2026-12-11T00:11:38+00:00",
+      "mtime": "2026-12-12T16:41:51+00:00",
       "path": "source_data/things_pictures",
       "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/things_pictures",
       "sha256": null,
@@ -272,15 +285,15 @@
       "declared_source": "../things.dash/output_data/site",
       "exists": true,
       "git": {
-        "branch": null,
-        "commit": null,
-        "dirty": true,
-        "remote": null,
+        "branch": "unsmoothed-switch",
+        "commit": "e9ebb26e843b55b15a32daa971a9fec752bdc1d7",
+        "dirty": false,
+        "remote": "git@github.com:courtois-neuromod/things.dash.git",
         "toplevel": "/home/pbellec/git/things.dash"
       },
       "is_symlink": true,
       "mode": "symlink",
-      "mtime": "2026-12-10T23:51:36+00:00",
+      "mtime": "2026-12-11T17:45:25+00:00",
       "path": "source_data/sites/things",
       "resolved_path": "/home/pbellec/git/things.dash/output_data/site",
       "sha256": null,
@@ -300,6 +313,6 @@
       "size_bytes": null
     }
   },
-  "recorded_at": "2026-12-11T00:11:38+00:00",
+  "recorded_at": "2026-12-12T16:42:11+00:00",
   "schema": "airoh/manifest/1"
 }

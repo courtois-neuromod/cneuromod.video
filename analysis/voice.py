@@ -5,8 +5,9 @@ Three backends make the voice of a scene (`voice.backend` in invoke.yaml):
 - `edge`: a scratch voice from edge-tts (Microsoft's online voices; the text of the script is
   sent to that service). Each line is synthesised on its own, trimmed of its silences, and the
   lines are joined with the pause that follows each.
-- `recorded`: the narrator's file for the scene (`voice.recorded_dir/<scene>.*`), trimmed of its
-  silences, followed by the pause of its last line.
+- `recorded`: the narrator's file for the scene (`voice.recorded_dir/<scene>.*`, cut from the
+  raw recordings by `analysis/narration.py`), trimmed of its silences, followed by the pause of
+  its last line. The pauses between its lines are the narrator's.
 - `none`: no audio. Words are timed from reading speed, so the picture can be built and timed
   before any voice exists.
 
@@ -152,12 +153,16 @@ def time_line(line, heard, t0, t1):
 # --------------------------------------------------------------------------- #
 # Audio
 # --------------------------------------------------------------------------- #
-def read_audio(path, rate=RATE):
-    """Mono float32 samples of any audio file ffmpeg reads, at `rate`."""
+def read_audio(path, rate=RATE, audio_filter=None):
+    """
+    Mono float32 samples of the audio of any file ffmpeg reads, at `rate`, through the ffmpeg
+    audio filter `audio_filter` when one is given. A video track is ignored.
+    """
     import numpy as np
 
     raw = subprocess.run([
-        "ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(path),
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(path), "-vn",
+        *(["-af", audio_filter] if audio_filter else []),
         "-f", "f32le", "-ac", "1", "-ar", str(rate), "-",
     ], check=True, capture_output=True).stdout
     return np.frombuffer(raw, np.float32).copy()

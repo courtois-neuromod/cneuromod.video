@@ -12,6 +12,7 @@ in `analysis/`, inputs in `source_data/`, results in `output_data/`. Read `tasks
 
 ```bash
 uv run invoke fetch         # link the source assets, write source_data/MANIFEST.json
+uv run invoke fetch-narration   # cut the narrator's recording of each scene (narration.cuts)
 uv run invoke run-voice --dry-run   # length of the script, per scene and in total
 uv run invoke run-voice     # voice and word times of each scene (voice.backend)
 uv run invoke run           # voice -> clips -> scenes -> audio -> video (skips what exists)
@@ -50,12 +51,18 @@ uv run invoke clean         # remove computed outputs, never source_data/
 - Nothing under `source_data/` or `output_data/` is tracked except `CONTENT.md`, `MANIFEST.json`
   and `PROVENANCE.json`. Never commit a stimulus frame, a voice file or a video, nor a game
   sprite or a logo (`source_data/sprites/`, `source_data/logos/`, `source_data/title/`).
-- Five assets are not links to a sibling folder of data: `logos` links the content of the
-  cneuromod.ca site, and `fetch-sprites`, `fetch-authors`, `fetch-title-art` and
-  `fetch-things-pictures` write `source_data/sprites/`, `source_data/credits/authors.json`,
-  `source_data/title/` and `source_data/things_pictures/` from their `source` (a slide deck,
-  the paper, a slide deck, the source_data of things.dash); `fetch-title-art` also downloads
-  the logos of CONP and of the Algonauts Project from the `url` of their entries.
+- Six assets are not links to a sibling folder of data: `logos` links the content of the
+  cneuromod.ca site, and `fetch-sprites`, `fetch-authors`, `fetch-title-art`,
+  `fetch-things-pictures` and `fetch-narration` write `source_data/sprites/`,
+  `source_data/credits/authors.json`, `source_data/title/`, `source_data/things_pictures/`
+  and `source_data/narration/` from their `source` (a slide deck, the paper, a slide deck,
+  the source_data of things.dash, a folder of raw recordings); `fetch-title-art` also
+  downloads the logos of CONP and of the Algonauts Project from the `url` of their entries.
+- The narrator's recordings are cut from code: to take another take of a scene or move a cut,
+  change its entry in `narration.cuts` (`invoke.yaml`), then `fetch-narration --scene <id>`
+  and, with the `recorded` backend, `clean-voice` and `run`. Never edit a file of
+  `source_data/narration/` by hand. With that backend the pauses inside a scene are the
+  narrator's: `pauseAfterMs` only applies after the last line of a scene.
 - The pictures of the taskscapes scene follow the THINGS page of the dashboard: never a
   stimulus, an openly licensed picture is drawn whole (no crop) and credited in the frame.
   After a rebuild of things.dash: `fetch-things-pictures`, then `clean-scenes` and `run`.
