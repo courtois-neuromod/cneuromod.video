@@ -65,11 +65,15 @@ the narration are written from their source:
 - `narration/` — the narrator's recording of each scene, `<scene>.wav` (mono, 48 kHz), cut by
   `invoke fetch-narration` out of the raw recordings (the `source` of the asset, a folder of
   unedited files with several takes and scenes per file): the segments of `narration.cuts` in
-  `invoke.yaml`, each cut in the silence near its times, high-passed at 70 Hz and brought to a
-  common speech level. `cuts.json` records, per scene, the segments as cut, the gain, and the
+  `invoke.yaml`, each cut in the silence near its times, high-passed at 70 Hz, with the steady noise of
+  the room turned down by up to `narration.denoise_db` (measured in the silences of each raw
+  recording) and brought to a common speech level. `cuts.json` records, per scene, the segments as cut, the gain, and the
   words of the script that faster-whisper did not hear in the cut. Read by `invoke run-voice`
   when `voice.backend` is `recorded`. The scenes `landscape` and `algonauts` have no file yet:
-  they are not recorded whole. Not tracked.
+  they are not recorded whole, and get the scratch voice meanwhile (`voice.fallback`). Not tracked.
+- `music/razorgirl.flac` — the track of the music bed, downloaded by `invoke fetch-music` from
+  the media server of DEF CON: "Razorgirl" by Dubvirus, DEF CON 24 soundtrack (Gravitas
+  Recordings). Copyrighted and not cleared for reuse: a draft, pending permission. Not tracked.
 - `MANIFEST.json` — what each asset resolved to, written by `invoke fetch`.
 
 This is registered-access CNeuroMod data and copyrighted stimuli. Nothing here is tracked by git

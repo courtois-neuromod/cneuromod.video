@@ -20,7 +20,7 @@
       "authors": {
         "commit": null,
         "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/credits/authors.json",
-        "sha256": "a4b3b7c16da4537a72a7febc2d2b0d7242d13c1957a25bba587a25405e37f3cd"
+        "sha256": "2c7239ab7e47669117f70eb41e21d65b50f8f6b1f212a7e329765d84e2c42b8e"
       },
       "cneuromod_tables": {
         "commit": "3fb6d567aa8fba27e0e4a1993eca1c44f1193f71",
@@ -72,6 +72,11 @@
         "resolved_path": "/home/pbellec/git/cneuromod.all/movie10/bids/stimuli",
         "sha256": null
       },
+      "narration": {
+        "commit": null,
+        "resolved_path": "/home/pbellec/git/cneuromod.video/source_data/narration",
+        "sha256": null
+      },
       "ood_stimuli": {
         "commit": "d7d8c8d875b300b244763034b638c259086ad3c9",
         "resolved_path": "/home/pbellec/git/cneuromod.all/ood/bids/stimuli",
@@ -93,7 +98,7 @@
         "sha256": null
       },
       "things_site": {
-        "commit": null,
+        "commit": "e9ebb26e843b55b15a32daa971a9fec752bdc1d7",
         "resolved_path": "/home/pbellec/git/things.dash/output_data/site",
         "sha256": null
       },
@@ -104,12 +109,12 @@
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "c97122fdeec36fd9c53a4fb8aeeeb037f75bef7ede6b0a75e55b54678c48aa94"
+    "manifest_sha256": "a4fc20b181e3981b738965c36971f84748ce909e5409168ea6461b952d0a69d9"
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "72ffc17d566d6e19572e4546d7c467e1378fe3fc1405258a4d5c6aea4e3ffb1a",
-      "size_bytes": 13763278
+      "sha256": "f884e71fa5baa5ba15b307a377a3d5a7a90a7e65133796711c97fb32dbace8e5",
+      "size_bytes": 27219244
     },
     "clips/algonauts_figures/00001.jpg": {
       "sha256": "c63023ca6b453d9b8b1085e5afa140ae15416013e16ae4246fc4eb8a90df5687",
@@ -14471,26 +14476,6 @@
       "sha256": "19c10b2ab7bac42fde97fc6878d88797d9cc37a31d6775c5778a3b1c8c9a2817",
       "size_bytes": 45602
     },
-    "clips/encoding_friends/00495.jpg": {
-      "sha256": "53bffe86e28338b6612624e2a78a79dacec1800edb5a994d196f92ca31c56b1b",
-      "size_bytes": 44957
-    },
-    "clips/encoding_friends/00496.jpg": {
-      "sha256": "d67fe9b4ec3a41aaad74cc88ebcce5d0ed20fa057347995ad46e9d53e12a5472",
-      "size_bytes": 44008
-    },
-    "clips/encoding_friends/00497.jpg": {
-      "sha256": "fb35f48c356a691ef0bb39c5de484865d3cfe67bce34f85b78493da666f25e27",
-      "size_bytes": 44899
-    },
-    "clips/encoding_friends/00498.jpg": {
-      "sha256": "5e26c538a2c1047a8281c76265a4003e635d2f5c175123b8a7dab55da824903d",
-      "size_bytes": 45606
-    },
-    "clips/encoding_friends/00499.jpg": {
-      "sha256": "37499faa9755c802a55c588e80fc0aded49aed88c0a9d79d0f8aa94582d28722",
-      "size_bytes": 46162
-    },
     "clips/friends_dashboard/00001.jpg": {
       "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
       "size_bytes": 180885
@@ -16379,54 +16364,6 @@
       "sha256": "988019bdd19d3f0d6c15f52d8e032298794f04273b74a3fccb52ee110b753574",
       "size_bytes": 198571
     },
-    "clips/friends_dashboard/00473.jpg": {
-      "sha256": "fbcafe400e866cffe8195a27c196f4a02fcc41d6cfbb831df9ac464b37331fe8",
-      "size_bytes": 153963
-    },
-    "clips/friends_dashboard/00474.jpg": {
-      "sha256": "899dee7eca4406990b47abaf76e5ad53e42f7e0767454b5924b610b4c0e495c6",
-      "size_bytes": 148170
-    },
-    "clips/friends_dashboard/00475.jpg": {
-      "sha256": "6ac087f15606508f4a18f774a11faa6146bd7da66929ad6f2e021ed6e66d6a51",
-      "size_bytes": 151766
-    },
-    "clips/friends_dashboard/00476.jpg": {
-      "sha256": "9a180d33355022d76478d2dad4ea41a9253a8d3c87ed58bf3721ef748b7b8e17",
-      "size_bytes": 188620
-    },
-    "clips/friends_dashboard/00477.jpg": {
-      "sha256": "b9f594d50905a899d6ba649d44d1e1b65d6a921d1b20ed3535b1316a464bc8c2",
-      "size_bytes": 203791
-    },
-    "clips/friends_dashboard/00478.jpg": {
-      "sha256": "c8e7e33580080989d5f413194025e7c947bc7a46c9483785b56965ec31a33d30",
-      "size_bytes": 149197
-    },
-    "clips/friends_dashboard/00479.jpg": {
-      "sha256": "cec3a87c40d172699cbe185cb9523455e08182c55426aa9a1a93430566b1d8a1",
-      "size_bytes": 154673
-    },
-    "clips/friends_dashboard/00480.jpg": {
-      "sha256": "36daf6caef46d96911560d17c2f6c8a82ff3c25ccd6a160ac99c0e5b978c2a59",
-      "size_bytes": 153976
-    },
-    "clips/friends_dashboard/00481.jpg": {
-      "sha256": "132355207dc8bb1acf76c86c1e5fc98b79521b24025d1567862c22fdbee4c550",
-      "size_bytes": 187954
-    },
-    "clips/friends_dashboard/00482.jpg": {
-      "sha256": "804a69605da5e1f94a67ca6792d91f2ce2e748c6d13e81a03753f898eb63c7df",
-      "size_bytes": 191018
-    },
-    "clips/friends_dashboard/00483.jpg": {
-      "sha256": "6f47a404e24b6ce21f4a4f5227e7f3180066e7df118d8fa4e0a0a44c4f54e931",
-      "size_bytes": 148903
-    },
-    "clips/friends_dashboard/00484.jpg": {
-      "sha256": "fa9369f6e0404fb03434324122f829a4a9eb77fd5083450269d8d05ec51ce287",
-      "size_bytes": 146818
-    },
     "clips/friends_s1/00001.jpg": {
       "sha256": "ce09817f237f3ca2977093010e0dd436c874d849bbf60b9af8ddc4ff4853a575",
       "size_bytes": 10858
@@ -16962,62 +16899,6 @@
     "clips/friends_s1/00134.jpg": {
       "sha256": "8cbbdf9d58a4263926bc53885b79adf7c95e4a354f03312713b3c65a4887db22",
       "size_bytes": 18146
-    },
-    "clips/friends_s1/00135.jpg": {
-      "sha256": "19f0b2aa118a9968133ed8a3baa0d899e148cafc951334ca129b4c64300a1770",
-      "size_bytes": 18271
-    },
-    "clips/friends_s1/00136.jpg": {
-      "sha256": "bfc246befa30bf27c8ca4cabe8421a7d1814fbb7ff86b05c3726c257aab962a9",
-      "size_bytes": 18122
-    },
-    "clips/friends_s1/00137.jpg": {
-      "sha256": "9f03bdcf4e7721f3c5f5df55191978c179461fe4ec9fdf8d93b4553301adb158",
-      "size_bytes": 18197
-    },
-    "clips/friends_s1/00138.jpg": {
-      "sha256": "723647f02ce9067bb95f8d64d4f42416490a0b6252d5bf18e66a69fe78c98377",
-      "size_bytes": 18135
-    },
-    "clips/friends_s1/00139.jpg": {
-      "sha256": "84878729d08cec7e7ff2f65fa24c011d53ccf1ae4af12e350432b06066baee47",
-      "size_bytes": 18133
-    },
-    "clips/friends_s1/00140.jpg": {
-      "sha256": "a41c615f86b38d16862c3ce410f960a4f8a4141430e39054954d47388d9a9ee9",
-      "size_bytes": 18069
-    },
-    "clips/friends_s1/00141.jpg": {
-      "sha256": "8652d3d67fd4861d3796767913f64b73b92417b5b87ad96553b975364aa426dd",
-      "size_bytes": 18116
-    },
-    "clips/friends_s1/00142.jpg": {
-      "sha256": "dfb1e7dd529bb4b67ad6d145862884afd3124f375843b7ead4ffbe461d864dd4",
-      "size_bytes": 18071
-    },
-    "clips/friends_s1/00143.jpg": {
-      "sha256": "cc456ea3d6c3b2bef03506e77eb528c72d8c172541f0fa6b7a685d35104b3a95",
-      "size_bytes": 18139
-    },
-    "clips/friends_s1/00144.jpg": {
-      "sha256": "8af69837ea74de17df01635de709fb8a7eeb369a9131aba7022653845eba4a1a",
-      "size_bytes": 18271
-    },
-    "clips/friends_s1/00145.jpg": {
-      "sha256": "0474b4c42519e59f7514c085d7e2113a5406551ba7cbf194c747989096d3821f",
-      "size_bytes": 18234
-    },
-    "clips/friends_s1/00146.jpg": {
-      "sha256": "faff593eb0a4fa409d7aa44d63e4bc0a25f2e085b8146bb11bf50ee6748b6761",
-      "size_bytes": 18263
-    },
-    "clips/friends_s1/00147.jpg": {
-      "sha256": "705724340f3d46dbe7d57873349ced43c01bb6e2b5c0b7eb9f5e24f641c5bc31",
-      "size_bytes": 18336
-    },
-    "clips/friends_s1/00148.jpg": {
-      "sha256": "3cafa5073279965f136f30c333de9bbb388dd146cf73709b7a76b71445aa30c1",
-      "size_bytes": 18193
     },
     "clips/friends_s2/00001.jpg": {
       "sha256": "57db22fc742a314da34b89894bfde6830272f2c034aee33b09f6fe35224a8871",
@@ -17555,62 +17436,6 @@
       "sha256": "aaac20f6dc44b5a26e97af3f1d369fae1ca7b76363ce644c8b2b3367532c7d3d",
       "size_bytes": 14416
     },
-    "clips/friends_s2/00135.jpg": {
-      "sha256": "c8321fcaef281ae1ff06d2f1ae4c53a314b0d3ac3e05d3d39b4ba19706b875d6",
-      "size_bytes": 14611
-    },
-    "clips/friends_s2/00136.jpg": {
-      "sha256": "f7ec77a2e7a5f72e911e9eb6572d5dffaaa9c5c07c89334a4138230c3b409ca9",
-      "size_bytes": 14540
-    },
-    "clips/friends_s2/00137.jpg": {
-      "sha256": "9784ba055e04cf91abbec5d2a0e07d8c4fa753c2f9bce1ec2b9eed3313a9d7d3",
-      "size_bytes": 14471
-    },
-    "clips/friends_s2/00138.jpg": {
-      "sha256": "5e434a1f1dcc878734dbcba63dd5d2fc69aab442454663ed086114ea422c6818",
-      "size_bytes": 14409
-    },
-    "clips/friends_s2/00139.jpg": {
-      "sha256": "6238a3a7e50867db77ca6326513b51971cfc3c2c993cc5699e111691e6caf0c6",
-      "size_bytes": 14207
-    },
-    "clips/friends_s2/00140.jpg": {
-      "sha256": "93682d9f0b36539ca1b81c735237d8ee00afab41af419cd180d09f7b2deceb9a",
-      "size_bytes": 14479
-    },
-    "clips/friends_s2/00141.jpg": {
-      "sha256": "bba554629c1d1ca78e7e93f36672c99513ef8a3156ecc0ac1b3917043644061e",
-      "size_bytes": 14380
-    },
-    "clips/friends_s2/00142.jpg": {
-      "sha256": "d816d393a387706b3d36afac88236aa46bd547d5c9731f3d958179fca92f6d9f",
-      "size_bytes": 14373
-    },
-    "clips/friends_s2/00143.jpg": {
-      "sha256": "4d6502cdfe90023d631684a95039aba054931f03ab592bd36fab8fc9270ce188",
-      "size_bytes": 14192
-    },
-    "clips/friends_s2/00144.jpg": {
-      "sha256": "c73b5a23928016f0423e6c7b026838c7c806c25b3c94637d7699b0e36738c366",
-      "size_bytes": 14545
-    },
-    "clips/friends_s2/00145.jpg": {
-      "sha256": "43928a00afa972153b9bdcb6adbc5091d95fc29c3f0669be3f56873079ba0df9",
-      "size_bytes": 14656
-    },
-    "clips/friends_s2/00146.jpg": {
-      "sha256": "55146fa2760a571497a4f18b9bde2a71bfa9de5287a2b2d27b435cfd5f88cb8a",
-      "size_bytes": 14730
-    },
-    "clips/friends_s2/00147.jpg": {
-      "sha256": "8fcaf1f54aaeb8136236f34bc087a61cada9afbd71eccaad53568a21c9b65c36",
-      "size_bytes": 14818
-    },
-    "clips/friends_s2/00148.jpg": {
-      "sha256": "4a729677acd233a0be878838dece2372a42fb8c2e1ffdb19f7e74ef80bf835a6",
-      "size_bytes": 14737
-    },
     "clips/friends_s3/00001.jpg": {
       "sha256": "aab03030f20fb85c3ce0a204e1a7fdacb093bbf725791eaf3d3f83b8f4e57355",
       "size_bytes": 17191
@@ -18146,62 +17971,6 @@
     "clips/friends_s3/00134.jpg": {
       "sha256": "688a2f6ad93143f727b3a43d29162131eb6b1b647b0fa4d14472c4bdf39b4a29",
       "size_bytes": 18288
-    },
-    "clips/friends_s3/00135.jpg": {
-      "sha256": "2d8348fe2264c85e8beac5eaafe7e8a9be307d501aaca591875092d072ae3bed",
-      "size_bytes": 18377
-    },
-    "clips/friends_s3/00136.jpg": {
-      "sha256": "ff4c9078a89e77c6c58ed464f2911800d27718144b6e7ea30d2f466e01cce1f0",
-      "size_bytes": 18637
-    },
-    "clips/friends_s3/00137.jpg": {
-      "sha256": "9b97c618305a1f1b13c10aeadea95cf7fb2b9f1fcd627559854501eeff285ff3",
-      "size_bytes": 18405
-    },
-    "clips/friends_s3/00138.jpg": {
-      "sha256": "19dad967cb8fcace48b39014c88f0f72dee327d73f21be0b6c76c6f2ae6686f7",
-      "size_bytes": 18209
-    },
-    "clips/friends_s3/00139.jpg": {
-      "sha256": "161d64dee9eaa084e26eca361acc05e90c40cdfba967af65e996d869024b793b",
-      "size_bytes": 17895
-    },
-    "clips/friends_s3/00140.jpg": {
-      "sha256": "3ca19fcb3bbf4503ebcebc0841a9c8e83804cedeed469d0f18536f5048c2168b",
-      "size_bytes": 17807
-    },
-    "clips/friends_s3/00141.jpg": {
-      "sha256": "663af4ada19c252a45ae191570b49663e04b18a549b59ba675ab3d7c61dd3dd6",
-      "size_bytes": 18371
-    },
-    "clips/friends_s3/00142.jpg": {
-      "sha256": "426efd599d3627f2c569ee20cbf453aa9fd62782ee4814c4c4797f95c0336c40",
-      "size_bytes": 18485
-    },
-    "clips/friends_s3/00143.jpg": {
-      "sha256": "86c881bb17d472cd936be634ac1f0b15a19b2d0ab165fc1fc9e80f53b5dc24ee",
-      "size_bytes": 18455
-    },
-    "clips/friends_s3/00144.jpg": {
-      "sha256": "913dbc9ac54c4a6f1c240c7bd1c537fb4a19161ce4138a5d71d2821066a5ffe7",
-      "size_bytes": 17814
-    },
-    "clips/friends_s3/00145.jpg": {
-      "sha256": "a352e9cb50cbea16cdf5937d80614ff0d5e2292f5935c7fd11608b6135310144",
-      "size_bytes": 17821
-    },
-    "clips/friends_s3/00146.jpg": {
-      "sha256": "22a7be048f796bddc9d51f3da103bfc113a0aac217ed1d950918584b42ae047f",
-      "size_bytes": 18564
-    },
-    "clips/friends_s3/00147.jpg": {
-      "sha256": "85c81a655673218bf1f287541f335efe0975499e85192b603936862871428f11",
-      "size_bytes": 18683
-    },
-    "clips/friends_s3/00148.jpg": {
-      "sha256": "e34feefcc3309d3e16c6de81eb2cfd09d4e75da69fed74050fb846bc16a3d5ef",
-      "size_bytes": 18696
     },
     "clips/friends_s5/00001.jpg": {
       "sha256": "ad657471ee3c15f162e38137b33505e38b12dcad103fd8c4569eafee175fa0ca",
@@ -18739,62 +18508,6 @@
       "sha256": "439cd8fcbc5e3fbd94172dbf7767d6b9f6294a6fb78cd9eb47bc015c7d29128b",
       "size_bytes": 13682
     },
-    "clips/friends_s5/00135.jpg": {
-      "sha256": "4f36c634291867b2f852c84243fc198bec833d1b5a24895733f359a11f57647b",
-      "size_bytes": 13466
-    },
-    "clips/friends_s5/00136.jpg": {
-      "sha256": "db90dab8334fccbb68093449b498e00a2ebb3c2f0962e1e2c007c45f16c5ddfe",
-      "size_bytes": 13431
-    },
-    "clips/friends_s5/00137.jpg": {
-      "sha256": "9dd34f78cea0eb811ebdf75645235faa2cc9892d3b051429030c218d7ada8208",
-      "size_bytes": 13435
-    },
-    "clips/friends_s5/00138.jpg": {
-      "sha256": "ebe08bb302c044b47386a3ed59995f2160db5b17a08d3b5efa84c34d9f8d6206",
-      "size_bytes": 13600
-    },
-    "clips/friends_s5/00139.jpg": {
-      "sha256": "eeab835050b3f5d486ed8e027e9ce62df1d98e9da4186c720bd0a0a724c27988",
-      "size_bytes": 13533
-    },
-    "clips/friends_s5/00140.jpg": {
-      "sha256": "2768c85c4913552b73247a1c138084765d7b01df10412d09474c346aaab5b889",
-      "size_bytes": 13591
-    },
-    "clips/friends_s5/00141.jpg": {
-      "sha256": "2768c85c4913552b73247a1c138084765d7b01df10412d09474c346aaab5b889",
-      "size_bytes": 13591
-    },
-    "clips/friends_s5/00142.jpg": {
-      "sha256": "516329f13c636d7cafb4047fca857306d37ecd2679d3b72e1f330b7207f0eb40",
-      "size_bytes": 13597
-    },
-    "clips/friends_s5/00143.jpg": {
-      "sha256": "69907b4c001b501a108a54e8c3f459e036b460ebf4db4ca0c5109012320132cd",
-      "size_bytes": 13746
-    },
-    "clips/friends_s5/00144.jpg": {
-      "sha256": "4fd9f70faa7006c9eab263c1a8293a1d9dcd3c8ccb88f84eca3a617d41538237",
-      "size_bytes": 13595
-    },
-    "clips/friends_s5/00145.jpg": {
-      "sha256": "f45e1ce7b3cc1d3ee9a421248e5f8bd6d62db602a57a8bd64ae95f6c2196e681",
-      "size_bytes": 13588
-    },
-    "clips/friends_s5/00146.jpg": {
-      "sha256": "5499278e246c678f244df220cdae8387a4ba6a8ac7604fa9d3b8d93f93541f08",
-      "size_bytes": 13517
-    },
-    "clips/friends_s5/00147.jpg": {
-      "sha256": "fb4156c1a0f8bb579ebcf4512ff363f34f2ee87d488b7f78a0ee6ee473e44b8f",
-      "size_bytes": 13725
-    },
-    "clips/friends_s5/00148.jpg": {
-      "sha256": "cd7e6189739b58979b2ef608eef1c02a90b9eb8eca9f1cc1423d297378aaba86",
-      "size_bytes": 13551
-    },
     "clips/friends_s6/00001.jpg": {
       "sha256": "b9352cebb0a5531e58185d74efefeb542738ce5fcc5ff620ce382408cfd0ecc0",
       "size_bytes": 8717
@@ -19330,62 +19043,6 @@
     "clips/friends_s6/00134.jpg": {
       "sha256": "cbeb6f3742ca516e454cbfdb0662f77e4e0e2dfa81a2f9498ca8469749428fee",
       "size_bytes": 8645
-    },
-    "clips/friends_s6/00135.jpg": {
-      "sha256": "b91fbe696da5b5335ea1cdafa3cfafd2d8f509b1b8e69bf91029f8417f3ffa5d",
-      "size_bytes": 8843
-    },
-    "clips/friends_s6/00136.jpg": {
-      "sha256": "70aab7f81742bedfd9e1dc2c8d025a99675098fc2c20956edc0372dec46c6df5",
-      "size_bytes": 9068
-    },
-    "clips/friends_s6/00137.jpg": {
-      "sha256": "eb72a8cebbd755ff5410853196fc75eb75d4acc3482964263085425de5975594",
-      "size_bytes": 8790
-    },
-    "clips/friends_s6/00138.jpg": {
-      "sha256": "ba6e5a31410822fab0bcddb8f051714b6a7bd389b9dba5ae0264ae324f16d9e4",
-      "size_bytes": 8570
-    },
-    "clips/friends_s6/00139.jpg": {
-      "sha256": "21ec3c6c413f6cc03bc382600c96e1e794c719e234bd6f29919f9f5bed743cb8",
-      "size_bytes": 8525
-    },
-    "clips/friends_s6/00140.jpg": {
-      "sha256": "4dc71de3a7c2a5f4bf0851e11889f107e0d92ab072b15bf9afd4af23d14f2655",
-      "size_bytes": 8956
-    },
-    "clips/friends_s6/00141.jpg": {
-      "sha256": "06ad24a6b3eec2439bd0fa60449083540f57b406fcd4fb05dc126b6d03dbadfa",
-      "size_bytes": 8763
-    },
-    "clips/friends_s6/00142.jpg": {
-      "sha256": "a7afa427015d0cc8824738712ce6bacf109b933e000b375d5c63dafa9e3edb71",
-      "size_bytes": 8656
-    },
-    "clips/friends_s6/00143.jpg": {
-      "sha256": "a76a7066bced7fc90dc2672b16c7b4efcc30573b3cd5286d36300fb275989775",
-      "size_bytes": 8104
-    },
-    "clips/friends_s6/00144.jpg": {
-      "sha256": "55cb5aeff6ef02aa1fd8489250c2dbb3b5ea578ad1f75393b71eb2b96f4a9b37",
-      "size_bytes": 8032
-    },
-    "clips/friends_s6/00145.jpg": {
-      "sha256": "f9786e2bba8ebd7003214851029fb733036fe64a94062fd645b3fc4051b45089",
-      "size_bytes": 8618
-    },
-    "clips/friends_s6/00146.jpg": {
-      "sha256": "b6e76bbf53451d7960bd6baad9beac15baa2fc67b91ebcfbc1a549ebdd09f1eb",
-      "size_bytes": 8617
-    },
-    "clips/friends_s6/00147.jpg": {
-      "sha256": "01c47a839cfcf61be59f7e38f2c65d06d5af5ee59eb0ef19a28e7f68f2ce0ac1",
-      "size_bytes": 8477
-    },
-    "clips/friends_s6/00148.jpg": {
-      "sha256": "f10c69e695697398dbabcd99c8a69dc1c411b8e600e92ebc15a4ad8883552066",
-      "size_bytes": 7957
     },
     "clips/game_mario/00001.jpg": {
       "sha256": "467b917d8da1dba11705ff8ac58675cb14bf7c8683324dd2e456ec37613db75c",
@@ -20562,22 +20219,6 @@
     "clips/game_mario/00294.jpg": {
       "sha256": "68cee70890d5c5512b81c8f1eff99387c88a0b948d335781f3122c233792e2e4",
       "size_bytes": 64308
-    },
-    "clips/game_mario/00295.jpg": {
-      "sha256": "6f68773a181ffe856b4619c17e9b4ecead48f06f9e26320715f6d82c16530595",
-      "size_bytes": 63278
-    },
-    "clips/game_mario/00296.jpg": {
-      "sha256": "848ef2158072258e4248cd09fc355987add60e9a98c8a36e20d6e2518bd6385f",
-      "size_bytes": 62268
-    },
-    "clips/game_mario/00297.jpg": {
-      "sha256": "b14ea3ac57c37cf6f64ca594285a3fd4d63612db1decd8c4a58dd176e811bceb",
-      "size_bytes": 61089
-    },
-    "clips/game_mario/00298.jpg": {
-      "sha256": "ebd5f65035cbf89dff6c0619d5dc684c34a6ca89da438206475f16ea52842c8c",
-      "size_bytes": 59714
     },
     "clips/game_mario3/00001.jpg": {
       "sha256": "8b598193430376bc52268af162918855cf199726853252ab8f8c7c91e2201b00",
@@ -24075,66 +23716,6 @@
       "sha256": "6af6936cd3769b82ca2f364fc0716842d6f19cfc059aec358f9ed9f9dd6a895e",
       "size_bytes": 20440
     },
-    "clips/hook_chandler/00200.jpg": {
-      "sha256": "6af6936cd3769b82ca2f364fc0716842d6f19cfc059aec358f9ed9f9dd6a895e",
-      "size_bytes": 20440
-    },
-    "clips/hook_chandler/00201.jpg": {
-      "sha256": "c578aa9f7a3653ff4d63a2a681635716a741a872e5b1f8a00a9c278d807b9ff5",
-      "size_bytes": 20059
-    },
-    "clips/hook_chandler/00202.jpg": {
-      "sha256": "f94aba793422b1c23d7f3d991f1099f0904d6ee68a95a903b0daa0e2d345f4ff",
-      "size_bytes": 20173
-    },
-    "clips/hook_chandler/00203.jpg": {
-      "sha256": "f94aba793422b1c23d7f3d991f1099f0904d6ee68a95a903b0daa0e2d345f4ff",
-      "size_bytes": 20173
-    },
-    "clips/hook_chandler/00204.jpg": {
-      "sha256": "7d48941999ffd9e5ab5b6f0a3888c3512ccdf35c7fc2b64f4effadb22d732c91",
-      "size_bytes": 19997
-    },
-    "clips/hook_chandler/00205.jpg": {
-      "sha256": "7d48941999ffd9e5ab5b6f0a3888c3512ccdf35c7fc2b64f4effadb22d732c91",
-      "size_bytes": 19997
-    },
-    "clips/hook_chandler/00206.jpg": {
-      "sha256": "6965d5728b303a51bb26174d286622a84203c942c4372ed7fcae8cef84400a86",
-      "size_bytes": 20281
-    },
-    "clips/hook_chandler/00207.jpg": {
-      "sha256": "021f2a54c9a13cd5e1dcb9ae41c806d151b494c05bbf9ce452e0c1d66773421d",
-      "size_bytes": 19643
-    },
-    "clips/hook_chandler/00208.jpg": {
-      "sha256": "021f2a54c9a13cd5e1dcb9ae41c806d151b494c05bbf9ce452e0c1d66773421d",
-      "size_bytes": 19643
-    },
-    "clips/hook_chandler/00209.jpg": {
-      "sha256": "62ab5a5a5bc3242cc8b1f9e8abc986bd15b89f32ae82354e981e146f6d56fc5d",
-      "size_bytes": 19779
-    },
-    "clips/hook_chandler/00210.jpg": {
-      "sha256": "4f81fb80f53a64f8f27afc221756efd6308a6f1c55300a504a841a153dd47681",
-      "size_bytes": 19738
-    },
-    "clips/hook_chandler/00211.jpg": {
-      "sha256": "4f81fb80f53a64f8f27afc221756efd6308a6f1c55300a504a841a153dd47681",
-      "size_bytes": 19738
-    },
-    "clips/hook_chandler/00212.jpg": {
-      "sha256": "e7f1d8f9fcf5970f21bb4c1612076eee83c199b10edb14045a488232880a06b0",
-      "size_bytes": 19894
-    },
-    "clips/hook_chandler/00213.jpg": {
-      "sha256": "d2e3c6bceb6bd8faf05b5d04adfd30bb1adef35a7fdd9e95add7090d6075123f",
-      "size_bytes": 19745
-    },
-    "clips/hook_chandler/00214.jpg": {
-      "sha256": "8b60a17be44cba11563cd03f8e014a9c350ea6171d8b242de09946251acc2d86",
-      "size_bytes": 19926
-    },
     "clips/hook_joey/00001.jpg": {
       "sha256": "635469ae7c0422d642aa8035b4ab6490b6a6c6a40f945b6e1af743c72663446a",
       "size_bytes": 8936
@@ -24930,66 +24511,6 @@
     "clips/hook_joey/00199.jpg": {
       "sha256": "0d01d090c1ade53c23927c0a7c802696c25369451a68f8567606b4c58b58c826",
       "size_bytes": 8942
-    },
-    "clips/hook_joey/00200.jpg": {
-      "sha256": "2728447a505b6cc8eded09d766258448ea374ba482c55931c7ebf49a5491906c",
-      "size_bytes": 8986
-    },
-    "clips/hook_joey/00201.jpg": {
-      "sha256": "6983c3c804f9cc4fb8eaaf46d5d6ef51519f7907275df478aed365e6e9da7e3c",
-      "size_bytes": 8928
-    },
-    "clips/hook_joey/00202.jpg": {
-      "sha256": "c75f83cf2a1eb1508b773af8b98b0ea7794976d9c9c51fd43278b61a590cbcfb",
-      "size_bytes": 8673
-    },
-    "clips/hook_joey/00203.jpg": {
-      "sha256": "d5eacd363ec621400359c19825f6dbbb05c62c20de34aef8a0e6b1e152ba0f76",
-      "size_bytes": 8754
-    },
-    "clips/hook_joey/00204.jpg": {
-      "sha256": "8fc87512027372192e5666e9f186ccd6ae56ecb5ac1dc2e9acde968efdde8055",
-      "size_bytes": 9144
-    },
-    "clips/hook_joey/00205.jpg": {
-      "sha256": "bf4979a1ac6bcfe0fea19cab3474df6e4ff358cc68667d09820c789182ff5b8b",
-      "size_bytes": 9263
-    },
-    "clips/hook_joey/00206.jpg": {
-      "sha256": "ac1a3117753d1cc09e08d1cb7a52e2717d9858a9b3fb7dab21f1f7f4a7762d31",
-      "size_bytes": 9355
-    },
-    "clips/hook_joey/00207.jpg": {
-      "sha256": "2de78585ea73c39fe9aeb1dbccbaa890c9d5a95f8f782bc7b12d3350e3111670",
-      "size_bytes": 8902
-    },
-    "clips/hook_joey/00208.jpg": {
-      "sha256": "e0b1bdf309fd2316a394a6797d864b655a3f292d6a9b28d76d7fc742802b5489",
-      "size_bytes": 8772
-    },
-    "clips/hook_joey/00209.jpg": {
-      "sha256": "1d96c5f90923230c32b04825f9afb402cddf65391b2b801183acae744ddf4700",
-      "size_bytes": 9005
-    },
-    "clips/hook_joey/00210.jpg": {
-      "sha256": "86415788d72152387a8ab6e96ce22a97569c5d024baa0e2b5ef42b5e83a2f06b",
-      "size_bytes": 8583
-    },
-    "clips/hook_joey/00211.jpg": {
-      "sha256": "24a9621019112b2b30c5600a861c1b7e0f4730bd58cccd1736a4df9f1f18dc40",
-      "size_bytes": 8736
-    },
-    "clips/hook_joey/00212.jpg": {
-      "sha256": "40d028c4e184613973e0e22bf676e345bf63c42e4326db1cb094ad35aead44ff",
-      "size_bytes": 8392
-    },
-    "clips/hook_joey/00213.jpg": {
-      "sha256": "59e9ce7ea5c1f16b54a166166904fb9e52d2accc50f49cfbe8c223b22444fda7",
-      "size_bytes": 8459
-    },
-    "clips/hook_joey/00214.jpg": {
-      "sha256": "51466fcb17c4c6c831ab167bb7c93fdf20f41feb60df98b1b02819138c36b433",
-      "size_bytes": 9016
     },
     "clips/hook_monica/00001.jpg": {
       "sha256": "e075580baf5840be9b0c174da1661049c75853dc7bb8876add2e93f420ad5fc4",
@@ -25787,66 +25308,6 @@
       "sha256": "b4919ab288a527adbcde5b7a9711dc902724a17525e1ef4f1d7ff5b1fea33e5b",
       "size_bytes": 18397
     },
-    "clips/hook_monica/00200.jpg": {
-      "sha256": "160e37e3833df1421be74b4f6e3f7af344cee01b280d4de851086d58265a314b",
-      "size_bytes": 18284
-    },
-    "clips/hook_monica/00201.jpg": {
-      "sha256": "ae162d8972569893d4409a179b616a2333fcd2315d7c6c68f30e16ef7cf933d8",
-      "size_bytes": 18213
-    },
-    "clips/hook_monica/00202.jpg": {
-      "sha256": "947e73b2267e03d670cf538f30e1afeed304cdd2f2b878756994688d8c1b1fd5",
-      "size_bytes": 18780
-    },
-    "clips/hook_monica/00203.jpg": {
-      "sha256": "7c9aed6c9b737d1eb107db696653cbce6ab9ccd19bf05e731aee5b97d7cf46aa",
-      "size_bytes": 18495
-    },
-    "clips/hook_monica/00204.jpg": {
-      "sha256": "24ac0ab61d56d19b6ca9c554d8230e26b94b296aa02eac47adac612011536675",
-      "size_bytes": 18557
-    },
-    "clips/hook_monica/00205.jpg": {
-      "sha256": "9a96aa3235cae97bf7843d17fccf6d864a870030384f90f03f1cb8e28cb38fab",
-      "size_bytes": 18448
-    },
-    "clips/hook_monica/00206.jpg": {
-      "sha256": "147d013a697a564f39e7b791533746bb41e856d5eabd123bc8a26501c890dc83",
-      "size_bytes": 18565
-    },
-    "clips/hook_monica/00207.jpg": {
-      "sha256": "c7b47962296d52c26ada0264d7f376cc685a1e57d77b543ba830fa3993927a7a",
-      "size_bytes": 18576
-    },
-    "clips/hook_monica/00208.jpg": {
-      "sha256": "86c639ac229bf42f108198eede3f155e38815aab65f1a1acaf6c7e2cee263b96",
-      "size_bytes": 18742
-    },
-    "clips/hook_monica/00209.jpg": {
-      "sha256": "4fda2c28fcf91fda927a12bccaa9c727fba0e8494d7b1bfc6edd5285f5f94985",
-      "size_bytes": 18553
-    },
-    "clips/hook_monica/00210.jpg": {
-      "sha256": "e07ccb9eade1e74fb10d81245a910a076228f9f411db2216f84fb774a5c48ef3",
-      "size_bytes": 18600
-    },
-    "clips/hook_monica/00211.jpg": {
-      "sha256": "39f69fa431d814dcb9d03caec6abf1eb80287dc99c16dda016027b4c7d02129d",
-      "size_bytes": 18348
-    },
-    "clips/hook_monica/00212.jpg": {
-      "sha256": "b88ef8b9b5abc3b6bd5932af8494bfbb74d1d210038c70e37372338793513990",
-      "size_bytes": 18740
-    },
-    "clips/hook_monica/00213.jpg": {
-      "sha256": "26e4b5908b76dfca4700e468ddd5a9d60d751a47b6675b3fceb13d4c373c5aeb",
-      "size_bytes": 18705
-    },
-    "clips/hook_monica/00214.jpg": {
-      "sha256": "45a6a2b6affd64448ddb93003306fb3c8e749311da77262150710dc26fccaf38",
-      "size_bytes": 19025
-    },
     "clips/hook_phoebe/00001.jpg": {
       "sha256": "e45ea9388cb5d85c9df2ad77e14d37f74cd1e6773495a7bf26e7c14df55de003",
       "size_bytes": 16003
@@ -26642,66 +26103,6 @@
     "clips/hook_phoebe/00199.jpg": {
       "sha256": "ea456ddea550586de0383db88cbc780d24d9726c112f9a8bc8b9c0b6c90468c9",
       "size_bytes": 17383
-    },
-    "clips/hook_phoebe/00200.jpg": {
-      "sha256": "a3ecec5e46ece65748d24f47ebb3ac401978346bbb43dc1a986c1acd1c1dff23",
-      "size_bytes": 17278
-    },
-    "clips/hook_phoebe/00201.jpg": {
-      "sha256": "5ba45b020e63cb6691f200267dab3725feeb7783565544c401d3c7e0749532a4",
-      "size_bytes": 17397
-    },
-    "clips/hook_phoebe/00202.jpg": {
-      "sha256": "a639e8789473d5a5ec839447336c66e3e3ed25bde80e55cf60d52e724df722df",
-      "size_bytes": 17325
-    },
-    "clips/hook_phoebe/00203.jpg": {
-      "sha256": "a3a5a7c91846ab282b06c7f354457bf28a9ceb0f53acd6e152da9625b0e9c73a",
-      "size_bytes": 17367
-    },
-    "clips/hook_phoebe/00204.jpg": {
-      "sha256": "7a54314e3f8a024f110524d7dce43c23aea6d4798b868ad5197e236446d437d4",
-      "size_bytes": 17389
-    },
-    "clips/hook_phoebe/00205.jpg": {
-      "sha256": "3403bfec9fb3f695368ae7fa5ca8c13246dbc29be0c5027751f0251c5cd12387",
-      "size_bytes": 17562
-    },
-    "clips/hook_phoebe/00206.jpg": {
-      "sha256": "c84360b3fd0fdaf5a78cd2ea71fcd24d7db801d7af4df3339ac0733ea56a5a72",
-      "size_bytes": 17317
-    },
-    "clips/hook_phoebe/00207.jpg": {
-      "sha256": "7fdac6e3a85c409c77283b201b40f0614fd74d0b472ca8908287bf246cb9dc3e",
-      "size_bytes": 17333
-    },
-    "clips/hook_phoebe/00208.jpg": {
-      "sha256": "6d519766d05d761b6a5504bcc13d3b23649cd4d1ed388998f3285f4d99a34d86",
-      "size_bytes": 17258
-    },
-    "clips/hook_phoebe/00209.jpg": {
-      "sha256": "e7fa41ac6faba9f93f5b038aaac113f99d29dab0173576a7ee5b0057ec572ffe",
-      "size_bytes": 17417
-    },
-    "clips/hook_phoebe/00210.jpg": {
-      "sha256": "fb96d80b3adf2c2229d288e57b768085aaa1f01861e5a27e60009c0c946b3946",
-      "size_bytes": 17328
-    },
-    "clips/hook_phoebe/00211.jpg": {
-      "sha256": "a0910cc1e1055c3116b4afaafb82f42665e2beff041d73576b2227eb998bac0c",
-      "size_bytes": 17372
-    },
-    "clips/hook_phoebe/00212.jpg": {
-      "sha256": "39aba4b8150538e6c6cb9167219adaf0ab907d3d26d158ced0783ebb2c9c31cc",
-      "size_bytes": 17357
-    },
-    "clips/hook_phoebe/00213.jpg": {
-      "sha256": "b4cca94556d8a2136c2f2981e37f7a1978ac04899fa077ab8ecc8341860683c1",
-      "size_bytes": 17417
-    },
-    "clips/hook_phoebe/00214.jpg": {
-      "sha256": "8752d5d95998d679df7733c8bbf717024b6f63fe7a94bbaa4469c88b4963c675",
-      "size_bytes": 17345
     },
     "clips/hook_rachel/00001.jpg": {
       "sha256": "1d72777b2f1e88a88942e42a8e2c6f765a5da9e64c8b99ac577d50461282ecab",
@@ -27499,66 +26900,6 @@
       "sha256": "c9a11c7493762e391e8bb6897fdad1cb081fdf805dd87fc4411e8d271ffb9cec",
       "size_bytes": 18583
     },
-    "clips/hook_rachel/00200.jpg": {
-      "sha256": "3b72160bd369c52ef3ba0d984eded6cbc9f03bc9f4011e87c67f181034e8985f",
-      "size_bytes": 18681
-    },
-    "clips/hook_rachel/00201.jpg": {
-      "sha256": "621ae1c43bc1e28400a46e6ed00f662249c9dee930a9f3ad2891dfe2ea5c832f",
-      "size_bytes": 18637
-    },
-    "clips/hook_rachel/00202.jpg": {
-      "sha256": "5deed9abbee5fd6d955d259029017124b609686d1f497081dcfb0ee1789066f3",
-      "size_bytes": 18566
-    },
-    "clips/hook_rachel/00203.jpg": {
-      "sha256": "e075c6ec9861f71375a199bc00b5b0457f62a5422887436a1508d916302f09c6",
-      "size_bytes": 18719
-    },
-    "clips/hook_rachel/00204.jpg": {
-      "sha256": "40e9a434784b74720a9665105c2dbde3a5dee9ed882f3120656755427359090d",
-      "size_bytes": 19091
-    },
-    "clips/hook_rachel/00205.jpg": {
-      "sha256": "ca70f7b5441c8095d8d56db2027eda89ba6a0b2e3ee4c628443dfe056a668031",
-      "size_bytes": 19124
-    },
-    "clips/hook_rachel/00206.jpg": {
-      "sha256": "735cf2bbbb0a23dba61c5cc85ba7ae5c9a392406262d7078a86d6b475d338f9c",
-      "size_bytes": 19045
-    },
-    "clips/hook_rachel/00207.jpg": {
-      "sha256": "e7505be401fbf817d42d83168e6ea3b8789b5e64df691203569e3c7bddaa8060",
-      "size_bytes": 18835
-    },
-    "clips/hook_rachel/00208.jpg": {
-      "sha256": "6117ebac9891b25ebca69f29fe4de86c4fa333f8e166efd8754abbc84305e5d1",
-      "size_bytes": 18719
-    },
-    "clips/hook_rachel/00209.jpg": {
-      "sha256": "aac4fe34fdfe240278453081c49d4f85baf8d1f24d8c7357bf9715f889e09720",
-      "size_bytes": 18419
-    },
-    "clips/hook_rachel/00210.jpg": {
-      "sha256": "760722292996140f11dc7f5b03c78c18d7efe2dae6229743a7e1d21477410bc9",
-      "size_bytes": 18432
-    },
-    "clips/hook_rachel/00211.jpg": {
-      "sha256": "a275fbda5b3e278b353f27257d1e5f605f19f254eb6c838297f62e8e6e36380c",
-      "size_bytes": 18204
-    },
-    "clips/hook_rachel/00212.jpg": {
-      "sha256": "e4287a2ab5f052a60d1f9773a600552c17c3d205629f67435c5127fc9ffb21bf",
-      "size_bytes": 18405
-    },
-    "clips/hook_rachel/00213.jpg": {
-      "sha256": "fae004f754337f68707f5ce04d96c6e5ac9f735f2869095fd96dac9d43056375",
-      "size_bytes": 18452
-    },
-    "clips/hook_rachel/00214.jpg": {
-      "sha256": "65304b4e5b4ad0de37b14a256abfb7399c58c5a904b0f9eafb8b5b49b4fad72a",
-      "size_bytes": 18587
-    },
     "clips/hook_ross/00001.jpg": {
       "sha256": "9a2284e0e0ea224948f5535c65174e17d42f0c9b8fa90d68b8f60bf4a7ee2acd",
       "size_bytes": 17173
@@ -28355,66 +27696,6 @@
       "sha256": "fa8793a8cf2700d6ac1831611d084ccef0389f852b6d6c9967f8410e2c8c1a0f",
       "size_bytes": 17097
     },
-    "clips/hook_ross/00200.jpg": {
-      "sha256": "a30589735e68c804650d5e345e5bcc8678adf89dbc7feb243fbfe034e369f164",
-      "size_bytes": 17046
-    },
-    "clips/hook_ross/00201.jpg": {
-      "sha256": "b77e411c0e5d8c7e7273ad4122980f217c375a3e9a1b500173092ee948b17e1b",
-      "size_bytes": 16974
-    },
-    "clips/hook_ross/00202.jpg": {
-      "sha256": "5ef3489d0ffaaa0f65bd691a7ece0a7b9cf34295a304586c10d0fcd6e74e672e",
-      "size_bytes": 17080
-    },
-    "clips/hook_ross/00203.jpg": {
-      "sha256": "407a517ba79290892801ee3eb4084d48867480cf35695f996c2bfef6c3344188",
-      "size_bytes": 16968
-    },
-    "clips/hook_ross/00204.jpg": {
-      "sha256": "5c57933403c901958390b05741af9547ef3117d17d6284ae381d2e407eff1bd3",
-      "size_bytes": 16863
-    },
-    "clips/hook_ross/00205.jpg": {
-      "sha256": "191d591cc2135dcc2936da0edaba9d68a22e049434ad3eddb6970da82bef2afa",
-      "size_bytes": 16937
-    },
-    "clips/hook_ross/00206.jpg": {
-      "sha256": "0d1dcab80e93eb7f252173c04a2e5266bd7e4cc60d8a9554fde119581543881f",
-      "size_bytes": 17075
-    },
-    "clips/hook_ross/00207.jpg": {
-      "sha256": "556077cd14f630a16f5b12bd71f124e8bac2423111e6cce5682f8af373e4d94b",
-      "size_bytes": 17073
-    },
-    "clips/hook_ross/00208.jpg": {
-      "sha256": "f49a64e27d446e263d89830fb9d89215b795ecdca6f45478b8e325386ffaad65",
-      "size_bytes": 17212
-    },
-    "clips/hook_ross/00209.jpg": {
-      "sha256": "946597e7e756992483a761c309cb15875b53950146d67ba71503018bc5313b7f",
-      "size_bytes": 17161
-    },
-    "clips/hook_ross/00210.jpg": {
-      "sha256": "4c35bc545536d56eece170bf3f7bc722962fa78eafa116a288f1a5765171b237",
-      "size_bytes": 17328
-    },
-    "clips/hook_ross/00211.jpg": {
-      "sha256": "cef9404ac6ffa079a92b53dc635b8f20e8916f4ce91f519e9648c317f91bfc31",
-      "size_bytes": 17094
-    },
-    "clips/hook_ross/00212.jpg": {
-      "sha256": "e8d1a32cc26fd60199c0e05afa95b40db83e57b58037b2d184e8609f145e60f4",
-      "size_bytes": 17125
-    },
-    "clips/hook_ross/00213.jpg": {
-      "sha256": "177f9a7290dd2e5f4428335627883f77ebcadac532c0f6d73eb46bbf29717e43",
-      "size_bytes": 16864
-    },
-    "clips/hook_ross/00214.jpg": {
-      "sha256": "85afa18ea462433245beb8bb4a6ea92e72e175f8374d16b4a4106cd822073789",
-      "size_bytes": 16986
-    },
     "clips/movie10_bourne/00001.jpg": {
       "sha256": "a370a261bc2a657370b74259d170a0cd92bae565b343446eb991ae86e5535791",
       "size_bytes": 10268
@@ -28950,62 +28231,6 @@
     "clips/movie10_bourne/00134.jpg": {
       "sha256": "7415cf84fa521e2a273af5addbff43883656bab160e4bc2c2da23be79b1bc56d",
       "size_bytes": 6744
-    },
-    "clips/movie10_bourne/00135.jpg": {
-      "sha256": "fa92023f46124fd9d9bc28e94d0e7adcd4a208146394449d9b8ea70afe588843",
-      "size_bytes": 6693
-    },
-    "clips/movie10_bourne/00136.jpg": {
-      "sha256": "cb7e9e36a5685881460709ae809c6ee9082eb977b5ff8f0810e90fe33d094384",
-      "size_bytes": 6746
-    },
-    "clips/movie10_bourne/00137.jpg": {
-      "sha256": "9653fd5c66ceb074ba58908ee424e7bde039df63a189591e1b3e4cab6356f45c",
-      "size_bytes": 6766
-    },
-    "clips/movie10_bourne/00138.jpg": {
-      "sha256": "b3090d93ffd0312164327206be7455fd6696ca3cbb9714b5490b4b6aa07a1353",
-      "size_bytes": 6767
-    },
-    "clips/movie10_bourne/00139.jpg": {
-      "sha256": "0a45d797ae621670c56a48c31446057824c47d8d2dbfebc44b0db0088fa1b7f9",
-      "size_bytes": 6653
-    },
-    "clips/movie10_bourne/00140.jpg": {
-      "sha256": "4f3a674cff170b4259e281554d329555a60920c9fd38281d93b2bc8579036feb",
-      "size_bytes": 6644
-    },
-    "clips/movie10_bourne/00141.jpg": {
-      "sha256": "5d1c5f4caab5f8b1b1d9e532efc8669c794d805d8e39860bba5a70c6133b3dc3",
-      "size_bytes": 6621
-    },
-    "clips/movie10_bourne/00142.jpg": {
-      "sha256": "5c435547e75cb7d45ab45a66f27db268583dbd36530606dcba644a3984da9a1f",
-      "size_bytes": 6688
-    },
-    "clips/movie10_bourne/00143.jpg": {
-      "sha256": "542cf8f91c93c94c2d817d8f34aef5723bccb1e2de00be1f95be90e1fa538f19",
-      "size_bytes": 6778
-    },
-    "clips/movie10_bourne/00144.jpg": {
-      "sha256": "dbd954577dd5c72ce8fc0f383944b59cc4571019cd30a4522245d36a8a9f3050",
-      "size_bytes": 6782
-    },
-    "clips/movie10_bourne/00145.jpg": {
-      "sha256": "8002465761cf71a83c0c5b35990f3e0f4abd7ac1045ec18b59ac047bbe8ff74f",
-      "size_bytes": 6685
-    },
-    "clips/movie10_bourne/00146.jpg": {
-      "sha256": "4120d1da2928497f591f91c27ea79e15fc512625cb0513a6cd9e792c4ac6018f",
-      "size_bytes": 6637
-    },
-    "clips/movie10_bourne/00147.jpg": {
-      "sha256": "e85d6c341c1c38a73c09cc9b5a4313931d4e3e1c5e331c57428f698ee810d7d3",
-      "size_bytes": 6651
-    },
-    "clips/movie10_bourne/00148.jpg": {
-      "sha256": "22dc082f6c138d92148e0056ed58f7237f09ef53a695842d3fe84f0dfeb6d851",
-      "size_bytes": 6522
     },
     "clips/movie10_figures/00001.jpg": {
       "sha256": "4016556794fe46fa6043462b62be3591ff1b6c0b4fcfef25ae4e787814c7a804",
@@ -29543,62 +28768,6 @@
       "sha256": "1fb6aeee7619ae0ee515dd1a87a996555aab0bb7691b66621bc0a19b972f065e",
       "size_bytes": 15621
     },
-    "clips/movie10_figures/00135.jpg": {
-      "sha256": "9381a2aa56ef1890eaa98109def83cb6c70b6b2349b2ec4bc1d7685293aebf98",
-      "size_bytes": 15602
-    },
-    "clips/movie10_figures/00136.jpg": {
-      "sha256": "9381a2aa56ef1890eaa98109def83cb6c70b6b2349b2ec4bc1d7685293aebf98",
-      "size_bytes": 15602
-    },
-    "clips/movie10_figures/00137.jpg": {
-      "sha256": "ea4742de4bdfbd5f6b539776a112881816481d5b01a3bcaaddea0754338e3dd7",
-      "size_bytes": 15620
-    },
-    "clips/movie10_figures/00138.jpg": {
-      "sha256": "2b812a2905154d74cfb230ed18299cb2ba171d37982f54ec4bf8806c6b5955fd",
-      "size_bytes": 15605
-    },
-    "clips/movie10_figures/00139.jpg": {
-      "sha256": "f6567174df9ac30cf87d45aa61950f1a622155d14f2cc7c9593a2d0addcb9837",
-      "size_bytes": 15624
-    },
-    "clips/movie10_figures/00140.jpg": {
-      "sha256": "f8bea99f0cab805833d42a9a1140c604b070b69def3a83eff8843abb1e15a5bc",
-      "size_bytes": 15646
-    },
-    "clips/movie10_figures/00141.jpg": {
-      "sha256": "f8bea99f0cab805833d42a9a1140c604b070b69def3a83eff8843abb1e15a5bc",
-      "size_bytes": 15646
-    },
-    "clips/movie10_figures/00142.jpg": {
-      "sha256": "e268b0afa20daecca66ed90c2711ae18b707ea9e372e0bc42657d7868bc4be52",
-      "size_bytes": 15639
-    },
-    "clips/movie10_figures/00143.jpg": {
-      "sha256": "5298927af553cb253c3f58ebc46711fe5c17a8451ec72a1d81418b36f275aed3",
-      "size_bytes": 15661
-    },
-    "clips/movie10_figures/00144.jpg": {
-      "sha256": "366822c63e5056f1bd29a74c79a8036911a930335f3979ed1e10a1a8f377a754",
-      "size_bytes": 15640
-    },
-    "clips/movie10_figures/00145.jpg": {
-      "sha256": "1003a7f12b20cebb5692bf5b173de3bbbfda2fb1431d1a06ac4679223463347b",
-      "size_bytes": 15702
-    },
-    "clips/movie10_figures/00146.jpg": {
-      "sha256": "1003a7f12b20cebb5692bf5b173de3bbbfda2fb1431d1a06ac4679223463347b",
-      "size_bytes": 15702
-    },
-    "clips/movie10_figures/00147.jpg": {
-      "sha256": "1c64f0a4ea897e2ca28e939c32bc338da34bd491e4166333f0c2623a747ca272",
-      "size_bytes": 15696
-    },
-    "clips/movie10_figures/00148.jpg": {
-      "sha256": "454287d05d65bcd0666bf08677ca8ac11737d75bda4f2a14f5418e75eb2942a9",
-      "size_bytes": 15732
-    },
     "clips/movie10_life/00001.jpg": {
       "sha256": "476fea629d86869bb392108f24cb44e56bf41ac5a592466eb8de83f35159d664",
       "size_bytes": 11920
@@ -30135,62 +29304,6 @@
       "sha256": "f4725574667d45daef46dd953cdae7a20f597438d8ecf38acb2953389ea22365",
       "size_bytes": 9011
     },
-    "clips/movie10_life/00135.jpg": {
-      "sha256": "a4c185e2610ebe0caa4b8338f289eed6971ef6733ca4cfd4f7a58462acef8ea8",
-      "size_bytes": 8860
-    },
-    "clips/movie10_life/00136.jpg": {
-      "sha256": "a4c185e2610ebe0caa4b8338f289eed6971ef6733ca4cfd4f7a58462acef8ea8",
-      "size_bytes": 8860
-    },
-    "clips/movie10_life/00137.jpg": {
-      "sha256": "ac89ec48d3d762d8a1b210f370c923b309201fde2608e50cfac918818c25c976",
-      "size_bytes": 9045
-    },
-    "clips/movie10_life/00138.jpg": {
-      "sha256": "79f28aa6584cac5d7c7549fe434715485b4cf0291f85380415aa52a42150e728",
-      "size_bytes": 8912
-    },
-    "clips/movie10_life/00139.jpg": {
-      "sha256": "daac5788ed5135c32a1537dc4e9f1b9a982007e67a3a9e3e892f290d82a86558",
-      "size_bytes": 9128
-    },
-    "clips/movie10_life/00140.jpg": {
-      "sha256": "dac5f4a1ac58e10dda10240d0ae98620ea22ee2749ff941ad3aaf099c8c134cf",
-      "size_bytes": 8918
-    },
-    "clips/movie10_life/00141.jpg": {
-      "sha256": "dac5f4a1ac58e10dda10240d0ae98620ea22ee2749ff941ad3aaf099c8c134cf",
-      "size_bytes": 8918
-    },
-    "clips/movie10_life/00142.jpg": {
-      "sha256": "e03d778494cac248277b81f0a60dd0a4ee194db93b33555124dfb4bb54a2e278",
-      "size_bytes": 8937
-    },
-    "clips/movie10_life/00143.jpg": {
-      "sha256": "c1b2b1c06f1f8edd8e3acea96fe83339e00e1da8f2070ffcc7d637cb0146aa15",
-      "size_bytes": 8787
-    },
-    "clips/movie10_life/00144.jpg": {
-      "sha256": "3174237c996be6daa0093c1e1d44b38500aec2f91d518aa54a97ce665d5df934",
-      "size_bytes": 9144
-    },
-    "clips/movie10_life/00145.jpg": {
-      "sha256": "0b6569b90ffcbebd914651c34baf872d4df8f987399156da44da89b915a5e720",
-      "size_bytes": 8959
-    },
-    "clips/movie10_life/00146.jpg": {
-      "sha256": "0b6569b90ffcbebd914651c34baf872d4df8f987399156da44da89b915a5e720",
-      "size_bytes": 8959
-    },
-    "clips/movie10_life/00147.jpg": {
-      "sha256": "ae3611bf1557a19b5ba92b06219ebdd10a32fbedea6b689b4d61e8ffe56e13a7",
-      "size_bytes": 9099
-    },
-    "clips/movie10_life/00148.jpg": {
-      "sha256": "93bad02bc9f49df702151fbbd61d70dd0ea453314a9dd4984fc339690a89c142",
-      "size_bytes": 8921
-    },
     "clips/movie10_wolf/00001.jpg": {
       "sha256": "8da8b5c24e583e344b41e32bacea6afc4c76e2d56c4e6e6f0ee08ec831c761a3",
       "size_bytes": 15268
@@ -30726,62 +29839,6 @@
     "clips/movie10_wolf/00134.jpg": {
       "sha256": "efd5b7c92034aeb3a392ff08ff69b6df0520d897f50c1813120342afb1db1bed",
       "size_bytes": 12725
-    },
-    "clips/movie10_wolf/00135.jpg": {
-      "sha256": "3bc1177fd019f1bfe789eb96791f3c07c9a9458d979a7b345f007b72bc209680",
-      "size_bytes": 12643
-    },
-    "clips/movie10_wolf/00136.jpg": {
-      "sha256": "3bc1177fd019f1bfe789eb96791f3c07c9a9458d979a7b345f007b72bc209680",
-      "size_bytes": 12643
-    },
-    "clips/movie10_wolf/00137.jpg": {
-      "sha256": "857d0bce810f1c0113f5b3c1f1b0cc8655c77c392cb3b9461498a8fbb8bcfc45",
-      "size_bytes": 12580
-    },
-    "clips/movie10_wolf/00138.jpg": {
-      "sha256": "2a5cdf804752dc0a1ef548cd0992a4ea0d29181bb0bc9ab81c157dc2bcb2a651",
-      "size_bytes": 12500
-    },
-    "clips/movie10_wolf/00139.jpg": {
-      "sha256": "cc117180f3aa154c140821457db02732977865dc9bfc5c8a24e06e004e11ff1f",
-      "size_bytes": 12552
-    },
-    "clips/movie10_wolf/00140.jpg": {
-      "sha256": "1eee1b67dea8d9439a22c1b24e4adc72c97cd78fff2f080f5650c3050bbc73e6",
-      "size_bytes": 12593
-    },
-    "clips/movie10_wolf/00141.jpg": {
-      "sha256": "1eee1b67dea8d9439a22c1b24e4adc72c97cd78fff2f080f5650c3050bbc73e6",
-      "size_bytes": 12593
-    },
-    "clips/movie10_wolf/00142.jpg": {
-      "sha256": "9f89e99e5c09fa51de497e63ac7559f1a905b4e6447ddc21047a521bee0bd782",
-      "size_bytes": 12550
-    },
-    "clips/movie10_wolf/00143.jpg": {
-      "sha256": "0bb8c50edf44af71bdb4b17d12786d54fcb474c7ca16b2095182d2992f33aa0b",
-      "size_bytes": 12495
-    },
-    "clips/movie10_wolf/00144.jpg": {
-      "sha256": "967ff6e887cca1af859465cdd54a337bf8f94f66b1e07655b006eec0fb6c5c25",
-      "size_bytes": 12626
-    },
-    "clips/movie10_wolf/00145.jpg": {
-      "sha256": "946c35f041fe4db8e6a247e725367bb40ba162d531fb101dfeabbb65570dc600",
-      "size_bytes": 12500
-    },
-    "clips/movie10_wolf/00146.jpg": {
-      "sha256": "946c35f041fe4db8e6a247e725367bb40ba162d531fb101dfeabbb65570dc600",
-      "size_bytes": 12500
-    },
-    "clips/movie10_wolf/00147.jpg": {
-      "sha256": "e207c8221fada836cdaf6a8d90fdaca83ac94df13acf7d3eaee29f1d4708f636",
-      "size_bytes": 12526
-    },
-    "clips/movie10_wolf/00148.jpg": {
-      "sha256": "6ccd895d5cce4871e40e156f0d4f440443d37319b7938c0b22a18058e563d0da",
-      "size_bytes": 12678
     },
     "clips/omni_mario/00001.jpg": {
       "sha256": "64c1dc1bc838476c48da6626f4cfa16a4ca0f8143e16d0370d0bd9e50d28f619",
@@ -32435,6 +31492,10 @@
       "sha256": "bf1376b01a05288a5c2d11e35d62ec16fc573d778b396868c6a6bc83c5bed4b0",
       "size_bytes": 30930
     },
+    "clips/omni_mario/00414.jpg": {
+      "sha256": "79f92a779d95e557234146d946c3b04a79c10d8aec2001bdcbc2646da556f422",
+      "size_bytes": 32001
+    },
     "clips/ood_chaplin1/00001.jpg": {
       "sha256": "109e069ca63f78cf98866688ac487faaa9faaea1c7a1f74e2d4fe781e4c9754a",
       "size_bytes": 7865
@@ -32970,62 +32031,6 @@
     "clips/ood_chaplin1/00134.jpg": {
       "sha256": "6220a0289641addebe0d4ed51f89c7c1e9b5662fc8050262b5687dba51baa6ca",
       "size_bytes": 5232
-    },
-    "clips/ood_chaplin1/00135.jpg": {
-      "sha256": "7934361c3e09fc7c5e74f402f23b7732e12879fe52f37c128ad09cf17d34f91b",
-      "size_bytes": 5302
-    },
-    "clips/ood_chaplin1/00136.jpg": {
-      "sha256": "a87270be94accbe8590d49a20ed0b6d1b3b0c66790cfe5855446c411366a5525",
-      "size_bytes": 5249
-    },
-    "clips/ood_chaplin1/00137.jpg": {
-      "sha256": "2ed87ac7aa7a10f4e3ef1811c4112e0dd1ce6a29922d2ce7d0f9964908d82a43",
-      "size_bytes": 5076
-    },
-    "clips/ood_chaplin1/00138.jpg": {
-      "sha256": "e46525d15b27305de019d5325f6e919dde700c637498ebc2b784159e4216f094",
-      "size_bytes": 5067
-    },
-    "clips/ood_chaplin1/00139.jpg": {
-      "sha256": "9820121edcd78498cf480bf8aacdf8f27547defcaac9352b62ed970142b5c92f",
-      "size_bytes": 5037
-    },
-    "clips/ood_chaplin1/00140.jpg": {
-      "sha256": "e5b3250a3114142f50508f4aef2ebece08995b7c6d0765132b0c2141856b5b3c",
-      "size_bytes": 5048
-    },
-    "clips/ood_chaplin1/00141.jpg": {
-      "sha256": "61ddac233c822137eb5e3238ed040d9381997746bc62abe3adb2fa1285328327",
-      "size_bytes": 4992
-    },
-    "clips/ood_chaplin1/00142.jpg": {
-      "sha256": "4d22b95efb0fdb3180a7ceb8be2f9ec66c1fdea52eba66403dbf639b7f9d467c",
-      "size_bytes": 4988
-    },
-    "clips/ood_chaplin1/00143.jpg": {
-      "sha256": "b56d5d41114a388aa1339c329605984aaadd62c34ef05470b1ac768eda324444",
-      "size_bytes": 5008
-    },
-    "clips/ood_chaplin1/00144.jpg": {
-      "sha256": "e6bd14aaaba2133e74e18206327c37841f9806d5672321766330240f7499d918",
-      "size_bytes": 5043
-    },
-    "clips/ood_chaplin1/00145.jpg": {
-      "sha256": "14aa77aada4f72a3efc787c35a829cdfb51a3a2b341c978edc44d8a76b22cce7",
-      "size_bytes": 5091
-    },
-    "clips/ood_chaplin1/00146.jpg": {
-      "sha256": "4f15ebaed6184a13c5eb94253cd970f19b3ad55c98ba5e2004bf5722f1ca3ece",
-      "size_bytes": 5029
-    },
-    "clips/ood_chaplin1/00147.jpg": {
-      "sha256": "f66e39a912c9d28d1f7c75a2dbabd9c433b326012883ec06fbc338c7866065b8",
-      "size_bytes": 4978
-    },
-    "clips/ood_chaplin1/00148.jpg": {
-      "sha256": "baa336c764105ec1925d5a435fb7f5d2edca19866a25c990fbc0d6c51ed52c97",
-      "size_bytes": 5016
     },
     "clips/ood_chaplin2/00001.jpg": {
       "sha256": "2fbd57a3a56c707d219324df64af150b03f3260c1be3ea3b6dfab0b1b703effe",
@@ -33563,62 +32568,6 @@
       "sha256": "190f320123bbe5df2ac3844efee583d1ac5a6114db33db870164dab7536f3dd5",
       "size_bytes": 8208
     },
-    "clips/ood_chaplin2/00135.jpg": {
-      "sha256": "d1163d3d438b1d74a162ddcadf40777146c60f83c97dee777d4d1a35e4d82ec4",
-      "size_bytes": 7738
-    },
-    "clips/ood_chaplin2/00136.jpg": {
-      "sha256": "392a46914e0f48912676c2651b839d71b99be7e90a49672cd9c33f41d10ebdbc",
-      "size_bytes": 7740
-    },
-    "clips/ood_chaplin2/00137.jpg": {
-      "sha256": "3c082c1f76d9e735a7b2cd6daf0d74c61e15ec231eadb86461c4f4dd17d89e1c",
-      "size_bytes": 7657
-    },
-    "clips/ood_chaplin2/00138.jpg": {
-      "sha256": "5330e52330767d932d2df0cdad92ad2747603a9f41c3b9ed8ead1b0d24998b53",
-      "size_bytes": 7777
-    },
-    "clips/ood_chaplin2/00139.jpg": {
-      "sha256": "5bc226e14d70fb9e45aaa50b4e257a3dfad898e95e9fd645fa6aaa365aace74a",
-      "size_bytes": 8024
-    },
-    "clips/ood_chaplin2/00140.jpg": {
-      "sha256": "9296da4ddd3c1068452ea0debc8214f6881104e32e39070f9d411f9bf7136ace",
-      "size_bytes": 8097
-    },
-    "clips/ood_chaplin2/00141.jpg": {
-      "sha256": "6118f85de38f4d92aba2200db02f5a54c65b8f12696c05a7a11d365b9f15ce55",
-      "size_bytes": 8087
-    },
-    "clips/ood_chaplin2/00142.jpg": {
-      "sha256": "de34bd2206dbfdb535dec652e8cc34b94e62cf129a512f423ee4201299c591b8",
-      "size_bytes": 7817
-    },
-    "clips/ood_chaplin2/00143.jpg": {
-      "sha256": "f2281de43c4e40cbc96a0337732704e3824d48a089d88caec588181b31ba1cc6",
-      "size_bytes": 7986
-    },
-    "clips/ood_chaplin2/00144.jpg": {
-      "sha256": "0ad44938f66bcee86fe7063b5514295eb126187f8fb36273b99ac1a84cd4dda5",
-      "size_bytes": 7998
-    },
-    "clips/ood_chaplin2/00145.jpg": {
-      "sha256": "7ef7042f5351fdb00d4b9a13e0ee9a4e46894859b3bf39297b7ee3c41d6a692d",
-      "size_bytes": 7606
-    },
-    "clips/ood_chaplin2/00146.jpg": {
-      "sha256": "ae9488bab8ee58896a445081daebe93f9e04789a024fa912dec148dc17d38286",
-      "size_bytes": 7615
-    },
-    "clips/ood_chaplin2/00147.jpg": {
-      "sha256": "9b9c5490cf5d0f6b00e1adc852a16b3ec13a01c5a033836e2ebe69f3790a8d6e",
-      "size_bytes": 7638
-    },
-    "clips/ood_chaplin2/00148.jpg": {
-      "sha256": "c2d6b809f4cf01bb70881340496c810a8261546774bea9492223dd492323de75",
-      "size_bytes": 7766
-    },
     "clips/ood_mononoke1/00001.jpg": {
       "sha256": "03d41d6fbe64ac0d3a4566367ff9e6e7fe7f4e9203b431b932793418e133cf54",
       "size_bytes": 13395
@@ -34154,62 +33103,6 @@
     "clips/ood_mononoke1/00134.jpg": {
       "sha256": "0186533abde3ecbcd60a560e460d258ba242ccbffccbe54ae0b0f2042b60f728",
       "size_bytes": 13435
-    },
-    "clips/ood_mononoke1/00135.jpg": {
-      "sha256": "2ab1a288cbae40dd46482fb111a2d0b4b1038d0079972d9a72231d5941b51ba6",
-      "size_bytes": 13456
-    },
-    "clips/ood_mononoke1/00136.jpg": {
-      "sha256": "a1a955e77601b193bfd1a98e4b56b4b929a00f4da163b971c5d411b3b47563e0",
-      "size_bytes": 13461
-    },
-    "clips/ood_mononoke1/00137.jpg": {
-      "sha256": "61815e850db8582d2c84e91f49a0422b7674f7e57cf86710f257fe9350bd92bc",
-      "size_bytes": 13472
-    },
-    "clips/ood_mononoke1/00138.jpg": {
-      "sha256": "d256499b20ec915c90d08e8aa14f28444e282622c91a1dcda1227e880f93e00f",
-      "size_bytes": 13499
-    },
-    "clips/ood_mononoke1/00139.jpg": {
-      "sha256": "3379a8462c72e89fbd0888a2fcd822fb2ca53413cf3d1f2f364fafcf0142267e",
-      "size_bytes": 13447
-    },
-    "clips/ood_mononoke1/00140.jpg": {
-      "sha256": "19c68c42edcd037d02a8e3475bf7c8bb513168d943b4802f37a1ae300e1e0d9c",
-      "size_bytes": 13503
-    },
-    "clips/ood_mononoke1/00141.jpg": {
-      "sha256": "7677318e989a09c68a621d6513cd8b47e6deaa5deae03cdb6e481e76a637b559",
-      "size_bytes": 13503
-    },
-    "clips/ood_mononoke1/00142.jpg": {
-      "sha256": "0b123ce09d103e301f453b2ae1060a110cbefb1de0b6f3f8e177e896e26811de",
-      "size_bytes": 13481
-    },
-    "clips/ood_mononoke1/00143.jpg": {
-      "sha256": "125547f63c47a2b5dbb525b9c232c93e9f2ca144b7bfd65e7c05482d3b238600",
-      "size_bytes": 13519
-    },
-    "clips/ood_mononoke1/00144.jpg": {
-      "sha256": "7ce5fca346bcb46b8c6bc0624a6a0acf4eccb3ea35658a646395d01ec24be9ac",
-      "size_bytes": 13548
-    },
-    "clips/ood_mononoke1/00145.jpg": {
-      "sha256": "280dd29953ac5ee6e2e46e691ec2c65fe099ffe3703bcd41f60015994d4f19aa",
-      "size_bytes": 13565
-    },
-    "clips/ood_mononoke1/00146.jpg": {
-      "sha256": "843c40eb87ec6754efa5652136234d788381c2a9e6bdf2b319aa45e52839cd80",
-      "size_bytes": 13570
-    },
-    "clips/ood_mononoke1/00147.jpg": {
-      "sha256": "36219df5be70a94a0aacdc4bbfd212fde57f1ea400b4617142b3235fcfdb0326",
-      "size_bytes": 13504
-    },
-    "clips/ood_mononoke1/00148.jpg": {
-      "sha256": "045a019cb699f2a3608f64d197cd99668442dd91009b4e3e0702e5aefc362780",
-      "size_bytes": 13444
     },
     "clips/ood_mononoke2/00001.jpg": {
       "sha256": "1ec27a93b3c4fb76eb6a87a7296ae5129f64e191e20b5d7bde26def8e5fd6fec",
@@ -34747,62 +33640,6 @@
       "sha256": "5d5b1785a82f52a989a555f787d6aaae64e4d951a28ef5bea43a83f0047f5495",
       "size_bytes": 7550
     },
-    "clips/ood_mononoke2/00135.jpg": {
-      "sha256": "d64d3ce3b6428cfe9c9500b16f55afbdfc235b06d4919d25e98c3fe938b98ef3",
-      "size_bytes": 7566
-    },
-    "clips/ood_mononoke2/00136.jpg": {
-      "sha256": "653c24256fdb8256e08ec3c2d896a80fde6cf2b2eb3205f500eea54e1cb23375",
-      "size_bytes": 7555
-    },
-    "clips/ood_mononoke2/00137.jpg": {
-      "sha256": "0d743ba0287afd0e8afb9093836d2a5950888bc1aff1b990909f847267cfb3b3",
-      "size_bytes": 7552
-    },
-    "clips/ood_mononoke2/00138.jpg": {
-      "sha256": "874f9a72ce3b5a51eda4a082fe197887950259c054eced051af2e357f39023c8",
-      "size_bytes": 7555
-    },
-    "clips/ood_mononoke2/00139.jpg": {
-      "sha256": "edcb1b69acdefb986508a0890caec1fcc8e48175e1bf341efceb26ab8078d29b",
-      "size_bytes": 7546
-    },
-    "clips/ood_mononoke2/00140.jpg": {
-      "sha256": "02166e75d6728f7a664ff2ece610909584af787fece08babd4dbe813c1b01fb2",
-      "size_bytes": 7574
-    },
-    "clips/ood_mononoke2/00141.jpg": {
-      "sha256": "97fc8ae1ed8d42ad8fdd8c40952375e5ba9ad31556222f8131196987d9966a3c",
-      "size_bytes": 7568
-    },
-    "clips/ood_mononoke2/00142.jpg": {
-      "sha256": "3d7eca34c61328cc288db3b989fefa581c64ae6c0e2e60f5f6d230e8174c746c",
-      "size_bytes": 7572
-    },
-    "clips/ood_mononoke2/00143.jpg": {
-      "sha256": "f9fd2399bce2549ba18fdfcb4365b9ef505cec31b0a4fb80d4be47a78cb7d73c",
-      "size_bytes": 7575
-    },
-    "clips/ood_mononoke2/00144.jpg": {
-      "sha256": "2b329b054f18df378da85647d9c3deb3062131247d67e091247ae8cecdd522f3",
-      "size_bytes": 7560
-    },
-    "clips/ood_mononoke2/00145.jpg": {
-      "sha256": "7c36cdff4dfe16cdbfeff3f5fa991a896722121f02b28c5c7cb50c7d9c2bf805",
-      "size_bytes": 7567
-    },
-    "clips/ood_mononoke2/00146.jpg": {
-      "sha256": "e9b251bcb6d2a080304477faa40a9d0645a4ce74b144a8472c4409b590235fbc",
-      "size_bytes": 7586
-    },
-    "clips/ood_mononoke2/00147.jpg": {
-      "sha256": "91c8bab365edc20983282c6cf1bf789c649769d039fa0eef94644a1e263617ac",
-      "size_bytes": 7591
-    },
-    "clips/ood_mononoke2/00148.jpg": {
-      "sha256": "42da2192c4e343fb5943835a368b7564948d0844913c68f422afcea671c53a67",
-      "size_bytes": 7576
-    },
     "clips/ood_passepartout1/00001.jpg": {
       "sha256": "56073ac0d5f19fb5c90f13dc1c4fe60ab2d4ede5ff48b8dd4b40293cb679a048",
       "size_bytes": 10918
@@ -35338,62 +34175,6 @@
     "clips/ood_passepartout1/00134.jpg": {
       "sha256": "525c14f0e680b159f700d498201530ed24fa4c9849aee0db4235d4908c5d4483",
       "size_bytes": 11032
-    },
-    "clips/ood_passepartout1/00135.jpg": {
-      "sha256": "912b167e2801531b0ee4a382f0900cff47c36834414d44dd84fae0696d0f3cc5",
-      "size_bytes": 10965
-    },
-    "clips/ood_passepartout1/00136.jpg": {
-      "sha256": "7fa2434a402c6cee9f2bcb272f24c38ade0a9fb16a2d4d0fdd8f1a2fd589fc87",
-      "size_bytes": 10973
-    },
-    "clips/ood_passepartout1/00137.jpg": {
-      "sha256": "e593afc4a0863c10e618d7e31dd927c5a15cdb9e332fc803357bc694747fc7f8",
-      "size_bytes": 10934
-    },
-    "clips/ood_passepartout1/00138.jpg": {
-      "sha256": "4f222b9edcc0a01ea9460d7ffa8fee29038291196e7a055e9e8c1cd7f6d22baf",
-      "size_bytes": 11002
-    },
-    "clips/ood_passepartout1/00139.jpg": {
-      "sha256": "51cc4974543d74d70189a5ae5557ca0b69bc19a9dfcf08713e1a7298d0675d48",
-      "size_bytes": 10943
-    },
-    "clips/ood_passepartout1/00140.jpg": {
-      "sha256": "e85e84a561b71d0a54b8de114e6dc81a47ea8b617a628099aa6ea8c3bf264b46",
-      "size_bytes": 11045
-    },
-    "clips/ood_passepartout1/00141.jpg": {
-      "sha256": "c651b7fd81a093315812c64fdac63166ce7428467e3ff22146afcae4355bb490",
-      "size_bytes": 10861
-    },
-    "clips/ood_passepartout1/00142.jpg": {
-      "sha256": "c09c67ae0692b626f584e1c84489881fee2073cebcd9510dfc3532cfc55cf637",
-      "size_bytes": 10820
-    },
-    "clips/ood_passepartout1/00143.jpg": {
-      "sha256": "12b7f9a7458606660270d3047e8b5a7144e3740f3ada40c0e9d49b3a2d89eddc",
-      "size_bytes": 10751
-    },
-    "clips/ood_passepartout1/00144.jpg": {
-      "sha256": "f5636e254749b955d70623ca40158490ca0dbe2768dfbe57c633c5190d5d100c",
-      "size_bytes": 10667
-    },
-    "clips/ood_passepartout1/00145.jpg": {
-      "sha256": "d6364129a9333381bfae2348336a033b727ed994d82b630185225393dec3155b",
-      "size_bytes": 10629
-    },
-    "clips/ood_passepartout1/00146.jpg": {
-      "sha256": "5f88a207ef406c157a23992d206628b5677f31b5b7503329be0097edb0066e48",
-      "size_bytes": 10605
-    },
-    "clips/ood_passepartout1/00147.jpg": {
-      "sha256": "f382db676887daf850e235039b3d113401b0fbbb0d3b4a379c5764dfcd1bf6c3",
-      "size_bytes": 10600
-    },
-    "clips/ood_passepartout1/00148.jpg": {
-      "sha256": "fc083c3074e80881033cb4784a23f1dd9f83db018a4559d27e651d78fb4d13d0",
-      "size_bytes": 10667
     },
     "clips/ood_passepartout2/00001.jpg": {
       "sha256": "3ecb470c97d916809847eca1fea87b580808d93c9b306b3c806cd5fbe5c42bcd",
@@ -35931,62 +34712,6 @@
       "sha256": "c74c0d3a72b12bfa8a2ee20148b5eb882dedc9bac12f70d38bdf6922ab03ff95",
       "size_bytes": 7864
     },
-    "clips/ood_passepartout2/00135.jpg": {
-      "sha256": "e91dd634bf0ca8f070fa21021d550d271d910d5945bb9831fec2957173985464",
-      "size_bytes": 7911
-    },
-    "clips/ood_passepartout2/00136.jpg": {
-      "sha256": "97624a96fdb052d8957b527884ab1f5c5db21b440c813be666c9c6ab905af0c5",
-      "size_bytes": 7756
-    },
-    "clips/ood_passepartout2/00137.jpg": {
-      "sha256": "c7c478d9d6bde0e2beb6b00d71d9d16bcbdcf9dec084bd3d8674ba66d9c609b9",
-      "size_bytes": 7658
-    },
-    "clips/ood_passepartout2/00138.jpg": {
-      "sha256": "7676134636c6d9036862d7b9b2add157462ecba921d0c6068f5299f7584bcf88",
-      "size_bytes": 7578
-    },
-    "clips/ood_passepartout2/00139.jpg": {
-      "sha256": "5e93884c3748bef13560e46df30191b6192687ecad7349b6f1a248683233201b",
-      "size_bytes": 7762
-    },
-    "clips/ood_passepartout2/00140.jpg": {
-      "sha256": "38c371fdfc06c7fdcd5f03fca5fab6950b9d3858720a5490c0dd627df3dd52b6",
-      "size_bytes": 7992
-    },
-    "clips/ood_passepartout2/00141.jpg": {
-      "sha256": "e95761ea396d8453eb87ac08358d617a9ae00dc3e2aa6e61fdba443068a2e8a0",
-      "size_bytes": 8176
-    },
-    "clips/ood_passepartout2/00142.jpg": {
-      "sha256": "84efbf9e0dc00bcd775be806ad654d9bd464024ec68289320632fe7a142c78af",
-      "size_bytes": 8225
-    },
-    "clips/ood_passepartout2/00143.jpg": {
-      "sha256": "a1860b43ff575e000447d19c48d870e79b30def594e9f32835d567ad5976986c",
-      "size_bytes": 8190
-    },
-    "clips/ood_passepartout2/00144.jpg": {
-      "sha256": "b5b1a14c6af28eb25bb487b205038aba6ffdedf37c9ed54ef717b141149408c6",
-      "size_bytes": 8123
-    },
-    "clips/ood_passepartout2/00145.jpg": {
-      "sha256": "411b0a8f2d94efdb924c6f9e51e6d4186a317776f146fb5cdc2b95322faebe23",
-      "size_bytes": 8205
-    },
-    "clips/ood_passepartout2/00146.jpg": {
-      "sha256": "47f86a6b5f924d0db9b58a645d950b97ccf9ac3c6d45495276ad93c47a520531",
-      "size_bytes": 8076
-    },
-    "clips/ood_passepartout2/00147.jpg": {
-      "sha256": "7318134b6e8932de648a6b534639fe0343138829ed73e2789bd6b756691b0b07",
-      "size_bytes": 7891
-    },
-    "clips/ood_passepartout2/00148.jpg": {
-      "sha256": "56d86e3557c4aefce72bf806af7b38ff48281ec8ced348b256a6d8fc295775a2",
-      "size_bytes": 7659
-    },
     "clips/ood_planetearth1/00001.jpg": {
       "sha256": "2855aed0f5bd4136be7e290c97cb6de2f8776066486b8f43e050a210ac56fa62",
       "size_bytes": 10766
@@ -36522,62 +35247,6 @@
     "clips/ood_planetearth1/00134.jpg": {
       "sha256": "9178da73205d84d4001930c0a7636ebcec6f949cdeb9509a59e41f79e69c1478",
       "size_bytes": 10902
-    },
-    "clips/ood_planetearth1/00135.jpg": {
-      "sha256": "e3019c18df86abdb0cfc6388ae1f84bfb8859647d8cd26d4abb2d37d5ebe64bb",
-      "size_bytes": 10848
-    },
-    "clips/ood_planetearth1/00136.jpg": {
-      "sha256": "d2bfe65cf5721cec2cc0c60c826ab0eecb6ecd757ce522e541eef6e8f3e467fe",
-      "size_bytes": 10844
-    },
-    "clips/ood_planetearth1/00137.jpg": {
-      "sha256": "58a27a633453b8dc536bd6e09309f89bcd395f3f27f2a5a5c1e4d37e5004f714",
-      "size_bytes": 10876
-    },
-    "clips/ood_planetearth1/00138.jpg": {
-      "sha256": "6b3020eda9c60dc5705f37a69bceae121b5f8f0768198115258f67a1127701dd",
-      "size_bytes": 10874
-    },
-    "clips/ood_planetearth1/00139.jpg": {
-      "sha256": "181bc55bc3acc4a7d4d71e1ae60e9374bb38164aba7e127eced6f64ebb342be3",
-      "size_bytes": 10844
-    },
-    "clips/ood_planetearth1/00140.jpg": {
-      "sha256": "ad170d22593a2d37e84b2c37dda76c1919de93d120e4b29c8ba08645b617f7f8",
-      "size_bytes": 10861
-    },
-    "clips/ood_planetearth1/00141.jpg": {
-      "sha256": "575f65e78095f6303ccfde74705e045aeba9077980d1bf2d9924df56acd695d8",
-      "size_bytes": 10833
-    },
-    "clips/ood_planetearth1/00142.jpg": {
-      "sha256": "46fc36e588002b97fe51eaff0ff9feb2081d8a893695a8610850154f8703e045",
-      "size_bytes": 10834
-    },
-    "clips/ood_planetearth1/00143.jpg": {
-      "sha256": "65396f9c315d8f95460cbdd81082f0ed49ed14df9e366746c45265364bf47ec7",
-      "size_bytes": 10828
-    },
-    "clips/ood_planetearth1/00144.jpg": {
-      "sha256": "10e729bc7ae83941e6ba66addfcc31a9b8fde5a8b4b9f232e762f711977ae0fd",
-      "size_bytes": 10877
-    },
-    "clips/ood_planetearth1/00145.jpg": {
-      "sha256": "0c17abbbd48bd36d3bce02627a3b90c3b7966fb1870212618e2333034c3e466a",
-      "size_bytes": 10883
-    },
-    "clips/ood_planetearth1/00146.jpg": {
-      "sha256": "2f3b32c98a9a7f3579b90f83775c7c5ed0dc995b4db740ca3ce180a590ce01b4",
-      "size_bytes": 10936
-    },
-    "clips/ood_planetearth1/00147.jpg": {
-      "sha256": "3edbac2877146c10bc69a8795c8a6b5b8e5e090e5631a1ddcd486cfe6209c223",
-      "size_bytes": 10895
-    },
-    "clips/ood_planetearth1/00148.jpg": {
-      "sha256": "de7dc8fbde6db5979c39f1ef8b58ae2e2a5abe7d560a1ef96a6b305309ac52f6",
-      "size_bytes": 10878
     },
     "clips/ood_planetearth2/00001.jpg": {
       "sha256": "1c1878ff42fcd4c1d32548754b30275cc6f6b5217f61aee0a751c668f9353acf",
@@ -37115,62 +35784,6 @@
       "sha256": "7d122d96455e9c6718a3ff4dd9fa4f30650f33f30970c71dfda818a4f3f91ddc",
       "size_bytes": 12966
     },
-    "clips/ood_planetearth2/00135.jpg": {
-      "sha256": "43abdd862025051e680fca97d95faa0be01540b8a0fabb5e337e475715618036",
-      "size_bytes": 12486
-    },
-    "clips/ood_planetearth2/00136.jpg": {
-      "sha256": "bc1256bf22f6c5a4cc92bcace2eaea7ca2d39778acae8de8dad1889c1415c760",
-      "size_bytes": 12468
-    },
-    "clips/ood_planetearth2/00137.jpg": {
-      "sha256": "dd825d9e46b1d75a5328cf2c73db8389162afdd7443bdddcea94c0693d911d9e",
-      "size_bytes": 12842
-    },
-    "clips/ood_planetearth2/00138.jpg": {
-      "sha256": "829b5253c25ddc61f395375e7c8aa88094188e8b8a7c56ee0e4d9ab379f1adb4",
-      "size_bytes": 13075
-    },
-    "clips/ood_planetearth2/00139.jpg": {
-      "sha256": "e3efccc3ea055d9d93505299d0dae1c0f664278de27cf0351bae56804aed3eaf",
-      "size_bytes": 13062
-    },
-    "clips/ood_planetearth2/00140.jpg": {
-      "sha256": "aa801d23db2c78905243e29b2018ba58a31eba8105057357091ff314d1d1e41d",
-      "size_bytes": 12992
-    },
-    "clips/ood_planetearth2/00141.jpg": {
-      "sha256": "4a67bdc07285afd71abf6b0a64c273dc46e3382b4b1cf01e0c2f9eb839029ea3",
-      "size_bytes": 12459
-    },
-    "clips/ood_planetearth2/00142.jpg": {
-      "sha256": "b911944cbdf0d2756ccdbed086dbc382530304e6949b90bca6ccd74859bac840",
-      "size_bytes": 12378
-    },
-    "clips/ood_planetearth2/00143.jpg": {
-      "sha256": "c9236ee957ae0971d77498ce5ae9f1fda9c20f5cacc6b1c9d2090c68df6b6e1d",
-      "size_bytes": 12963
-    },
-    "clips/ood_planetearth2/00144.jpg": {
-      "sha256": "c71307847731c973a42d0b4c2f617e307c0e6b41abec9b21ce1773f0a502768d",
-      "size_bytes": 13086
-    },
-    "clips/ood_planetearth2/00145.jpg": {
-      "sha256": "d0f8ef5a212808f3e039b01ea19657ca22fc5f21463204029dd088d54a2f5dcf",
-      "size_bytes": 13048
-    },
-    "clips/ood_planetearth2/00146.jpg": {
-      "sha256": "05caf036d8b1fc84fde55ab52fd000ce89b306018093ca4a7f6adf19b3e02d5d",
-      "size_bytes": 12749
-    },
-    "clips/ood_planetearth2/00147.jpg": {
-      "sha256": "a65165161f96adabafe1723f728662202756e6eca0b79f44e9aff47668cf5baa",
-      "size_bytes": 12402
-    },
-    "clips/ood_planetearth2/00148.jpg": {
-      "sha256": "79341fb25263a6bf1276654ef4e2aac0444c7c7b287a2f3dd712202da0299bce",
-      "size_bytes": 12441
-    },
     "clips/ood_pulpfiction1/00001.jpg": {
       "sha256": "f65a7ade0cc52e9dad067ced6d875e572d45dd2068ac0f54e64943a6f5395b2d",
       "size_bytes": 7411
@@ -37706,62 +36319,6 @@
     "clips/ood_pulpfiction1/00134.jpg": {
       "sha256": "22d23464902deb875f2383f341160754522b56495323b6657355953160cd8fa6",
       "size_bytes": 7333
-    },
-    "clips/ood_pulpfiction1/00135.jpg": {
-      "sha256": "bd473a905386d2f5d77f41c936dd0e12eabdf12b992c4ea902c0f6a17749fa38",
-      "size_bytes": 7324
-    },
-    "clips/ood_pulpfiction1/00136.jpg": {
-      "sha256": "e90bf7960ad407bddcaf32b06799b2ecf03d76de240f8e7ba17ecc3badc18702",
-      "size_bytes": 7318
-    },
-    "clips/ood_pulpfiction1/00137.jpg": {
-      "sha256": "a1971b9af29a05806c38ceb3211033b703dba364371775058e9e8d029cac2549",
-      "size_bytes": 7315
-    },
-    "clips/ood_pulpfiction1/00138.jpg": {
-      "sha256": "75fbe2ccba1365f56ef92856795ac5047b9a5f26a164242d127836ffbc7663f1",
-      "size_bytes": 7354
-    },
-    "clips/ood_pulpfiction1/00139.jpg": {
-      "sha256": "a8a18a9b7fa7d2fc7c4d4d646863323263250eb40e826332d64d101a951cfc12",
-      "size_bytes": 7330
-    },
-    "clips/ood_pulpfiction1/00140.jpg": {
-      "sha256": "ee82487d31b0fe8a27deb85f7efc922306bd0f4db5b7428656e8667a3864fe86",
-      "size_bytes": 7352
-    },
-    "clips/ood_pulpfiction1/00141.jpg": {
-      "sha256": "2217dec2e3ab9ed5dcd890081757f246b317605f637e8a121202b35af6a2b30d",
-      "size_bytes": 7345
-    },
-    "clips/ood_pulpfiction1/00142.jpg": {
-      "sha256": "dddc850a28b5c8c3e9fb78bd1f5770567162f51934be8ec581c8c8e7f70a2df2",
-      "size_bytes": 7320
-    },
-    "clips/ood_pulpfiction1/00143.jpg": {
-      "sha256": "461f8236fbe1348d56021dbf84c9a38bcddfdf9ffbe894d5beb4ae7d4a9bad16",
-      "size_bytes": 7251
-    },
-    "clips/ood_pulpfiction1/00144.jpg": {
-      "sha256": "7998679927bc9538bb9e40ce42e94204ef87d700630608bb2997a7cb2bdfb512",
-      "size_bytes": 7261
-    },
-    "clips/ood_pulpfiction1/00145.jpg": {
-      "sha256": "376e8b0a935ff88964416eef94634496ff5737bf1d364b82badff4b2e1956b66",
-      "size_bytes": 7268
-    },
-    "clips/ood_pulpfiction1/00146.jpg": {
-      "sha256": "9602190a74b88d528c8936d66f455c87c28fb548b8b5badb4d8fb6ff52f18319",
-      "size_bytes": 7280
-    },
-    "clips/ood_pulpfiction1/00147.jpg": {
-      "sha256": "cedb7e6d58c45dc1c63f888fc809a2c3bf5f376ff2fde3fc0e0f168cc2004707",
-      "size_bytes": 7249
-    },
-    "clips/ood_pulpfiction1/00148.jpg": {
-      "sha256": "46f9bbff23bf534f5e4f9b8831b09e0fe86ef897da753734db3d52763dac3069",
-      "size_bytes": 7262
     },
     "clips/ood_pulpfiction2/00001.jpg": {
       "sha256": "582adedcd7bf519c5c2d50d6c59a42b007143c1c66f21570028b778f034060bb",
@@ -38299,62 +36856,6 @@
       "sha256": "749e7228ca781df9f6ebe4f4944ca8beffa0cca203840936c35043d44552ad90",
       "size_bytes": 6509
     },
-    "clips/ood_pulpfiction2/00135.jpg": {
-      "sha256": "197a4a0b680f486e60f19c4c760a4b466c20d2a122f8a52133605b21f358f3e0",
-      "size_bytes": 6515
-    },
-    "clips/ood_pulpfiction2/00136.jpg": {
-      "sha256": "7503ddea08f1202f29951d95a70879bbbbaf4efff5a6137b497d5e0f50906714",
-      "size_bytes": 6493
-    },
-    "clips/ood_pulpfiction2/00137.jpg": {
-      "sha256": "43ded55959249d8d1b4c12124b6baf51403dd89cf698dd84e48a97e5cfa0d0cc",
-      "size_bytes": 6509
-    },
-    "clips/ood_pulpfiction2/00138.jpg": {
-      "sha256": "41b9acda64e1f9d84b5caf8673e3b13e4bbda7af51bfe208f733ebe3cffe9c31",
-      "size_bytes": 6513
-    },
-    "clips/ood_pulpfiction2/00139.jpg": {
-      "sha256": "938649e36aa45db42eecc5af1865051fcae705c7a5dcc0f761c83ece2047897c",
-      "size_bytes": 6497
-    },
-    "clips/ood_pulpfiction2/00140.jpg": {
-      "sha256": "bca8cd7671647427281b0a85e492271066bdf56be68fc822fc73106ab35a3740",
-      "size_bytes": 6534
-    },
-    "clips/ood_pulpfiction2/00141.jpg": {
-      "sha256": "ecc2595ee0c3e793a36c7c06ca6a020ff8fbfdae11952b0eb1a900c3792c081d",
-      "size_bytes": 6496
-    },
-    "clips/ood_pulpfiction2/00142.jpg": {
-      "sha256": "c0eb2534010ac5392d996b9dd2141ee5e01240161c6d52efacbed182a3ddb1de",
-      "size_bytes": 6486
-    },
-    "clips/ood_pulpfiction2/00143.jpg": {
-      "sha256": "bd6213049ea4e3dd2b7e7f4c7a6a1e23682fe0e37b3d46844788d37e3fbaab28",
-      "size_bytes": 6498
-    },
-    "clips/ood_pulpfiction2/00144.jpg": {
-      "sha256": "53272a9767d23f274b146f727d7bc0b1e2d0800cc29f96200f9b6628e339f279",
-      "size_bytes": 6511
-    },
-    "clips/ood_pulpfiction2/00145.jpg": {
-      "sha256": "d83e098d89ecf14d91091a9b92f339c23ad851ecb02c5fcdbc50ed46fdad6bb0",
-      "size_bytes": 6485
-    },
-    "clips/ood_pulpfiction2/00146.jpg": {
-      "sha256": "2bdddd446983a2b5db1897435dcfd7f1e9f1789393c0dd741ee8b0ecf0935b70",
-      "size_bytes": 6486
-    },
-    "clips/ood_pulpfiction2/00147.jpg": {
-      "sha256": "77fd73bc876220327f645c22cfac68f7aeb87008b85a7c450a990e23f7244ccd",
-      "size_bytes": 6486
-    },
-    "clips/ood_pulpfiction2/00148.jpg": {
-      "sha256": "59303dc612368d12bd5a82286008aab8dc37b2ae6a856a774555deb5567a98f6",
-      "size_bytes": 6505
-    },
     "clips/ood_wot1/00001.jpg": {
       "sha256": "7de4249f051df7ba3d970cd4293a4c34b8f557f1b04249e2bdad0323f3e0788a",
       "size_bytes": 8200
@@ -38890,62 +37391,6 @@
     "clips/ood_wot1/00134.jpg": {
       "sha256": "efbc7d83856c48f60ad729beec974075c15e480b205a6e59c9328fd77064cd76",
       "size_bytes": 3486
-    },
-    "clips/ood_wot1/00135.jpg": {
-      "sha256": "efbc7d83856c48f60ad729beec974075c15e480b205a6e59c9328fd77064cd76",
-      "size_bytes": 3486
-    },
-    "clips/ood_wot1/00136.jpg": {
-      "sha256": "7153ded77d26216d1cc756f65cde44a272e202ad8c817f69b7419894b55d37ca",
-      "size_bytes": 3487
-    },
-    "clips/ood_wot1/00137.jpg": {
-      "sha256": "99ce00880608bf37842ae43e7e19ae15da98f8f79b693f2484b456d2bba23ed8",
-      "size_bytes": 3491
-    },
-    "clips/ood_wot1/00138.jpg": {
-      "sha256": "8600a76057724f957eb966de65953b3cefe1fced045c23a522e3cc736a9f588e",
-      "size_bytes": 3491
-    },
-    "clips/ood_wot1/00139.jpg": {
-      "sha256": "169399bcc7aad90d7bb02e50c353ba34ab4603a6aed7e07e4b67cc186e219042",
-      "size_bytes": 3489
-    },
-    "clips/ood_wot1/00140.jpg": {
-      "sha256": "169399bcc7aad90d7bb02e50c353ba34ab4603a6aed7e07e4b67cc186e219042",
-      "size_bytes": 3489
-    },
-    "clips/ood_wot1/00141.jpg": {
-      "sha256": "80c856c80d37b19b82ff98324cdc792b4d5606d9fc6c45752ff460ed7dbfdbd8",
-      "size_bytes": 3497
-    },
-    "clips/ood_wot1/00142.jpg": {
-      "sha256": "65858a37c65b093b5233965f04342a0625e0b3aafee4e0f54a7eb3617cc2a578",
-      "size_bytes": 3510
-    },
-    "clips/ood_wot1/00143.jpg": {
-      "sha256": "5f1e32a070735e78862fea3649cccc707db1ba2e763ec781b1a9d13dabb36d61",
-      "size_bytes": 456
-    },
-    "clips/ood_wot1/00144.jpg": {
-      "sha256": "fabe4709d492f0a322f9b22c9071f0c06f9b5183b64f1be3c2cd6cc9fa7d5d25",
-      "size_bytes": 17067
-    },
-    "clips/ood_wot1/00145.jpg": {
-      "sha256": "fabe4709d492f0a322f9b22c9071f0c06f9b5183b64f1be3c2cd6cc9fa7d5d25",
-      "size_bytes": 17067
-    },
-    "clips/ood_wot1/00146.jpg": {
-      "sha256": "ed69fc650639da99d59641f7e30e589f9945cca989d3aa5c27239ba57ecb0c9b",
-      "size_bytes": 17059
-    },
-    "clips/ood_wot1/00147.jpg": {
-      "sha256": "8d6cea8d7a7bda9ed8ff3698c5da0120f6522882ddb397fcd014ab216d82213f",
-      "size_bytes": 17131
-    },
-    "clips/ood_wot1/00148.jpg": {
-      "sha256": "af722f3dde6b9efca6ffe84355a0a0a563db2916467b93e85c416e8ff8761709",
-      "size_bytes": 17097
     },
     "clips/ood_wot2/00001.jpg": {
       "sha256": "3242b4d440bd1c529d1d27d81e99ef36e4c037e98008c6bdcfb287b8adc9bf81",
@@ -39483,117 +37928,57 @@
       "sha256": "9537529b019558a2c1477c2cf5a7a408d685d61396f6ad24901e1fc9fb56120a",
       "size_bytes": 2193
     },
-    "clips/ood_wot2/00135.jpg": {
-      "sha256": "9537529b019558a2c1477c2cf5a7a408d685d61396f6ad24901e1fc9fb56120a",
-      "size_bytes": 2193
-    },
-    "clips/ood_wot2/00136.jpg": {
-      "sha256": "813422a41873a7d5295824778fb391ced4e8b8cc72a00abc3e0bab1e0ce320c9",
-      "size_bytes": 2208
-    },
-    "clips/ood_wot2/00137.jpg": {
-      "sha256": "c106ef932eedbcef3f44bfb73c6cf75ae00a05720378e847c996d41301ede1cb",
-      "size_bytes": 2224
-    },
-    "clips/ood_wot2/00138.jpg": {
-      "sha256": "b5a238dd241949c6e629cda7106b80c6d2b6c356a6d926974e7be95416d0f351",
-      "size_bytes": 2222
-    },
-    "clips/ood_wot2/00139.jpg": {
-      "sha256": "910009563a9a5786899c474132ef04e8eb90f1b5b1edbb034dff49c8eb1cfeb1",
-      "size_bytes": 2223
-    },
-    "clips/ood_wot2/00140.jpg": {
-      "sha256": "910009563a9a5786899c474132ef04e8eb90f1b5b1edbb034dff49c8eb1cfeb1",
-      "size_bytes": 2223
-    },
-    "clips/ood_wot2/00141.jpg": {
-      "sha256": "3574c50eb85f3dc157d3822325d8912cb8f8a958681442d7626f13423b267e88",
-      "size_bytes": 2230
-    },
-    "clips/ood_wot2/00142.jpg": {
-      "sha256": "2f5ef88c12c6978e04c67193a26f20a9027fbe5d60df2392b95eca0e6ac99e05",
-      "size_bytes": 2215
-    },
-    "clips/ood_wot2/00143.jpg": {
-      "sha256": "18cb07bbd4e2dd9bb49a4ea632ae1f553235eeb6533b0c9e651b2dba7cb5382d",
-      "size_bytes": 2218
-    },
-    "clips/ood_wot2/00144.jpg": {
-      "sha256": "ef1b1d37b1c9aff879817072256c1511013b7e83de7c2200e7343fe908d929b7",
-      "size_bytes": 2210
-    },
-    "clips/ood_wot2/00145.jpg": {
-      "sha256": "ef1b1d37b1c9aff879817072256c1511013b7e83de7c2200e7343fe908d929b7",
-      "size_bytes": 2210
-    },
-    "clips/ood_wot2/00146.jpg": {
-      "sha256": "26447c361e94a5e1061a2cdd782368805feca8eb2e72d5ce8c285a5d9f7e57a2",
-      "size_bytes": 2211
-    },
-    "clips/ood_wot2/00147.jpg": {
-      "sha256": "84540377cc9c5b755e730294bf4118a8113377eecdff49b86712d516291d3ab9",
-      "size_bytes": 2197
-    },
-    "clips/ood_wot2/00148.jpg": {
-      "sha256": "6644257f401e58ee97855dfca8a0cb7fe159dbb08476b13fb5befabdec5c7d02",
-      "size_bytes": 2199
-    },
-    "review/encoding.png": {
-      "sha256": "bad3709c34e235af605a81fc6b493923288a59dd165e1ffe02682a19d77b3be0",
-      "size_bytes": 618314
-    },
-    "review/omni.png": {
-      "sha256": "02e6b8394882601d4361d3dd513e950d34643c20b28c07f5a168956d7e4730d6",
-      "size_bytes": 741156
+    "review/hook.png": {
+      "sha256": "4bed808fee2f7514c7a0afd8cb0651d8f5460e4b9df244152e60b14f6758eec5",
+      "size_bytes": 864866
     },
     "scenes/algonauts.mp4": {
-      "sha256": "4983f7864bd8f9a4b8b4572c735b588557e76ede12833981439a8253ac4e6607",
-      "size_bytes": 2211469
+      "sha256": "ae050326c4bfd7238128e6a3f8b1be8fa9cdf0caa48275b53e75ab4f9a28f149",
+      "size_bytes": 2211416
     },
     "scenes/credits.mp4": {
-      "sha256": "2c0a2d58fc909b3a4e63593547ffe1809532c3374af45eaac5a1b397f7388d04",
-      "size_bytes": 215498
+      "sha256": "dfa435730c7c235c5510e33d3c7f549c47f12f4754a95eb10060253e7c648ac0",
+      "size_bytes": 211855
     },
     "scenes/encoding.mp4": {
-      "sha256": "464a9ed564d5f26a492810852f285309777982c906d4fdef383824a977fa6b77",
-      "size_bytes": 3761040
+      "sha256": "e9355f2e53fb8a730fd21aa27697547e942de2c96a39bf115e8f8b53fa0e8dba",
+      "size_bytes": 3753854
     },
     "scenes/hook.mp4": {
-      "sha256": "cc1655f52c8e0764a4153ae34325970acb192c0789f46aeed7b9317fbb975e43",
-      "size_bytes": 3728931
+      "sha256": "f9b888eccea45c2b84a3afd5fba5c19fcb8bd86e8c3d4757a2542f32d0067739",
+      "size_bytes": 3193576
     },
     "scenes/landscape.mp4": {
-      "sha256": "a710502aae21d08a736e3c0caacb3ec29b83594298080adb03a05c62067a74f5",
-      "size_bytes": 1261156
+      "sha256": "ea7c144742b28dff8e2cab332130797a1c389928409bcaa54c150a55108728db",
+      "size_bytes": 1264018
     },
     "scenes/localizers.mp4": {
-      "sha256": "6a2891f1c61634c3a8e3a88bc9ead2fdacdb6be45c63626939a8e2192b9948e7",
-      "size_bytes": 385987
+      "sha256": "2d8b8d5d36b314bfc8f3a1b7943d9121ab8f5bb043858a862da9bd5765917361",
+      "size_bytes": 352067
     },
     "scenes/movies.mp4": {
-      "sha256": "c0e01648154465096876a5a6d4319cc55a69effcf6ae8187282bbdc8e9c2fcf0",
-      "size_bytes": 7242209
+      "sha256": "e95be52573ae19f0f04fc422934ed3b728005def174597d654ffed4a3d6d811c",
+      "size_bytes": 6983676
     },
     "scenes/omni.mp4": {
-      "sha256": "05d573e01ef91ab146725c8936bf64b1fddd332f9bd73f43b00f32a0a1816aa1",
-      "size_bytes": 4036381
+      "sha256": "1d53401e91099f38ca65eda6f4965ed37061267740616c6a476787f66562531c",
+      "size_bytes": 4039765
     },
     "scenes/takeaway.mp4": {
-      "sha256": "ebb313d6d0a376f853fc0a716a4ec24ee407ee0bfcfa740567fb1b41ebb95a2e",
-      "size_bytes": 368928
+      "sha256": "f70edf699f73b3fb8e649c1d88ce547b6148172a1961c4d4a9428b5031ab1439",
+      "size_bytes": 362911
     },
     "scenes/taskscapes.mp4": {
-      "sha256": "5e9537d3961eb0bfb0b30b357911a2006ed8b18f1234ee795f2f2ee68a9ccf2e",
-      "size_bytes": 2319325
+      "sha256": "186c08df318f90832bcc8799da920b0be97157bb2045652ec6c9810a267cbd99",
+      "size_bytes": 2430641
     },
     "scenes/title.mp4": {
-      "sha256": "8b916e9feb1c5cad617bcd620cda6a5f7017f5bb315bcbd6c82f64da90c4663e",
-      "size_bytes": 374306
+      "sha256": "4bc84c0625a321307902c8430ad075cc563a4eb11ef0e9774c5c8dfa8e2efc8e",
+      "size_bytes": 372705
     },
     "scenes/videogames.mp4": {
-      "sha256": "76fe1ff14b980ca4ee4627becfe2e4fc707df9ca10f1269e96164f2ccba06e76",
-      "size_bytes": 4695826
+      "sha256": "5c366e075096083bbb0ca920a0e6af9c8dffd44c3450220872e40f01e72b637b",
+      "size_bytes": 4509526
     },
     "smoke/clips/friends_dashboard/00001.jpg": {
       "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
@@ -39760,110 +38145,110 @@
       "size_bytes": 1711533
     },
     "video.mp4": {
-      "sha256": "bf5f1273f9f111e338b761c6c9999fd3d0ddd1dd45e1409dcfc0067aba50baf5",
-      "size_bytes": 33903876
+      "sha256": "30e72fd7b3aa525396c005e85663f1177328a515364063fdded10dc65d19be55",
+      "size_bytes": 33201717
     },
     "voice/algonauts.json": {
-      "sha256": "5660a0c266f9e9b8b2e6af3a0c68c2d23c8e4e902bc21edbb93293cfe93bf312",
-      "size_bytes": 3298
+      "sha256": "c49439d6d818d7840e957098f56e2b5c0b190d8414a58154a95d0dc62a1b7de5",
+      "size_bytes": 3296
     },
     "voice/algonauts.wav": {
-      "sha256": "97dab91fb9387146a47ced74ef4473f42eaa68446e7bf92079766e7532690f12",
+      "sha256": "8a70821f7e13020a75c604371525c129700a40d884283c3de20ee3b9bdd092a5",
       "size_bytes": 1237362
     },
     "voice/credits.json": {
-      "sha256": "699972c0869876198a221f40239801e7842b7fd83397608bf9708dbbce64e256",
-      "size_bytes": 134
+      "sha256": "0897825d052c2922ca904be73c5db1cf297aa4476c4bf46e2075b78652657b3f",
+      "size_bytes": 138
     },
     "voice/credits.wav": {
       "sha256": "191509da6168a95c13358fc9806dd4cf5e3692715e476c402428d86834518541",
       "size_bytes": 576044
     },
     "voice/encoding.json": {
-      "sha256": "9a6bbf8525195630abb087ef0a3f44118db5cb42d315333130719b7e8873834b",
-      "size_bytes": 4341
+      "sha256": "18df6fabde8d9c3f18b359f2346e237a0d741bc5b780f6d2ff376437a5118834",
+      "size_bytes": 4274
     },
     "voice/encoding.wav": {
-      "sha256": "eca56461f5d7e20317086d51270d6295420af49809f2eafd6292c75f2948b982",
-      "size_bytes": 1595832
+      "sha256": "a91279fc2b43a4dd4df211660cee135dc6af4c8d9723423ca2224ee6d22b2c6e",
+      "size_bytes": 1579886
     },
     "voice/hook.json": {
-      "sha256": "fa90970b382dae8420683f7811a817a68667a457e509508bdf68fd8c38c646d7",
-      "size_bytes": 1819
+      "sha256": "e25b3dc82373a66e8e28577d50c5e7a70628d334dbbc6a78a8ee3a2df6a8cb71",
+      "size_bytes": 1831
     },
     "voice/hook.wav": {
-      "sha256": "3d3def2f69a1071a00aa05703572ee201902f0f11d48a5296c612e96b12fa3bf",
-      "size_bytes": 682764
+      "sha256": "14582168b1144a35fc1c4f3175bb310b38356954cba68b0a8f81ce80ebcefb2a",
+      "size_bytes": 634194
     },
     "voice/landscape.json": {
-      "sha256": "c4f663d6dd1f6759ce7a8d38a1701dc7d6699a6380bd8de1df090ce74cf9105c",
-      "size_bytes": 5032
+      "sha256": "7c1921d9289e6607c7e016658b4d4baffc7b13265a4e2cb8e853f0e04b4e1f52",
+      "size_bytes": 5031
     },
     "voice/landscape.wav": {
-      "sha256": "478fa6f67a3c4eacfdffbe400ed495455947ec8fe82320eab42d21dd0beb5a65",
+      "sha256": "73cb0d9104a2f1839c66fc23c618a29dd174656aab258acf5c916246abef1a5d",
       "size_bytes": 2069854
     },
     "voice/localizers.json": {
-      "sha256": "fce47b85e1be81e3401e6297aa9d70e1212dd8021f5d4f4b1269278b8893a8de",
-      "size_bytes": 1471
+      "sha256": "d56d87501d7e78b9423d55737db849c1f2ab54b1267a544b0033f94c7f44eda4",
+      "size_bytes": 1470
     },
     "voice/localizers.wav": {
-      "sha256": "9579a025893190b0469bce506e2c6630ff275da05f8530e3b33f5c754568c2ca",
-      "size_bytes": 616464
+      "sha256": "6ddfac65d2029b4c1dfaede496119bb1c057d1674c43961ceaa454734518cc5d",
+      "size_bytes": 561240
     },
     "voice/movies.json": {
-      "sha256": "3ae96701fc2b0a065e218b8fbd12ea3151afc749bf069e7b37ff443cf3e21624",
-      "size_bytes": 4643
+      "sha256": "4168b8564036718bc32d52f2158560184cf727db572b110f6f489225a1c90e80",
+      "size_bytes": 4631
     },
     "voice/movies.wav": {
-      "sha256": "e2d156aa995d1a8de02284586b625e4ea715afea2f3994be24568485d983750b",
-      "size_bytes": 1548652
+      "sha256": "823f0dcbfa7164ceb883484a27542996f582197f77987993ba07fe1b6743b80b",
+      "size_bytes": 1510108
     },
     "voice/omni.json": {
-      "sha256": "eca97b34e97c117d328d13a43c72d2937a1de079a5452c288160641f50079243",
-      "size_bytes": 3668
+      "sha256": "fb85e4f6f677c3674a1d49aa3d68c3efa66ae676a54e21128805adbc15ed925b",
+      "size_bytes": 3626
     },
     "voice/omni.wav": {
-      "sha256": "c5e1bceefa200c45c218ed820793cf41d32382e449b6ed3e8fb3dcf372cd9a5d",
-      "size_bytes": 1318986
+      "sha256": "83bd94a721bb098be9e21f3f5b0b26fff68ec75ffdbe6e3685c62ae477de60f6",
+      "size_bytes": 1322962
     },
     "voice/takeaway.json": {
-      "sha256": "faec0e599a5cc1d30e3b3be08f7f91c3b0d600bd6b30eda78a9c2eda60f08f8e",
-      "size_bytes": 3134
+      "sha256": "714cdd89c0355bd1aa7fd9de9e07bb0da4c53da68b90142a21f9a32f1bd38694",
+      "size_bytes": 3145
     },
     "voice/takeaway.wav": {
-      "sha256": "b6f0126792ce266c085d18463c0bee8342705318f85b12606d6c2a1d8303a5cd",
-      "size_bytes": 1263314
+      "sha256": "bc394ad0f295cc153dd185e8e7b2d137bf38416c99ff4948e8d24b47b6aa0c09",
+      "size_bytes": 1252184
     },
     "voice/taskscapes.json": {
-      "sha256": "4bf47a97047bcd44d6b5eff83f5b5e5bf4bf8814473efd99d6b1dca3496db977",
-      "size_bytes": 4162
+      "sha256": "8efc1f1db7aeae90ce34e621fe6d4938bbe16fa1e1dad30ce67772559e48b008",
+      "size_bytes": 4112
     },
     "voice/taskscapes.wav": {
-      "sha256": "d9ebc1f255e671372e514f2b032d71b241d11995e007b934cf6360fbe2d305d8",
-      "size_bytes": 1398624
+      "sha256": "282e1fb6993e06054e141a490d3c14a6fbe9ca13d431fca3ad59277b1303dbbb",
+      "size_bytes": 1422130
     },
     "voice/title.json": {
-      "sha256": "97c0d008ff239270872e4b639ccb8c29ffd0ab2c9e0f33ca12207aac116d0c83",
-      "size_bytes": 862
+      "sha256": "26dd13367c1c15b0b29134d586d7ec3479d4f9362b62f77801b8f605d7201e85",
+      "size_bytes": 863
     },
     "voice/title.wav": {
-      "sha256": "2461109a3062b053a5f9009dec4f059758c96c938e29b64359a431243d49ac32",
-      "size_bytes": 278840
+      "sha256": "9a2917ca9815d142fa9056de430e35d5200a924709c5cf1e7a10d1fae3e07698",
+      "size_bytes": 236540
     },
     "voice/videogames.json": {
-      "sha256": "e21ad8e79aa906bedeef048f95778526a0a24e895396daa70b670170d01667eb",
-      "size_bytes": 3690
+      "sha256": "75b64e37b4d13423ed305ba2a60e0953959e67a4295e91935412e5509b91bb58",
+      "size_bytes": 3621
     },
     "voice/videogames.wav": {
-      "sha256": "b1d322e6e13d9abde94a14d6f998d3fd71ce5d46d99bbe652898c3b15ea78ab3",
-      "size_bytes": 1161652
+      "sha256": "e47e3fd652730cfd2a2fafb9bfa5a9355e2965dadfa8fe7ee23e0c734b148011",
+      "size_bytes": 1192120
     }
   },
-  "recorded_at": "2026-12-11T15:40:52+00:00",
+  "recorded_at": "2026-12-13T19:36:22+00:00",
   "repository": {
     "branch": "full-video-scenes",
-    "commit": "537bcfcf71af0477ad152f6e3493aee7cab29038",
+    "commit": "eaded36067099e8a087cb8968858e37115d06853",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"

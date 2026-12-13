@@ -14,8 +14,13 @@ def load_scenes(c):
 
     A scene with no line is silent and must say how long it lasts (`silence_s`); a scene
     with lines must not, as its length comes from its voice. `silence_s` is 0.0 for the latter.
+
+    `leadInMs` is the silence before the first line of a scene: `voice.lead_in_ms` for the first
+    scene with lines, so a player that is slow to start its sound does not cut the first word;
+    0 for every other scene.
     """
     pause_ms = c.config.get("voice")["pause_ms"]
+    lead_in_ms = int(c.config.get("voice").get("lead_in_ms") or 0)
     story = yaml.safe_load(Path(c.config.get("storyboard")).read_text())
     scenes = {}
     for scene_id, scene in story["scenes"].items():
@@ -38,7 +43,8 @@ def load_scenes(c):
                              "not from `silence_s`.")
         if not lines and silence <= 0:
             raise ValueError(f"Scene '{scene_id}' has no line: give its length as `silence_s`.")
-        scenes[scene_id] = {**scene, "lines": lines, "silence_s": silence}
+        lead = lead_in_ms if lines and not any(s["lines"] for s in scenes.values()) else 0
+        scenes[scene_id] = {**scene, "lines": lines, "silence_s": silence, "leadInMs": lead}
     return scenes
 
 

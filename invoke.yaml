@@ -21,7 +21,10 @@ voice:
   # edge: scratch voice from edge-tts (the script's text is sent to Microsoft's online voices);
   # recorded: the narrator's file per scene, `recorded_dir/<scene>.*`;
   # none: no sound, words timed from reading speed.
-  backend: edge
+  backend: recorded
+  # With `recorded`, the backend of a scene that has no recording yet: edge (the scratch voice,
+  # at the speech level of the recordings), or null to stop the run on such a scene.
+  fallback: edge
   edge_voice: en-US-AndrewNeural
   # At its own speed this voice reads the script in 1:38; slowed by 15% it is close to the 150
   # words per minute of a person narrating, which the length of the script was set for.
@@ -34,11 +37,45 @@ voice:
   words_per_minute: 150
   # Silence after a line that sets no pauseAfterMs.
   pause_ms: 300
+  # Silence before the first line of the video: a web player that is slow to start its sound
+  # (Google Drive) would otherwise cut the first word. The music fades in over it.
+  lead_in_ms: 1000
   # Accepted total length of the video (the narration and the silent scenes), in seconds
   # [min, max].
   total_s: [125, 170]
   # Loudness of the narration in the video (integrated, LUFS).
   loudness_lufs: -14
+
+# Music under the narration (analysis/audio.py, `run-audio`). After a change here:
+# `clean-audio`, then `run`.
+music:
+  # The track, a file of the asset `music` (below); null for the narration alone.
+  # NOT CLEARED: "Razorgirl" by Dubvirus (DEF CON 24 soundtrack, Gravitas Recordings) is a
+  # free download with no licence to reuse it. A draft to listen to; permission has been asked
+  # for. Do not publish a video that carries it before it is granted.
+  track: source_data/music/razorgirl.flac
+  # Where the music meets the picture: a time in the track (seconds, on the track's own clock)
+  # falls on the start of a scene. The track is played at the one speed that brings both cues
+  # onto their scenes (rubberband, the pitch kept); that speed and where the video starts in
+  # the track follow from the timeline, never typed.
+  cues:
+    - {track_s: 45.10, scene: encoding}   # the drop, as the title ends
+    - {track_s: 135.40, scene: credits}   # the breakdown, as the credits start
+  # A stretch of the track played twice, to fill the time between the cues near the track's
+  # own speed: on reaching `to_s` the track jumps back to `from_s` (a crossfade of 50 ms).
+  # 58.00 and 90.21 s are the same bars (the waveforms correlate at 0.98). null for none.
+  repeat: [58.00, 90.2148]
+  # Level of the music, in dB relative to the narration (both at `voice.loudness_lufs`
+  # before): while a line is said, and in a silence longer than `min_gap_s` seconds or in a
+  # scene with no line.
+  under_db: -13
+  open_db: -6
+  min_gap_s: 1.5
+  # Time to go from one level to the other, in seconds.
+  ramp_s: 0.6
+  # Fades at the start and at the end of the video, in seconds.
+  fade_in_s: 1.0
+  fade_out_s: 3.0
 
 # Output video. Frames are drawn by a browser page and screenshot one by one,
 # so the frame rate is exact whatever the machine's speed.
@@ -68,7 +105,7 @@ verify:
 
 # file sources
 #
-# Every asset is data that already lives on disk in a sibling repository, so
+# Every asset but `music` is data that already lives on disk in a sibling repository, so
 # each has a `source` (symlinked into `output_file`) and no `url`. The paths
 # are relative to this repository; override one with
 # `invoke fetch-{name} --source /path`.
@@ -164,6 +201,11 @@ files:
   narration:
     source: ~/tmp/raw_audio_announcement_video
     output_file: source_data/narration
+  # The track of the music bed (see `music:` above), downloaded by `fetch-music` from the
+  # media server of DEF CON. Copyrighted, not cleared for reuse: not tracked.
+  music:
+    url: "https://media.defcon.org/DEF%20CON%2024/DEF%20CON%2024%20music/DEF%20CON%2024%20OST%20-%20flac/04%20Dubvirus%20-%20Razorgirl.flac"
+    output_file: source_data/music/razorgirl.flac
 
 # What `fetch-sprites` writes under the asset `sprites`, and `fetch-title-art` under the asset
 # `title_art`, per file: `member`, a picture inside
@@ -211,6 +253,9 @@ narration:
   level_dbfs: -23
   # Silence between two segments of a scene.
   gap_ms: 400
+  # How far the steady noise of the room is turned down, at most, in dB (0: left as recorded).
+  # The noise is measured in the silences of each raw recording; the voice is not filtered.
+  denoise_db: 18
   cuts:
     hook: [{file: intro_2.mkv, start_s: 3.95, end_s: 9.5}]
     title: [{file: intro_2.mkv, start_s: 11.05, end_s: 13.6}]

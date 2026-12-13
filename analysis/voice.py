@@ -7,7 +7,9 @@ Three backends make the voice of a scene (`voice.backend` in invoke.yaml):
   lines are joined with the pause that follows each.
 - `recorded`: the narrator's file for the scene (`voice.recorded_dir/<scene>.*`, cut from the
   raw recordings by `analysis/narration.py`), trimmed of its silences, followed by the pause of
-  its last line. The pauses between its lines are the narrator's.
+  its last line. The pauses between its lines are the narrator's. A scene with no recording
+  stops the run, unless `voice.fallback` is `edge`: that scene then gets the scratch voice,
+  brought to the speech level of the recordings, until its recording exists.
 - `none`: no audio. Words are timed from reading speed, so the picture can be built and timed
   before any voice exists.
 
@@ -38,8 +40,8 @@ def count_words(text):
 def estimate_scenes(scenes, words_per_minute):
     """
     Length of each scene from reading speed: the words of the spoken form
-    (`tts`) at `words_per_minute`, plus the pause after each line; for a
-    scene with no line, its `silence_s`.
+    (`tts`) at `words_per_minute`, plus the pause after each line and the scene's
+    `leadInMs`; for a scene with no line, its `silence_s`.
 
     Returns one dict per scene: `id`, `title`, `words`, `seconds`, `target_s`.
     """
@@ -51,7 +53,8 @@ def estimate_scenes(scenes, words_per_minute):
             "id": scene_id,
             "title": scene.get("title", scene_id),
             "words": words,
-            "seconds": words * 60 / words_per_minute + pauses + scene.get("silence_s", 0.0),
+            "seconds": (words * 60 / words_per_minute + pauses + scene.get("silence_s", 0.0)
+                        + scene.get("leadInMs", 0) / 1000),
             "target_s": scene.get("target_s"),
         })
     return rows
@@ -242,10 +245,29 @@ _SETTINGS = {
 }
 
 
+def recording(scene_id, voice):
+    """The narrator's files for a scene, `voice.recorded_dir/<scene>.*` (one, when recorded)."""
+    return sorted(p for p in Path(voice["recorded_dir"]).glob(f"{scene_id}.*") if p.is_file())
+
+
+def scene_settings(scene_id, scene, voice):
+    """
+    The voice settings as they apply to one scene: `voice`, with the backend `voice.fallback`
+    when the backend is `recorded`, the scene has lines and no recording, and a fallback is set.
+    The fingerprint of the scene follows, so its voice file stops the run once it is recorded.
+    """
+    fallback = voice.get("fallback")
+    if voice["backend"] != "recorded" or not fallback or not scene["lines"]:
+        return voice
+    if fallback != "edge":
+        raise ValueError(f"voice.fallback must be edge or null, not '{fallback}'")
+    return voice if recording(scene_id, voice) else {**voice, "backend": fallback}
+
+
 def script_sha(scene, voice):
     """
     Fingerprint of what a scene's voice file depends on: its lines and the voice settings,
-    and for a scene with no line, its `silence_s`.
+    its `leadInMs` when it has one, and for a scene with no line, its `silence_s`.
     """
     backend = voice["backend"]
     if backend not in _SETTINGS:
@@ -255,15 +277,28 @@ def script_sha(scene, voice):
                           for line in scene["lines"]]]
     if scene.get("silence_s"):
         payload.append(scene["silence_s"])
+    if scene.get("leadInMs"):
+        payload.append({"leadInMs": scene["leadInMs"]})
     return hashlib.sha1(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def shift_lines(lines, dt):
+    """`lines` (of `time_line`) with every time, of a line, a word or an anchor, moved by `dt`."""
+    def move(t):
+        return round(t + dt, 3)
+    return [{**line, "start_s": move(line["start_s"]), "end_s": move(line["end_s"]),
+             "words": [{**w, "start_s": move(w["start_s"]), "end_s": move(w["end_s"])}
+                       for w in line["words"]],
+             "anchors": [{**a, "t_s": move(a["t_s"])} for a in line["anchors"]]}
+            for line in lines]
 
 
 def scene_none(scene, voice):
     """
-    Lines timed from reading speed: `(lines, scene length, None)`. A scene with no line
-    lasts its `silence_s`.
+    Lines timed from reading speed: `(lines, scene length, None)`, after the scene's
+    `leadInMs`. A scene with no line lasts its `silence_s`.
     """
-    lines, t = [], 0.0
+    lines, t = [], scene.get("leadInMs", 0) / 1000
     for line in scene["lines"]:
         length = count_words(line["tts"]) * 60 / voice["words_per_minute"]
         lines.append(time_line(line, None, t, t + length))
@@ -294,11 +329,11 @@ def _scene_edge(scene, voice, work_dir):
 def _scene_recorded(scene_id, scene, voice):
     import numpy as np
 
-    folder = Path(voice["recorded_dir"])
-    files = sorted(p for p in folder.glob(f"{scene_id}.*") if p.is_file())
+    files = recording(scene_id, voice)
     if len(files) != 1:
-        raise FileNotFoundError(f"{folder}: expected one recording named {scene_id}.*, "
-                                f"found {len(files)}")
+        raise FileNotFoundError(
+            f"{voice['recorded_dir']}: expected one recording named {scene_id}.*, found "
+            f"{len(files)} (`voice.fallback: edge` gives a scene with none the scratch voice)")
     samples = trim_silence(read_audio(files[0]))
     length = len(samples) / RATE
     heard = hear(samples, voice["whisper_model"])
@@ -317,17 +352,24 @@ def _scene_recorded(scene_id, scene, voice):
     return lines, len(samples) / RATE, samples
 
 
-def make_scene(scene_id, scene, voice, voice_dir):
+def make_scene(scene_id, scene, voice, voice_dir, level_dbfs=None):
     """
     Build the voice of one scene: `voice_dir/<scene>.json` (lines, words and anchors with their
     times, scene length) and, unless the backend is `none`, `voice_dir/<scene>.wav`.
 
+    The backend written in the file is the one that made it (`scene_settings`). A scratch voice
+    that stands in for a missing recording has its speech brought to `level_dbfs`, when given.
+
     A scene with no line gets no line and, as its sound, silence for its `silence_s`,
-    whatever the backend.
+    whatever the backend. A scene with a `leadInMs` (the first one with lines, see
+    `load_scenes`) starts with that much silence, and the times of its lines count it.
     """
     voice_dir = Path(voice_dir)
+    stand_in = voice["backend"]
+    voice = scene_settings(scene_id, scene, voice)
     sha = script_sha(scene, voice)
     backend = voice["backend"]
+    stand_in = backend != stand_in
     if backend == "none" or not scene["lines"]:
         lines, duration, samples = scene_none(scene, voice)
         if backend != "none":
@@ -335,8 +377,17 @@ def make_scene(scene_id, scene, voice, voice_dir):
             samples = np.zeros(round(duration * RATE), np.float32)
     elif backend == "edge":
         lines, duration, samples = _scene_edge(scene, voice, voice_dir / f".{scene_id}")
+        if stand_in and level_dbfs is not None:
+            from analysis.narration import level
+            samples, _ = level(samples, level_dbfs)
     else:
         lines, duration, samples = _scene_recorded(scene_id, scene, voice)
+    if backend != "none" and scene["lines"] and scene.get("leadInMs"):
+        import numpy as np
+        lead = scene["leadInMs"] / 1000
+        samples = np.concatenate([np.zeros(round(lead * RATE), np.float32), samples])
+        duration += lead
+        lines = shift_lines(lines, lead)
     voice_dir.mkdir(parents=True, exist_ok=True)
     wav = voice_dir / f"{scene_id}.wav"
     if samples is None:

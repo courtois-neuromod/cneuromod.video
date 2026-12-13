@@ -9,7 +9,7 @@ import json
 import math
 from pathlib import Path
 
-from analysis.voice import scene_none, script_sha
+from analysis.voice import scene_none, scene_settings, script_sha
 
 
 def scene_voice(scene_id, scene, voice, voice_dir):
@@ -17,16 +17,18 @@ def scene_voice(scene_id, scene, voice, voice_dir):
     The voice file of a scene, checked against the storyboard.
 
     Raises when the file was made from other lines or other voice settings than the current
-    ones. Returns `None` when there is no file.
+    ones, a stand-in scratch voice whose scene now has a recording included. Returns `None`
+    when there is no file.
     """
     path = Path(voice_dir) / f"{scene_id}.json"
     if not path.is_file():
         return None
     content = json.loads(path.read_text())
-    if content["script_sha"] != script_sha(scene, voice):
+    if content["script_sha"] != script_sha(scene, scene_settings(scene_id, scene, voice)):
         raise RuntimeError(
-            f"{path} was made from another script or voice setting than the current one: "
-            "run `invoke clean-voice` then `invoke run-voice`.")
+            f"{path} was made from another script or voice setting than the current one "
+            "(or the scene has been recorded since): run `invoke clean-voice` then "
+            "`invoke run-voice`.")
     return content
 
 
@@ -34,7 +36,8 @@ def build_timeline(scenes, voice, voice_dir, fps):
     """
     The timeline, from the voice files; from reading speed when no voice file exists at all.
 
-    Returns `{fps, backend, n_frames, duration_s, scenes: {id: {...}}}`. Per scene: `start_frame`,
+    Returns `{fps, backend, n_frames, duration_s, scenes: {id: {...}}}`; `backend` names the
+    scenes voiced by the fallback, if any. Per scene: `start_frame`,
     `n_frames`, `start_s`, `duration_s`, `audio` (path of its wav, or None), `lines` (with their
     words) and `anchors`, the anchors of all its lines as `[{word, t_s}]`. Times inside a scene
     count from the start of that scene.
@@ -64,7 +67,12 @@ def build_timeline(scenes, voice, voice_dir, fps):
             "anchors": [a for line in lines for a in line["anchors"]],
         }
         frame += n_frames
-    return {"fps": fps, "backend": "estimate" if estimated else voice["backend"],
+    backend = "estimate" if estimated else voice["backend"]
+    stand_ins = [] if estimated else [
+        sid for sid, content in found.items() if scenes[sid]["lines"] and content["backend"] != backend]
+    if stand_ins:
+        backend += f", {found[stand_ins[0]]['backend']} for {', '.join(stand_ins)}"
+    return {"fps": fps, "backend": backend,
             "n_frames": frame, "duration_s": frame / fps, "scenes": out}
 
 

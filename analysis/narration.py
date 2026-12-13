@@ -3,10 +3,12 @@
 The raw recordings hold chatter, silence and more than one take or scene per file. The cut list
 of invoke.yaml (`narration.cuts`) names, per scene, the segments that make its narration: a
 file and rough start and end times, which only have to fall in the silence around the read.
-Each segment is read through a high-pass filter, cut where the recording is quietest near its
-times and faded at both ends; the segments of a scene are joined with a silence between them,
-and the scene is brought to a common speech level, under a peak ceiling. Nothing else is done
-to the sound: no denoiser, no compressor.
+Each recording is read through a high-pass filter and a denoiser (`denoise`: the steady noise
+of the room, measured in the silences of that recording, is turned down where the voice does
+not cover it). Each segment is cut where the recording is quietest near its times and faded at
+both ends; the segments of a scene are joined with a silence between them, and the scene is
+brought to a common speech level, under a peak ceiling. Nothing else is done to the sound: no
+compressor, no equaliser.
 
 The cut is then heard with faster-whisper and compared with the script of the scene, as a check
 that no cut ate the read.
@@ -24,6 +26,11 @@ FRAME_S = 0.05         # frames the speech level is measured on
 SPEECH_RANGE_DB = 25   # a frame is speech when within this of the loud frames
 EDGE_DB = 20           # the ends of a cut must be this far under the speech level
 EDGE_WORDS = 3         # one of the first and one of the last words must be heard
+DENOISE_FFT = 2048     # window of the denoiser, in samples (43 ms at 48 kHz)
+DENOISE_HOP = 512
+DENOISE_QUIET = 0.1    # share of the frames of a recording, the quietest, taken as noise alone
+DENOISE_OVER = 4.0     # a bin is voice when its power is over this many times the noise
+DENOISE_SMOOTH = (5, 3)  # frames and bins the power is averaged over before it is compared
 
 
 def _db(amplitude):
@@ -32,9 +39,62 @@ def _db(amplitude):
     return 20 * np.log10(np.maximum(amplitude, 1e-9))
 
 
-def read_recording(path):
-    """Mono float32 samples of the audio track of a recording, high-passed, at `RATE`."""
-    return read_audio(path, audio_filter=f"highpass=f={HIGHPASS_HZ}")
+def _smooth(values, size, axis):
+    """Moving average of `values` over `size` cells along `axis`, edges repeated."""
+    import numpy as np
+
+    pad = [(0, 0)] * values.ndim
+    pad[axis] = (size // 2, size // 2)
+    padded = np.pad(values, pad, mode="edge")
+    return np.apply_along_axis(lambda v: np.convolve(v, np.ones(size) / size, mode="valid"), axis, padded)
+
+
+def denoise(samples, reduce_db):
+    """
+    `samples` with their steady background noise turned down by up to `reduce_db`.
+
+    The noise is measured in the recording itself: the spectrum of its quietest frames
+    (`DENOISE_QUIET` of them), which are the silences around the reads. Each bin of each frame
+    is then kept in the measure its power, averaged over its neighbours, is over
+    `DENOISE_OVER` times that noise (a Wiener gain), and never turned down by more than
+    `reduce_db`: the silences keep a faint, even floor instead of a gated one. A noise that
+    changes during the recording is not removed. Returns `(samples, floor_db)`, the level
+    (dBFS) of the noise that was measured.
+    """
+    import numpy as np
+
+    n, hop = DENOISE_FFT, DENOISE_HOP
+    window = np.sqrt(np.hanning(n + 1)[:n])
+    padded = np.concatenate([np.zeros(n, np.float64), samples.astype(np.float64), np.zeros(2 * n)])
+    starts = np.arange(0, len(padded) - n, hop)
+    spectra = np.fft.rfft(padded[starts[:, None] + np.arange(n)] * window, axis=1)
+    power = np.abs(spectra) ** 2
+    inside = (starts >= n) & (starts + n <= n + len(samples))  # frames with no padding in them
+    energy = power[inside].sum(axis=1)
+    if energy.size < 10:
+        raise ValueError("the recording is too short to measure its noise")
+    quiet = power[inside][energy <= np.quantile(energy, DENOISE_QUIET)]
+    noise = quiet.mean(axis=0)
+    seen = _smooth(_smooth(power, DENOISE_SMOOTH[0], 0), DENOISE_SMOOTH[1], 1)
+    gain = np.maximum(1 - DENOISE_OVER * noise / np.maximum(seen, 1e-20), 0)
+    gain = np.maximum(gain, 10 ** (-reduce_db / 20))
+    frames = np.fft.irfft(spectra * gain, n, axis=1) * window
+    out, weight = np.zeros(len(padded)), np.zeros(len(padded))
+    for start, frame in zip(starts, frames):
+        out[start:start + n] += frame
+        weight[start:start + n] += window ** 2
+    out = out[n:n + len(samples)] / weight[n:n + len(samples)]
+    floor_db = float(_db(np.sqrt(quiet.sum(axis=1).mean() * 2 / n ** 2 / (window ** 2).mean())))
+    return out.astype(np.float32), floor_db
+
+
+def read_recording(path, denoise_db=0):
+    """
+    Mono float32 samples of the audio track of a recording at `RATE`, high-passed, and with
+    its background noise turned down by up to `denoise_db` (`denoise`) when that is not 0.
+    """
+    samples = read_audio(path, audio_filter=f"highpass=f={HIGHPASS_HZ}")
+    return denoise(samples, denoise_db)[0] if denoise_db else samples
 
 
 def quietest(samples, t, rate=RATE):
@@ -137,10 +197,12 @@ def compare(scene, heard):
     return {"missing": best[0], "extra": best[1], "edges": edges}
 
 
-def make_scene(scene, segments, source_dir, target_dbfs, gap_ms, whisper_model, recordings=None):
+def make_scene(scene, segments, source_dir, target_dbfs, gap_ms, whisper_model, recordings=None,
+               denoise_db=0):
     """
     The narration of one scene from its `segments` (`[{file, start_s, end_s}]`, files under
-    `source_dir`), joined with `gap_ms` of silence and levelled to `target_dbfs`.
+    `source_dir`), joined with `gap_ms` of silence and levelled to `target_dbfs`. The noise of
+    each recording is turned down by up to `denoise_db` first (0: left as recorded).
 
     `recordings` is a dict that keeps the files already read, so a file that holds several
     scenes is decoded once.
@@ -162,7 +224,7 @@ def make_scene(scene, segments, source_dir, target_dbfs, gap_ms, whisper_model, 
     for k, segment in enumerate(segments):
         name = segment["file"]
         if name not in recordings:
-            recordings[name] = read_recording(Path(source_dir) / name)
+            recordings[name] = read_recording(Path(source_dir) / name, denoise_db)
         raw = recordings[name]
         cut, start, end = cut_segment(raw, float(segment["start_s"]), float(segment["end_s"]))
         speech = speech_level(cut)

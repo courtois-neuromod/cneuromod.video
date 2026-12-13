@@ -149,6 +149,15 @@ def fetch_logos(c, source=None, copy=False):
     from airoh.acquisition import fetch_data
     fetch_data(c, "logos", source=source, copy=copy)
 
+@task
+def fetch_music(c):
+    """
+    Download the track of the music bed (`files.music` in invoke.yaml) to
+    `source_data/music/`. Skipped when the file exists.
+    """
+    from airoh.acquisition import fetch_data
+    fetch_data(c, "music")
+
 def _write_pictures(c, asset, source=None, mark="🖼️ "):
     """
     Write the files of the asset `asset`, as listed under its name in
@@ -302,7 +311,8 @@ def fetch_narration(c, source=None, scene=None):
     Cut the narrator's recording of each scene out of the raw recordings,
     `source_data/narration/<scene>.wav`: the segments of `narration.cuts` in
     invoke.yaml, each cut in the silence near its times, joined, and brought
-    to `narration.level_dbfs`. Always rewritten.
+    to `narration.level_dbfs`, after the steady noise of each recording was
+    turned down by up to `narration.denoise_db`. Always rewritten.
 
     Each cut is heard with faster-whisper and compared with the script: the
     scripted words not heard and the words heard that are not in the script
@@ -340,7 +350,8 @@ def fetch_narration(c, source=None, scene=None):
         if scene and name != scene:
             continue
         samples, report = make_scene(scenes[name], segments, src, spec["level_dbfs"], spec["gap_ms"],
-                                     c.config.get("voice")["whisper_model"], recordings)
+                                     c.config.get("voice")["whisper_model"], recordings,
+                                     spec.get("denoise_db", 0))
         write_wav(out / f"{name}.wav", samples)
         reports[name] = report
         spans = ", ".join(f"{s['file']} {s['start_s']:.2f}-{s['end_s']:.2f} s" for s in report["segments"])
@@ -372,7 +383,8 @@ def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False
     source_data/MANIFEST.json.
 
     Every asset is data already on disk, most in a sibling repository (see
-    `files:` in invoke.yaml), but two logos of the title card, downloaded.
+    `files:` in invoke.yaml), but two logos of the title card and the track
+    of the music bed, downloaded.
     """
     from airoh.provenance import record_sources
 
@@ -394,6 +406,7 @@ def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False
     fetch_title_art(c)
     fetch_things_pictures(c)
     fetch_narration(c)
+    fetch_music(c)
     record_sources(c)
 
 # --------------------------------------------------------------------------- #
@@ -416,6 +429,8 @@ def run_voice(c, dry_run=False, scene=None):
     `edge` (scratch voice from edge-tts, which sends the script's text to
     Microsoft's online voices), `recorded` (the narrator's file per scene under
     `voice.recorded_dir`) or `none` (no sound, words timed from reading speed).
+    With `recorded` and `voice.fallback: edge`, a scene that has no recording
+    gets the scratch voice, at the speech level of the recordings.
     A scene whose voice file exists is skipped; a voice file made from another
     script or voice setting stops the run (`clean-voice` first).
 
@@ -450,8 +465,9 @@ def run_voice(c, dry_run=False, scene=None):
         if scene_voice(scene_id, spec, voice, voice["output_dir"]):
             print(f"🫧 Skipping voice {scene_id} (output exists)")
             continue
-        made = make_scene(scene_id, spec, voice, voice["output_dir"])
-        print(f"🎙️  {voice['output_dir']}/{scene_id}.json ({made['duration_s']:.1f} s, {voice['backend']})")
+        made = make_scene(scene_id, spec, voice, voice["output_dir"],
+                          level_dbfs=c.config.get("narration")["level_dbfs"])
+        print(f"🎙️  {voice['output_dir']}/{scene_id}.json ({made['duration_s']:.1f} s, {made['backend']})")
     if scene:
         return
     timeline = load_timeline(c)
@@ -534,13 +550,16 @@ def run_review(c, scene=None):
 @task
 def run_audio(c):
     """
-    Join the narration of the scenes into `output_data/audio.wav`.
+    Join the narration of the scenes into `output_data/audio.wav`, with the
+    music under it when `music.track` is set.
 
     Each scene's voice sits at the scene's start on the timeline; the whole is
-    brought to `voice.loudness_lufs`. Skipped when the file exists, and when
-    there is no voice audio (`voice.backend: none`, or `run-voice` not run).
+    brought to `voice.loudness_lufs`. The music is turned down while a line is
+    said (`music:` in invoke.yaml), and the file is then stereo. Skipped when
+    the file exists, and when there is no voice audio (`voice.backend: none`,
+    or `run-voice` not run).
     """
-    from analysis.audio import mix_narration
+    from analysis.audio import mix_music, mix_narration
     from analysis.timeline import load_timeline
 
     output = _out(c) / "audio.wav"
@@ -551,14 +570,20 @@ def run_audio(c):
     if not all(s["audio"] for s in timeline["scenes"].values()):
         print("🫧 Skipping audio (no voice audio: the video will be silent)")
         return
-    loudness = mix_narration(timeline, output, c.config.get("voice")["loudness_lufs"])
-    print(f"🔊 {output} ({loudness:.1f} LUFS)")
+    lufs = c.config.get("voice")["loudness_lufs"]
+    music = c.config.get("music")
+    if music["track"] and not Path(music["track"]).is_file():
+        raise SystemExit(f"No file {music['track']} (music.track): run `invoke fetch-music`.")
+    loudness = mix_narration(timeline, output, lufs)
+    if music["track"]:
+        loudness = mix_music(timeline, output, music, lufs)
+    print(f"🔊 {output} ({loudness:.1f} LUFS{', with music' if music['track'] else ''})")
 
 @task(help={"smoke": "Join the smoke scenes, into output_data/smoke/video.mp4 (silent)."})
 def run_video(c, smoke=False):
     """
     Join the scenes, in storyboard order, into `output_data/video.mp4`, with
-    the narration of `run-audio` as its sound when that file exists.
+    the sound track of `run-audio` as its sound when that file exists.
 
     Skipped when the video exists.
     """
@@ -670,7 +695,7 @@ def clean_video(c):
 @task
 def clean_audio(c):
     """
-    Remove the joined narration, and the video that carries it.
+    Remove the sound track (narration and music), and the video that carries it.
     """
     _remove(_out(c) / "audio.wav")
     clean_video(c)
@@ -849,11 +874,19 @@ def clean_narration(c):
     _remove(c.config.get("files")["narration"]["output_file"])
 
 @task
+def clean_music(c):
+    """
+    Remove the track downloaded by `fetch-music`.
+    """
+    _remove(Path(c.config.get("files")["music"]["output_file"]).parent)
+
+@task
 def clean_source(c):
     """
     Remove the links to all source assets, and the five written from their
     source (the sprites, the authors, the pictures of the title card, the
-    pictures of the taskscapes scene and the narration). Not called by `clean`.
+    pictures of the taskscapes scene and the narration), and the downloaded
+    music. Not called by `clean`.
     """
     clean_friends_bundle(c)
     clean_friends_stimuli(c)
@@ -873,3 +906,4 @@ def clean_source(c):
     clean_title_art(c)
     clean_things_pictures(c)
     clean_narration(c)
+    clean_music(c)

@@ -12,6 +12,7 @@ in `analysis/`, inputs in `source_data/`, results in `output_data/`. Read `tasks
 
 ```bash
 uv run invoke fetch         # link the source assets, write source_data/MANIFEST.json
+uv run invoke fetch-music    # download the track of the music bed (files.music)
 uv run invoke fetch-narration   # cut the narrator's recording of each scene (narration.cuts)
 uv run invoke run-voice --dry-run   # length of the script, per scene and in total
 uv run invoke run-voice     # voice and word times of each scene (voice.backend)
@@ -38,6 +39,9 @@ uv run invoke clean         # remove computed outputs, never source_data/
   file says (`analysis/timeline.py`); a visual beat is keyed to an anchor of a line
   (`config.anchors` in the scene page), so the recording can replace the scratch voice with no
   other change. Do not write a beat as a number of seconds when a word can time it.
+- The first scene with lines starts with `voice.lead_in_ms` of silence (its voice file holds
+  it, its line times count it), so a web player slow to start its sound does not cut the first
+  word; the music fades in over it (`music.fade_in_s`). After a change: `clean-voice`, `run`.
 - A frame is a pure function of its index. Scene code must not read the wall clock, use
   `requestAnimationFrame` timing or play a `<video>`: stimulus pictures come from the clip frames.
 - A scene page is a module under `scenes/js/` with `load(config, canvas)` and `draw(state, {i, tau})`,
@@ -46,6 +50,12 @@ uv run invoke clean         # remove computed outputs, never source_data/
 - The scenes read dashboard bundles in the format of `cneuromod.dash.code` (`FORMAT.md` there) and
   adapt its lanes; keep the display conventions of the player (colour map, hemodynamic shift).
 - The video has no stimulus sound. Never read an audio track from a stimulus.
+- The music under the narration is set by `music:` in `invoke.yaml` and mixed by `run-audio`
+  (`analysis/audio.py`): it is turned down while a line is said, from the line times of the voice
+  files, never from typed times. Where the track sits is set the same way: `music.cues` pin two
+  moments of the track to the start of two scenes, and the speed and start follow from the
+  timeline (a `music.repeat` fills the gap near the track's own tempo). After a change of `music:`: `clean-audio`, then `run`. The
+  current track is not cleared for reuse: a video that carries it is a draft, not to be published.
 - The `edge` voice backend sends the text of the script to an online service. Keep anything that
   is not meant to be public out of the narration while that backend is in use.
 - Nothing under `source_data/` or `output_data/` is tracked except `CONTENT.md`, `MANIFEST.json`
@@ -58,11 +68,14 @@ uv run invoke clean         # remove computed outputs, never source_data/
   and `source_data/narration/` from their `source` (a slide deck, the paper, a slide deck,
   the source_data of things.dash, a folder of raw recordings); `fetch-title-art` also
   downloads the logos of CONP and of the Algonauts Project from the `url` of their entries.
+  A seventh, `music`, is downloaded by `fetch-music` from its `url`.
 - The narrator's recordings are cut from code: to take another take of a scene or move a cut,
   change its entry in `narration.cuts` (`invoke.yaml`), then `fetch-narration --scene <id>`
   and, with the `recorded` backend, `clean-voice` and `run`. Never edit a file of
   `source_data/narration/` by hand. With that backend the pauses inside a scene are the
-  narrator's: `pauseAfterMs` only applies after the last line of a scene.
+  narrator's: `pauseAfterMs` only applies after the last line of a scene. A scene with no
+  recording gets the scratch voice while `voice.fallback` is `edge`; once it is recorded its
+  voice file stops `run` until `clean-voice`.
 - The pictures of the taskscapes scene follow the THINGS page of the dashboard: never a
   stimulus, an openly licensed picture is drawn whole (no crop) and credited in the frame.
   After a rebuild of things.dash: `fetch-things-pictures`, then `clean-scenes` and `run`.
