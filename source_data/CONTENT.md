@@ -74,6 +74,10 @@ the narration are written from their source:
 - `music/razorgirl.flac` — the track of the music bed, downloaded by `invoke fetch-music` from
   the media server of DEF CON: "Razorgirl" by Dubvirus, DEF CON 24 soundtrack (Gravitas
   Recordings). Copyrighted and not cleared for reuse: a draft, pending permission. Not tracked.
+- `scanner/cneuromod_fmri.wav` — a recording of the CNeuroMod scanner running the BOLD
+  sequence (9.5 s, mono, 48 kHz; TR 1.49 s, 15 shots a TR), copied by `invoke fetch-scanner`.
+  CC0, by the CNeuroMod team. Cut into its shots for the opening sound (`music.intro`). Not
+  tracked.
 - `MANIFEST.json` — what each asset resolved to, written by `invoke fetch`.
 
 This is registered-access CNeuroMod data and copyrighted stimuli. Nothing here is tracked by git

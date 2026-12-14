@@ -18,7 +18,10 @@ Once the pipeline has run:
 - `review/<scene>.png` — a contact sheet per scene, by `invoke run-review`: the first frame, the
   frame 0.8 s after each anchor and the last frame, each stamped with its time.
 - `audio.wav` — the narration of the whole video on the timeline, at `voice.loudness_lufs`, by
-  `invoke run-audio`; with the music of `music.track` under it, in stereo, when one is set, laid by `music.cues` and `music.repeat`. The
+  `invoke run-audio`; with the music of `music.track` under it, in stereo, when one is set, laid by `music.cues` and `music.repeat`. With `music.intro`, the video opens on the
+  sound of a scanner running an EPI sequence (`analysis/mri.py`): synthesised, then the shots
+  of a recording of the CNeuroMod scanner (`music.intro.recorded`), swelling to an
+  apex after the hook line, and the track comes in at its first cue. The
   current track is not cleared for reuse: the file and the video are drafts.
 - `video.mp4` — the scenes joined in storyboard order, with `audio.wav` as sound (AAC), by
   `invoke run-video`.

@@ -59,9 +59,9 @@ music:
   # brings both onto their scenes (rubberband, the pitch kept); those speeds and where the
   # video starts in the track follow from the timeline, never typed. The track is in 4/4 at
   # about 149 bpm (a bar of 1.611 s).
+  # With `intro`, the track is silent before the scene of its first cue and fades in from
+  # there over `fade_in_s`.
   cues:
-    # The wobble that leads to the drop opens the video, on its first downbeat, slowed down.
-    - {track_s: 38.67, scene: hook}
     # The break before the drop (the music falls to near silence) under the title, stretched.
     - {track_s: 43.88, scene: title}
     - {track_s: 45.10, scene: encoding}   # the drop, as the title ends
@@ -70,6 +70,31 @@ music:
   # own speed: on reaching `to_s` the track jumps back to `from_s` (a crossfade of 50 ms).
   # 58.00 and 90.21 s are the same bars (the waveforms correlate at 0.98). null for none.
   repeat: [58.00, 90.2148]
+  # The video opens on the sound of a scanner running the EPI sequence of the BOLD runs
+  # (analysis/mri.py); null for none. It speeds up and swells
+  # to an apex `apex.after_s` after the last word of the scene `apex.scene`, stops there, and
+  # its echo dies away over `tail_s`, in the pause before the next line (`pauseAfterMs` of
+  # that line in the storyboard). Its TR starts near `tr_s` and ends `speedup` times shorter,
+  # a whole number of TRs ending on the apex (from the timeline, never typed); `shots` a TR
+  # as in the protocol (60 slices, multiband 4). The echo spacing, the echoes a train and the
+  # coil are plausible, not measured: the sound is schematic. `recording` (the asset
+  # `scanner`, its TR `tr_s`, 15 shots a TR) is cut into its shots, laid on the same clock;
+  # its share of the sound goes from `recorded[0]` to `recorded[1]` at the apex, the rest
+  # being the synthesis (null: the synthesis alone). The low-pass of the wobble goes
+  # from `cutoff_hz[0]` (on each TR) to `cutoff_hz[1]` (mid-TR, last TR). Its level goes from
+  # `level_db[0]` to `level_db[1]` at the apex, in dB from the narration's loudness.
+  intro:
+    apex: {scene: hook, after_s: 0.3}
+    tr_s: 1.49
+    speedup: 3
+    shots: 15
+    esp_ms: 0.56
+    n_echo: 64
+    cutoff_hz: [150, 5450]
+    level_db: [-14, 3]
+    tail_s: 1.2
+    recording: source_data/scanner/cneuromod_fmri.wav
+    recorded: [0.0, 1.0]
   # Level of the music, in dB relative to the narration (both at `voice.loudness_lufs`
   # before): while a line is said, and in a silence longer than `min_gap_s` seconds or in a
   # scene with no line.
@@ -78,7 +103,8 @@ music:
   min_gap_s: 1.5
   # Time to go from one level to the other, in seconds.
   ramp_s: 0.6
-  # Fades at the start and at the end of the video, in seconds.
+  # Fades at the start and at the end of the video (and, with `intro`, of the opening sound
+  # and of the track as it comes in), in seconds.
   fade_in_s: 1.0
   fade_out_s: 3.0
 
@@ -206,6 +232,12 @@ files:
   narration:
     source: ~/tmp/raw_audio_announcement_video
     output_file: source_data/narration
+  # A recording of the scanner of CNeuroMod running the BOLD sequence (9.5 s, mono, 48 kHz),
+  # heard in the opening (`music.intro.recording`). CC0, by the CNeuroMod team. Copied by
+  # `fetch-scanner` (its source is a scratch folder), not linked. Not tracked.
+  scanner:
+    source: ~/tmp/cneuromod_fmri_audio.wav
+    output_file: source_data/scanner/cneuromod_fmri.wav
   # The track of the music bed (see `music:` above), downloaded by `fetch-music` from the
   # media server of DEF CON. Copyrighted, not cleared for reuse: not tracked.
   music:

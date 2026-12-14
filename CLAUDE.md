@@ -13,6 +13,7 @@ in `analysis/`, inputs in `source_data/`, results in `output_data/`. Read `tasks
 ```bash
 uv run invoke fetch         # link the source assets, write source_data/MANIFEST.json
 uv run invoke fetch-music    # download the track of the music bed (files.music)
+uv run invoke fetch-scanner  # copy the recording of the scanner (files.scanner)
 uv run invoke fetch-narration   # cut the narrator's recording of each scene (narration.cuts)
 uv run invoke run-voice --dry-run   # length of the script, per scene and in total
 uv run invoke run-voice     # voice and word times of each scene (voice.backend)
@@ -54,7 +55,14 @@ uv run invoke clean         # remove computed outputs, never source_data/
   (`analysis/audio.py`): it is turned down while a line is said, from the line times of the voice
   files, never from typed times. Where the track sits is set the same way: `music.cues` pin
   moments of the track to the start of scenes, and the speed between two cues and the start
-  follow from the timeline (a `music.repeat` fills the gap near the track's own tempo). After a change of `music:`: `clean-audio`, then `run`. The
+  follow from the timeline (a `music.repeat` fills the gap near the track's own tempo). The
+  video opens on the sound of a scanner (`music.intro`, `analysis/mri.py`): synthesised from an
+  EPI gradient waveform, blended (`music.intro.recorded`) with the shots of a recording of the
+  CNeuroMod scanner running the BOLD sequence (`files.scanner`, CC0, by the CNeuroMod team),
+  laid on the same clock. No other recording. It speeds up and swells to an apex just after
+  the last word of the hook (`music.intro.apex`), stops, and its echo dies away in the pause
+  after that line (its `pauseAfterMs`).
+  After a change of `music:`: `clean-audio`, then `run`. The
   current track is not cleared for reuse: a video that carries it is a draft, not to be published.
 - The `edge` voice backend sends the text of the script to an online service. Keep anything that
   is not meant to be public out of the narration while that backend is in use.
@@ -68,7 +76,8 @@ uv run invoke clean         # remove computed outputs, never source_data/
   and `source_data/narration/` from their `source` (a slide deck, the paper, a slide deck,
   the source_data of things.dash, a folder of raw recordings); `fetch-title-art` also
   downloads the logos of CONP and of the Algonauts Project from the `url` of their entries.
-  A seventh, `music`, is downloaded by `fetch-music` from its `url`.
+  A seventh, `music`, is downloaded by `fetch-music` from its `url`, and an eighth,
+  `scanner`, is copied (not linked) by `fetch-scanner` from its `source`.
 - The narrator's recordings are cut from code: to take another take of a scene or move a cut,
   change its entry in `narration.cuts` (`invoke.yaml`), then `fetch-narration --scene <id>`
   and, with the `recorded` backend, `clean-voice` and `run`. Never edit a file of

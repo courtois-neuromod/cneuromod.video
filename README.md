@@ -53,7 +53,12 @@ Hugging Face on first use.
   `invoke.yaml`): at `under_db` while a line is said, at `open_db` in a longer silence and on the
   credits. The track is laid by `music.cues`: moments of the track, each on the start of a
   scene, with one stretch of it played twice (`music.repeat`), each stretch between two cues
-  at the one speed that brings both on time (pitch kept). `run-video` joins the scenes in storyboard order with that sound. The current track
+  at the one speed that brings both on time (pitch kept). Before the track comes in, the video
+  opens on the sound of a scanner (`music.intro`): an EPI sequence synthesised from its gradient
+  waveform (`analysis/mri.py`), giving way to the shots of a recording of the CNeuroMod scanner
+  running the BOLD sequence (CC0, by the CNeuroMod team) laid on the same clock, with a low-pass that wobbles once a TR and opens wider TR by TR.
+  It speeds up and swells to an apex just after the hook line, stops, and its echo dies away
+  in the pause before the title line. `run-video` joins the scenes in storyboard order with that sound. The current track
   is not cleared for reuse, so the video that carries it is a draft; set `music.track` to null
   for the narration alone.
 
@@ -86,6 +91,7 @@ narration or a voice setting, `invoke clean-voice`, which removes everything tim
 | `fetch-narration` | Cuts the narrator's recording of each scene out of the raw recordings, turns its background noise down, levels it and compares it with the script (`--source PATH`: the folder of raw recordings; `--scene`) |
 | `fetch-title-art` | Writes the pictures of the title, algonauts and takeaway cards, from a slide deck, a picture on disk and two downloaded, from conp.ca and algonautsproject.com (`--source PATH`: the deck) |
 | `fetch-music` | Downloads the track of the music bed (`files.music`) to `source_data/music/` |
+| `fetch-scanner` | Copies the recording of the scanner (`files.scanner`) to `source_data/scanner/` (`--source PATH`, `--link`) |
 | `run` | `run-voice`, `run-clips`, `run-scenes`, `run-audio`, `run-video`; `--force` cleans first |
 | `run-voice` | Makes the voice and word times of each scene (`--scene`); `--dry-run` only prints lengths from reading speed |
 | `run-clips` | Cuts the stimulus frames of each shot (`--scene`, `--smoke`) |
@@ -99,6 +105,7 @@ narration or a voice setting, `invoke clean-voice`, which removes everything tim
 | `clean-voice` | Removes the voice files and everything timed by them (clips, scenes, audio, video) |
 | `clean-clips`, `clean-scenes`, `clean-audio`, `clean-video` | Remove one step's outputs (and the video joined from them) |
 | `clean-music` | Removes the track downloaded by `fetch-music` |
+| `clean-scanner` | Removes the recording copied by `fetch-scanner` |
 | `clean-source` | Removes the links to the source assets, and the sprites, authors, title pictures, taskscapes pictures and narration written from theirs |
 | `clean-friends-bundle`, `clean-friends-stimuli`, `clean-movie10-stimuli`, `clean-ood-stimuli`, `clean-shinobi-bundle`, `clean-mario-bundle`, `clean-mariostars-bundle`, `clean-mario3-bundle`, `clean-floc-site`, `clean-things-site`, `clean-comparison-tables`, `clean-cneuromod-tables`, `clean-logos` | Remove one asset's link |
 | `clean-sprites`, `clean-authors`, `clean-title-art`, `clean-things-pictures`, `clean-narration` | Remove what `fetch-sprites`, `fetch-authors`, `fetch-title-art`, `fetch-things-pictures` and `fetch-narration` wrote |

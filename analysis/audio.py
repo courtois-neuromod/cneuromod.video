@@ -4,6 +4,7 @@ import json
 import subprocess
 from pathlib import Path
 
+from analysis.mri import mri_intro
 from analysis.voice import RATE, read_audio, write_wav
 
 
@@ -212,6 +213,31 @@ def music_bed(track, plan, duration_s, crossfade_s=0.05, pad_s=1.0):
     return bed[:n].copy()
 
 
+def _loudness(samples):
+    """Integrated loudness of stereo float32 `samples` at RATE, in LUFS."""
+    _, err = _ffmpeg_stereo(samples, "-af", "loudnorm=print_format=json", "-f", "null", "-")
+    return float(json.loads(err[err.rindex("{"):])["input_i"])
+
+
+def intro_apex(timeline, music):
+    """
+    When the opening sound of `music["intro"]` reaches its apex and stops, in seconds of the
+    video: `intro.apex.after_s` after the end of the last line of the scene `intro.apex.scene`.
+    Checks that it comes before the scene of the track's first cue, where the music comes in.
+    """
+    apex = music["intro"]["apex"]
+    scenes = timeline["scenes"]
+    if apex["scene"] not in scenes or not scenes[apex["scene"]]["lines"]:
+        raise RuntimeError(f"music.intro.apex: no scene '{apex['scene']}' with lines.")
+    scene = scenes[apex["scene"]]
+    at = scene["start_s"] + scene["lines"][-1]["end_s"] + apex["after_s"]
+    enter = scenes[music["cues"][0]["scene"]]["start_s"]
+    if at > enter:
+        raise RuntimeError(f"music.intro: the apex ({at:.2f} s) comes after the music comes in "
+                           f"({enter:.2f} s): lengthen the pause after the line.")
+    return at
+
+
 def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     """
     Put the music under the narration: rewrite `narration` (the file of `mix_narration`) in
@@ -220,7 +246,12 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     The music is `music["track"]` laid by `music_plan` and `music_bed`, for the length of the
     video. That bed is brought to the loudness of the narration (`lufs`), then follows
     `music_gain_db`, with a fade of `fade_in_s` at the start of the video and of `fade_out_s` at
-    its end. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
+    its end. With `music["intro"]`, the video opens instead on the sound of a scanner
+    (`analysis.mri.mri_intro`), fading in over `fade_in_s`, speeding up and swelling to its
+    apex at `intro_apex`, where it stops and its echo dies away. Its loudness up to the apex is
+    brought to `lufs`, then it follows `intro.level_db`; it is not turned down under the voice.
+    The track is silent until the start of the scene of its first cue, and fades in from there
+    over `fade_in_s`. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
     loudness of the result.
     """
     import wave
@@ -230,13 +261,24 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     voice = read_audio(narration)
     n = len(voice)
     bed = music_bed(Path(music["track"]), music_plan(timeline, music), n / RATE)
-    _, err = _ffmpeg_stereo(bed, "-af", "loudnorm=print_format=json", "-f", "null", "-")
-    measured = float(json.loads(err[err.rindex("{"):])["input_i"])
     t = np.arange(n) / RATE
     gain_db = np.interp(t, np.arange(round(timeline["duration_s"] / 0.001)) * 0.001,
                         music_gain_db(timeline, music))
-    gain = 10 ** ((lufs - measured + gain_db) / 20)
-    gain *= np.clip(t / max(music["fade_in_s"], 1e-6), 0, 1)
+    fade_in = music["fade_in_s"]
+    intro = music.get("intro")
+    enter = 0.0
+    if intro:
+        enter = timeline["scenes"][music["cues"][0]["scene"]]["start_s"]
+        apex = intro_apex(timeline, music)
+        shaped, level = mri_intro(apex, intro)
+        m = min(n, shaped.size)
+        body = shaped[:round(apex * RATE)]
+        sound = np.zeros(n, np.float32)
+        sound[:m] = shaped[:m] * 10 ** ((lufs - _loudness(np.stack([body, body], 1))
+                                         + level[:m]) / 20)
+        voice = voice + sound * np.clip(t / max(fade_in, 1e-6), 0, 1)
+    gain = 10 ** ((lufs - _loudness(bed) + gain_db) / 20)
+    gain *= np.clip((t - enter) / max(fade_in, 1e-6), 0, 1)
     gain *= np.clip((n / RATE - t) / max(music["fade_out_s"], 1e-6), 0, 1)
     mix = bed * gain[:, None] + voice[:, None]
     peak, ceiling = np.abs(mix).max(), 10 ** (true_peak / 20)

@@ -149,6 +149,18 @@ def fetch_logos(c, source=None, copy=False):
     from airoh.acquisition import fetch_data
     fetch_data(c, "logos", source=source, copy=copy)
 
+@task(help={
+    "source": "Path to the recording of the scanner (default: the one in invoke.yaml).",
+    "link": "Link the recording instead of copying it.",
+})
+def fetch_scanner(c, source=None, link=False):
+    """
+    Copy the recording of the scanner running the BOLD sequence of CNeuroMod (CC0, by the
+    CNeuroMod team; `files.scanner` in invoke.yaml), heard in the opening (`music.intro`).
+    """
+    from airoh.acquisition import fetch_data
+    fetch_data(c, "scanner", source=source, copy=not link)
+
 @task
 def fetch_music(c):
     """
@@ -383,7 +395,8 @@ def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False
     source_data/MANIFEST.json.
 
     Every asset is data already on disk, most in a sibling repository (see
-    `files:` in invoke.yaml), but two logos of the title card and the track
+    `files:` in invoke.yaml; the recording of the scanner is copied, not
+    linked), but two logos of the title card and the track
     of the music bed, downloaded.
     """
     from airoh.provenance import record_sources
@@ -406,6 +419,7 @@ def fetch(c, friends_bundle_source=None, friends_stimuli_source=None, copy=False
     fetch_title_art(c)
     fetch_things_pictures(c)
     fetch_narration(c)
+    fetch_scanner(c)
     fetch_music(c)
     record_sources(c)
 
@@ -574,9 +588,18 @@ def run_audio(c):
     music = c.config.get("music")
     if music["track"] and not Path(music["track"]).is_file():
         raise SystemExit(f"No file {music['track']} (music.track): run `invoke fetch-music`.")
-    loudness = mix_narration(timeline, output, lufs)
-    if music["track"]:
-        loudness = mix_music(timeline, output, music, lufs)
+    recording = (music.get("intro") or {}).get("recording")
+    if recording and not Path(recording).is_file():
+        raise SystemExit(f"No file {recording} (music.intro.recording): run `invoke fetch-scanner`.")
+    # Written aside and renamed when whole, so a failed mix does not leave a file to skip.
+    partial = output.with_name("audio.partial.wav")
+    try:
+        loudness = mix_narration(timeline, partial, lufs)
+        if music["track"]:
+            loudness = mix_music(timeline, partial, music, lufs)
+        partial.replace(output)
+    finally:
+        partial.unlink(missing_ok=True)
     print(f"🔊 {output} ({loudness:.1f} LUFS{', with music' if music['track'] else ''})")
 
 @task(help={"smoke": "Join the smoke scenes, into output_data/smoke/video.mp4 (silent)."})
@@ -874,6 +897,13 @@ def clean_narration(c):
     _remove(c.config.get("files")["narration"]["output_file"])
 
 @task
+def clean_scanner(c):
+    """
+    Remove the recording of the scanner copied by `fetch-scanner` (never its source).
+    """
+    _remove(Path(c.config.get("files")["scanner"]["output_file"]).parent)
+
+@task
 def clean_music(c):
     """
     Remove the track downloaded by `fetch-music`.
@@ -885,8 +915,8 @@ def clean_source(c):
     """
     Remove the links to all source assets, and the five written from their
     source (the sprites, the authors, the pictures of the title card, the
-    pictures of the taskscapes scene and the narration), and the downloaded
-    music. Not called by `clean`.
+    pictures of the taskscapes scene and the narration), the copied recording
+    of the scanner and the downloaded music. Not called by `clean`.
     """
     clean_friends_bundle(c)
     clean_friends_stimuli(c)
@@ -906,4 +936,5 @@ def clean_source(c):
     clean_title_art(c)
     clean_things_pictures(c)
     clean_narration(c)
+    clean_scanner(c)
     clean_music(c)

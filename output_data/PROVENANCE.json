@@ -113,8 +113,8 @@
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "91fc74f4c5a1c16e588253e9e9e74610cf68e5cbce81b4058b2a103b2d99c24d",
-      "size_bytes": 27200044
+      "sha256": "aeaf542609f06ffaf9ecedfb2436a0e5c9858c125a539c30ca9c15046faf9f7b",
+      "size_bytes": 27507244
     },
     "clips/algonauts_figures/00001.jpg": {
       "sha256": "c63023ca6b453d9b8b1085e5afa140ae15416013e16ae4246fc4eb8a90df5687",
@@ -23692,6 +23692,198 @@
       "sha256": "eaaad01aacdcb8ea63f1be0c5b63af10a3f310b5d80469024c70ca9a8a767b9d",
       "size_bytes": 19874
     },
+    "clips/hook_chandler/00194.jpg": {
+      "sha256": "eaaad01aacdcb8ea63f1be0c5b63af10a3f310b5d80469024c70ca9a8a767b9d",
+      "size_bytes": 19874
+    },
+    "clips/hook_chandler/00195.jpg": {
+      "sha256": "c25de96c6ce56b064986c667f0c4555372228cd543ff2a756ff88a2a53e207cb",
+      "size_bytes": 20083
+    },
+    "clips/hook_chandler/00196.jpg": {
+      "sha256": "5bd46b618ef60c9342ccd5127d9248111da6a5542119d09e0d9f50b7e789fa0f",
+      "size_bytes": 20309
+    },
+    "clips/hook_chandler/00197.jpg": {
+      "sha256": "5bd46b618ef60c9342ccd5127d9248111da6a5542119d09e0d9f50b7e789fa0f",
+      "size_bytes": 20309
+    },
+    "clips/hook_chandler/00198.jpg": {
+      "sha256": "0f4b43f57a0fa8c2690b2def5eea9ad6575a0fa17ae8e125ca44f0a603e4930d",
+      "size_bytes": 20074
+    },
+    "clips/hook_chandler/00199.jpg": {
+      "sha256": "6af6936cd3769b82ca2f364fc0716842d6f19cfc059aec358f9ed9f9dd6a895e",
+      "size_bytes": 20440
+    },
+    "clips/hook_chandler/00200.jpg": {
+      "sha256": "6af6936cd3769b82ca2f364fc0716842d6f19cfc059aec358f9ed9f9dd6a895e",
+      "size_bytes": 20440
+    },
+    "clips/hook_chandler/00201.jpg": {
+      "sha256": "c578aa9f7a3653ff4d63a2a681635716a741a872e5b1f8a00a9c278d807b9ff5",
+      "size_bytes": 20059
+    },
+    "clips/hook_chandler/00202.jpg": {
+      "sha256": "f94aba793422b1c23d7f3d991f1099f0904d6ee68a95a903b0daa0e2d345f4ff",
+      "size_bytes": 20173
+    },
+    "clips/hook_chandler/00203.jpg": {
+      "sha256": "f94aba793422b1c23d7f3d991f1099f0904d6ee68a95a903b0daa0e2d345f4ff",
+      "size_bytes": 20173
+    },
+    "clips/hook_chandler/00204.jpg": {
+      "sha256": "7d48941999ffd9e5ab5b6f0a3888c3512ccdf35c7fc2b64f4effadb22d732c91",
+      "size_bytes": 19997
+    },
+    "clips/hook_chandler/00205.jpg": {
+      "sha256": "7d48941999ffd9e5ab5b6f0a3888c3512ccdf35c7fc2b64f4effadb22d732c91",
+      "size_bytes": 19997
+    },
+    "clips/hook_chandler/00206.jpg": {
+      "sha256": "6965d5728b303a51bb26174d286622a84203c942c4372ed7fcae8cef84400a86",
+      "size_bytes": 20281
+    },
+    "clips/hook_chandler/00207.jpg": {
+      "sha256": "021f2a54c9a13cd5e1dcb9ae41c806d151b494c05bbf9ce452e0c1d66773421d",
+      "size_bytes": 19643
+    },
+    "clips/hook_chandler/00208.jpg": {
+      "sha256": "021f2a54c9a13cd5e1dcb9ae41c806d151b494c05bbf9ce452e0c1d66773421d",
+      "size_bytes": 19643
+    },
+    "clips/hook_chandler/00209.jpg": {
+      "sha256": "62ab5a5a5bc3242cc8b1f9e8abc986bd15b89f32ae82354e981e146f6d56fc5d",
+      "size_bytes": 19779
+    },
+    "clips/hook_chandler/00210.jpg": {
+      "sha256": "4f81fb80f53a64f8f27afc221756efd6308a6f1c55300a504a841a153dd47681",
+      "size_bytes": 19738
+    },
+    "clips/hook_chandler/00211.jpg": {
+      "sha256": "4f81fb80f53a64f8f27afc221756efd6308a6f1c55300a504a841a153dd47681",
+      "size_bytes": 19738
+    },
+    "clips/hook_chandler/00212.jpg": {
+      "sha256": "e7f1d8f9fcf5970f21bb4c1612076eee83c199b10edb14045a488232880a06b0",
+      "size_bytes": 19894
+    },
+    "clips/hook_chandler/00213.jpg": {
+      "sha256": "d2e3c6bceb6bd8faf05b5d04adfd30bb1adef35a7fdd9e95add7090d6075123f",
+      "size_bytes": 19745
+    },
+    "clips/hook_chandler/00214.jpg": {
+      "sha256": "8b60a17be44cba11563cd03f8e014a9c350ea6171d8b242de09946251acc2d86",
+      "size_bytes": 19926
+    },
+    "clips/hook_chandler/00215.jpg": {
+      "sha256": "d5ecc2cd0374170ad324bf14aa5add04593b0e20c40dde836ac79f96e0fdd72f",
+      "size_bytes": 19905
+    },
+    "clips/hook_chandler/00216.jpg": {
+      "sha256": "8256ed8c817c96a78ebcff730cda63c4fca27c7b06f4028ffc212b5f0bcfdc2f",
+      "size_bytes": 19883
+    },
+    "clips/hook_chandler/00217.jpg": {
+      "sha256": "219d85a71f85497951acaaeda3d4807ce3daeb031ced7df6d57d44ceb98d5ed3",
+      "size_bytes": 19927
+    },
+    "clips/hook_chandler/00218.jpg": {
+      "sha256": "1881b7c49217b179f2329cd21ab126f66b39d99884b05bfc43f351be1d298e19",
+      "size_bytes": 20071
+    },
+    "clips/hook_chandler/00219.jpg": {
+      "sha256": "ab76c073272ec2a6bd3e820438460c3b5b5d8b3098df3e993a5ee09c3e6c0c74",
+      "size_bytes": 19842
+    },
+    "clips/hook_chandler/00220.jpg": {
+      "sha256": "17631a2eb25f359991fc3e45a446ea32c5cf2df3625baa08ef09b56e99c4def8",
+      "size_bytes": 19864
+    },
+    "clips/hook_chandler/00221.jpg": {
+      "sha256": "858627384f4291908d103216c1b912fd92b376c97d75aa9511fdbcd05a078cba",
+      "size_bytes": 20098
+    },
+    "clips/hook_chandler/00222.jpg": {
+      "sha256": "f6a9556ded7d40dc2d332a8b56c6eaa29d4ef16be72e3b77e5d164a738c0f868",
+      "size_bytes": 19964
+    },
+    "clips/hook_chandler/00223.jpg": {
+      "sha256": "48d9c60634a102a7759798bf7f94616fb8a25d5c2a8b9625ae43b376749f8727",
+      "size_bytes": 19886
+    },
+    "clips/hook_chandler/00224.jpg": {
+      "sha256": "78594adbb64c8d939dba9184642e729ec73af7a38fd22cab6ed3905040c897e5",
+      "size_bytes": 20015
+    },
+    "clips/hook_chandler/00225.jpg": {
+      "sha256": "9a1a4b53b078aceb65ac79396adbcd26ff7b876cc337ce8b5ec937631f68a442",
+      "size_bytes": 27346
+    },
+    "clips/hook_chandler/00226.jpg": {
+      "sha256": "edbb7e892b9cae68bde8d72863225e63ec830a6d33726038db0d26274af728c3",
+      "size_bytes": 27216
+    },
+    "clips/hook_chandler/00227.jpg": {
+      "sha256": "7cde73a1b2fae60ed74a8dee501fdb74dbd0a8d58e356b49eeee125b2ba43ea9",
+      "size_bytes": 27343
+    },
+    "clips/hook_chandler/00228.jpg": {
+      "sha256": "54cc4032e0d727fa7bcaffce3bb25135f9796a8784299fc0084ea23ddafbd77d",
+      "size_bytes": 27038
+    },
+    "clips/hook_chandler/00229.jpg": {
+      "sha256": "1d729adeef5e232c24ccd64095e885860a4bfd55963967fe7a794dcbab42441a",
+      "size_bytes": 27245
+    },
+    "clips/hook_chandler/00230.jpg": {
+      "sha256": "d4b0f53295d5e8d32bcc89dfce1df5008ff28a11a649a5eed98a4f2ce2a580fd",
+      "size_bytes": 27080
+    },
+    "clips/hook_chandler/00231.jpg": {
+      "sha256": "55bed106a8d66950caf1d04ae5d89e5b58e5d6533103efd1dfecfc76d6d24bb9",
+      "size_bytes": 26783
+    },
+    "clips/hook_chandler/00232.jpg": {
+      "sha256": "ab9a4381900d1325262f1cc0b0a7e5b9477214c6d7ae0037d287e1344cae6ab8",
+      "size_bytes": 26893
+    },
+    "clips/hook_chandler/00233.jpg": {
+      "sha256": "119c98e9caebe34feed8a0afe3e7e0a960267227d433b1b97c2c81b35542aab9",
+      "size_bytes": 27106
+    },
+    "clips/hook_chandler/00234.jpg": {
+      "sha256": "4305a4665db27de72bd3d22a8f96aa1b67512c85ddd5913a5ac12db9a4889a54",
+      "size_bytes": 26779
+    },
+    "clips/hook_chandler/00235.jpg": {
+      "sha256": "fd67e8530c239fc94cf8b4a09e76340b90134861fdf3bf815e2e34fc2e42403d",
+      "size_bytes": 26780
+    },
+    "clips/hook_chandler/00236.jpg": {
+      "sha256": "9ee8fe4a933793e3344436107c643e2829a3b90ff9adf77d7b8a4a2e6a0494c2",
+      "size_bytes": 26694
+    },
+    "clips/hook_chandler/00237.jpg": {
+      "sha256": "b201d990ad5f5b380c77e49594b64e60b90cec4497f551057c3e176f79b61cc0",
+      "size_bytes": 26822
+    },
+    "clips/hook_chandler/00238.jpg": {
+      "sha256": "42e8a62be78a6a8e662e0419b314290f706ba2ff01f7e69f5039a41e12101458",
+      "size_bytes": 26678
+    },
+    "clips/hook_chandler/00239.jpg": {
+      "sha256": "66f6e804e0d9e70132feefc308b7dc16cda275342bbf0873b44bb91551b68714",
+      "size_bytes": 27095
+    },
+    "clips/hook_chandler/00240.jpg": {
+      "sha256": "9d732da7f80f6715279f19df1ced62067ec99bd62d6435543540f477c3cefa01",
+      "size_bytes": 26807
+    },
+    "clips/hook_chandler/00241.jpg": {
+      "sha256": "87d5193f1dd108caac611bba3f6e8541f62888c942ed7233fd0c9ba2ca6c6e08",
+      "size_bytes": 26814
+    },
     "clips/hook_joey/00001.jpg": {
       "sha256": "635469ae7c0422d642aa8035b4ab6490b6a6c6a40f945b6e1af743c72663446a",
       "size_bytes": 8936
@@ -24463,6 +24655,198 @@
     "clips/hook_joey/00193.jpg": {
       "sha256": "7aeeac2dab8ebb624bf35b68321224fd771d02467d8c31dcb0bbbe517c891801",
       "size_bytes": 8532
+    },
+    "clips/hook_joey/00194.jpg": {
+      "sha256": "3686d79ca711bcb76fa6455f457612edc73f94f56e0207cfd72e07356b6ad4e7",
+      "size_bytes": 8958
+    },
+    "clips/hook_joey/00195.jpg": {
+      "sha256": "988ce3b596900c0d1aadb76417242c63f17395116db33f4cdc8aa0063558b76e",
+      "size_bytes": 8808
+    },
+    "clips/hook_joey/00196.jpg": {
+      "sha256": "4e8f7723705bb8b1e7e3b3df8a1e542ada91f40307b4ef1e0097103132591d56",
+      "size_bytes": 9008
+    },
+    "clips/hook_joey/00197.jpg": {
+      "sha256": "714a03b029a749861699e0782198484a688d4278497d77920607a435ea59fded",
+      "size_bytes": 8739
+    },
+    "clips/hook_joey/00198.jpg": {
+      "sha256": "55253a3fc0359ede488246d2711498d65196be3d26f3612548141bb72ed18883",
+      "size_bytes": 8914
+    },
+    "clips/hook_joey/00199.jpg": {
+      "sha256": "0d01d090c1ade53c23927c0a7c802696c25369451a68f8567606b4c58b58c826",
+      "size_bytes": 8942
+    },
+    "clips/hook_joey/00200.jpg": {
+      "sha256": "2728447a505b6cc8eded09d766258448ea374ba482c55931c7ebf49a5491906c",
+      "size_bytes": 8986
+    },
+    "clips/hook_joey/00201.jpg": {
+      "sha256": "6983c3c804f9cc4fb8eaaf46d5d6ef51519f7907275df478aed365e6e9da7e3c",
+      "size_bytes": 8928
+    },
+    "clips/hook_joey/00202.jpg": {
+      "sha256": "c75f83cf2a1eb1508b773af8b98b0ea7794976d9c9c51fd43278b61a590cbcfb",
+      "size_bytes": 8673
+    },
+    "clips/hook_joey/00203.jpg": {
+      "sha256": "d5eacd363ec621400359c19825f6dbbb05c62c20de34aef8a0e6b1e152ba0f76",
+      "size_bytes": 8754
+    },
+    "clips/hook_joey/00204.jpg": {
+      "sha256": "8fc87512027372192e5666e9f186ccd6ae56ecb5ac1dc2e9acde968efdde8055",
+      "size_bytes": 9144
+    },
+    "clips/hook_joey/00205.jpg": {
+      "sha256": "bf4979a1ac6bcfe0fea19cab3474df6e4ff358cc68667d09820c789182ff5b8b",
+      "size_bytes": 9263
+    },
+    "clips/hook_joey/00206.jpg": {
+      "sha256": "ac1a3117753d1cc09e08d1cb7a52e2717d9858a9b3fb7dab21f1f7f4a7762d31",
+      "size_bytes": 9355
+    },
+    "clips/hook_joey/00207.jpg": {
+      "sha256": "2de78585ea73c39fe9aeb1dbccbaa890c9d5a95f8f782bc7b12d3350e3111670",
+      "size_bytes": 8902
+    },
+    "clips/hook_joey/00208.jpg": {
+      "sha256": "e0b1bdf309fd2316a394a6797d864b655a3f292d6a9b28d76d7fc742802b5489",
+      "size_bytes": 8772
+    },
+    "clips/hook_joey/00209.jpg": {
+      "sha256": "1d96c5f90923230c32b04825f9afb402cddf65391b2b801183acae744ddf4700",
+      "size_bytes": 9005
+    },
+    "clips/hook_joey/00210.jpg": {
+      "sha256": "86415788d72152387a8ab6e96ce22a97569c5d024baa0e2b5ef42b5e83a2f06b",
+      "size_bytes": 8583
+    },
+    "clips/hook_joey/00211.jpg": {
+      "sha256": "24a9621019112b2b30c5600a861c1b7e0f4730bd58cccd1736a4df9f1f18dc40",
+      "size_bytes": 8736
+    },
+    "clips/hook_joey/00212.jpg": {
+      "sha256": "40d028c4e184613973e0e22bf676e345bf63c42e4326db1cb094ad35aead44ff",
+      "size_bytes": 8392
+    },
+    "clips/hook_joey/00213.jpg": {
+      "sha256": "59e9ce7ea5c1f16b54a166166904fb9e52d2accc50f49cfbe8c223b22444fda7",
+      "size_bytes": 8459
+    },
+    "clips/hook_joey/00214.jpg": {
+      "sha256": "51466fcb17c4c6c831ab167bb7c93fdf20f41feb60df98b1b02819138c36b433",
+      "size_bytes": 9016
+    },
+    "clips/hook_joey/00215.jpg": {
+      "sha256": "dc5f2e2e09756ce13cfeb25bbf99442fa0323dafa2d50dac89f38ceeaf425112",
+      "size_bytes": 9050
+    },
+    "clips/hook_joey/00216.jpg": {
+      "sha256": "53608803dc4bab877a0be373d98f696a146466ca5ce2bb54fe1691ca2bf82d29",
+      "size_bytes": 8947
+    },
+    "clips/hook_joey/00217.jpg": {
+      "sha256": "2205581a27fe36cba73f537edb8cb6bb7cf925699e029e14d7c0d7577cbac8d1",
+      "size_bytes": 8600
+    },
+    "clips/hook_joey/00218.jpg": {
+      "sha256": "472a4d081859ae404251c659702eb77021538bfeebcbfa40aba4f42839348e64",
+      "size_bytes": 8459
+    },
+    "clips/hook_joey/00219.jpg": {
+      "sha256": "34e8f3574fad3c9e05c3d94f88e0760aa3301338412995c47e8a07427fee0740",
+      "size_bytes": 8625
+    },
+    "clips/hook_joey/00220.jpg": {
+      "sha256": "3b9469270c59f99e911f5cad6c26b2916f0212ec3ff1f569888e2dc3b06189bb",
+      "size_bytes": 8405
+    },
+    "clips/hook_joey/00221.jpg": {
+      "sha256": "a62d81d8ef851dfbf03e5cb417d64c472f819c2f1aa0007a0366a15a643bf2e4",
+      "size_bytes": 8217
+    },
+    "clips/hook_joey/00222.jpg": {
+      "sha256": "63ee9fd6275bbaea22ba67b85e5183bbd96024f1e74197de50e87c69ffeb4d18",
+      "size_bytes": 7779
+    },
+    "clips/hook_joey/00223.jpg": {
+      "sha256": "715489e5c9f2f03f3caa7593ee61db7dd06819378644a4dc4eefdef2831e0b49",
+      "size_bytes": 7600
+    },
+    "clips/hook_joey/00224.jpg": {
+      "sha256": "c35266b50acd5648e923727d14f5c5ebfe2d89a811db4c766c652292ec28d72e",
+      "size_bytes": 8052
+    },
+    "clips/hook_joey/00225.jpg": {
+      "sha256": "f33b10fbae708264c5b1850bc8b74d0fcda96304d19399b244a6b8274bfda947",
+      "size_bytes": 7905
+    },
+    "clips/hook_joey/00226.jpg": {
+      "sha256": "fdbdb27629082237745b5105380d4caed0a998d51a85b1d2b9df72b0181df902",
+      "size_bytes": 8095
+    },
+    "clips/hook_joey/00227.jpg": {
+      "sha256": "5d5caf1637b647f3cb76428b4d05556e18b0e358e38c26beb85cac4197f0f614",
+      "size_bytes": 7788
+    },
+    "clips/hook_joey/00228.jpg": {
+      "sha256": "d9bf722ac582d3eb894e3ff2d9e8c9a1e7d3e2380bc92c9d92ae8a335e9183a8",
+      "size_bytes": 15701
+    },
+    "clips/hook_joey/00229.jpg": {
+      "sha256": "c50d552e6c7d59612f13dde758aa12b94a474c65486ad2fe1ad9cb2a9f7a3221",
+      "size_bytes": 15466
+    },
+    "clips/hook_joey/00230.jpg": {
+      "sha256": "625035c563d47e2edc4dfd6581616fa35f8e8be699ba9d4c8cb5007c7bbcf546",
+      "size_bytes": 15187
+    },
+    "clips/hook_joey/00231.jpg": {
+      "sha256": "5101faa448b122285a32a1483b4499178ac3bbbe46d6ff74e5a6a8c555398d25",
+      "size_bytes": 15109
+    },
+    "clips/hook_joey/00232.jpg": {
+      "sha256": "f8a767cc409f40fa3cbb1356ec47306c6e6d9cdef5feca989a871a2bfce09a4e",
+      "size_bytes": 15530
+    },
+    "clips/hook_joey/00233.jpg": {
+      "sha256": "054d5710bd4f97b83c260a30349d56bc4232bf6c3c46c851f7d9ebe871a3eb97",
+      "size_bytes": 15248
+    },
+    "clips/hook_joey/00234.jpg": {
+      "sha256": "7ca4cf15a76d8a69facaca472471a273984fa18b7916fddb8ef2d765137f15cd",
+      "size_bytes": 15261
+    },
+    "clips/hook_joey/00235.jpg": {
+      "sha256": "e1cbd34ad7a759be510ad58ed3b345b7186b712283b3e6c87695f612be9ff673",
+      "size_bytes": 14980
+    },
+    "clips/hook_joey/00236.jpg": {
+      "sha256": "44f16bc2a4d2259e0364966bd68c83577eb60a2d463135cbbef9f1b439d9d9f4",
+      "size_bytes": 15065
+    },
+    "clips/hook_joey/00237.jpg": {
+      "sha256": "0867fd105ffe85582877dcd00b1181d4b828a7fccd4f5baab27a4c0de822e517",
+      "size_bytes": 15133
+    },
+    "clips/hook_joey/00238.jpg": {
+      "sha256": "4b200b3e7e5e0c986114dfb127a25043bb348a4f0ed472c069437f500967d8f0",
+      "size_bytes": 15104
+    },
+    "clips/hook_joey/00239.jpg": {
+      "sha256": "1433602589ea2d40c09cebf255c57ad305b5989545c562f03f053403e244420d",
+      "size_bytes": 15106
+    },
+    "clips/hook_joey/00240.jpg": {
+      "sha256": "4c25d039b7dc7f06547aba54775fff23866ba50363245f0f514a70c43a332989",
+      "size_bytes": 15059
+    },
+    "clips/hook_joey/00241.jpg": {
+      "sha256": "98f5bc0868632c228c748425c4815734051b14231469cfa66f8fd6a7a1508d3e",
+      "size_bytes": 15043
     },
     "clips/hook_monica/00001.jpg": {
       "sha256": "e075580baf5840be9b0c174da1661049c75853dc7bb8876add2e93f420ad5fc4",
@@ -25236,6 +25620,198 @@
       "sha256": "f3ecd30465105f4b5fe4e2887aa798fc683efdf187ee8c9217a2e999fe59cc2e",
       "size_bytes": 18314
     },
+    "clips/hook_monica/00194.jpg": {
+      "sha256": "a025ba198783f64adfaf4ebc98abbf144d389f9784cb51b7c55c5b78ea46ef69",
+      "size_bytes": 18336
+    },
+    "clips/hook_monica/00195.jpg": {
+      "sha256": "a0b60c392d8a223e1c45ce33e25b31ea97d626a86ebb41c9de561a0ce5830e70",
+      "size_bytes": 17973
+    },
+    "clips/hook_monica/00196.jpg": {
+      "sha256": "c87b746fa7f1fcce653d210db4f54897f3c4654e7d892f0afd9599e1ba43c764",
+      "size_bytes": 17951
+    },
+    "clips/hook_monica/00197.jpg": {
+      "sha256": "133f24f90ef67690fd082813e2429b0d76892e0fd1777666071add107d75272f",
+      "size_bytes": 18221
+    },
+    "clips/hook_monica/00198.jpg": {
+      "sha256": "5268a4848549b2235e88585a7a0f7346cd29700081e6a6a34cbb555746d28072",
+      "size_bytes": 18477
+    },
+    "clips/hook_monica/00199.jpg": {
+      "sha256": "b4919ab288a527adbcde5b7a9711dc902724a17525e1ef4f1d7ff5b1fea33e5b",
+      "size_bytes": 18397
+    },
+    "clips/hook_monica/00200.jpg": {
+      "sha256": "160e37e3833df1421be74b4f6e3f7af344cee01b280d4de851086d58265a314b",
+      "size_bytes": 18284
+    },
+    "clips/hook_monica/00201.jpg": {
+      "sha256": "ae162d8972569893d4409a179b616a2333fcd2315d7c6c68f30e16ef7cf933d8",
+      "size_bytes": 18213
+    },
+    "clips/hook_monica/00202.jpg": {
+      "sha256": "947e73b2267e03d670cf538f30e1afeed304cdd2f2b878756994688d8c1b1fd5",
+      "size_bytes": 18780
+    },
+    "clips/hook_monica/00203.jpg": {
+      "sha256": "7c9aed6c9b737d1eb107db696653cbce6ab9ccd19bf05e731aee5b97d7cf46aa",
+      "size_bytes": 18495
+    },
+    "clips/hook_monica/00204.jpg": {
+      "sha256": "24ac0ab61d56d19b6ca9c554d8230e26b94b296aa02eac47adac612011536675",
+      "size_bytes": 18557
+    },
+    "clips/hook_monica/00205.jpg": {
+      "sha256": "9a96aa3235cae97bf7843d17fccf6d864a870030384f90f03f1cb8e28cb38fab",
+      "size_bytes": 18448
+    },
+    "clips/hook_monica/00206.jpg": {
+      "sha256": "147d013a697a564f39e7b791533746bb41e856d5eabd123bc8a26501c890dc83",
+      "size_bytes": 18565
+    },
+    "clips/hook_monica/00207.jpg": {
+      "sha256": "c7b47962296d52c26ada0264d7f376cc685a1e57d77b543ba830fa3993927a7a",
+      "size_bytes": 18576
+    },
+    "clips/hook_monica/00208.jpg": {
+      "sha256": "86c639ac229bf42f108198eede3f155e38815aab65f1a1acaf6c7e2cee263b96",
+      "size_bytes": 18742
+    },
+    "clips/hook_monica/00209.jpg": {
+      "sha256": "4fda2c28fcf91fda927a12bccaa9c727fba0e8494d7b1bfc6edd5285f5f94985",
+      "size_bytes": 18553
+    },
+    "clips/hook_monica/00210.jpg": {
+      "sha256": "e07ccb9eade1e74fb10d81245a910a076228f9f411db2216f84fb774a5c48ef3",
+      "size_bytes": 18600
+    },
+    "clips/hook_monica/00211.jpg": {
+      "sha256": "39f69fa431d814dcb9d03caec6abf1eb80287dc99c16dda016027b4c7d02129d",
+      "size_bytes": 18348
+    },
+    "clips/hook_monica/00212.jpg": {
+      "sha256": "b88ef8b9b5abc3b6bd5932af8494bfbb74d1d210038c70e37372338793513990",
+      "size_bytes": 18740
+    },
+    "clips/hook_monica/00213.jpg": {
+      "sha256": "26e4b5908b76dfca4700e468ddd5a9d60d751a47b6675b3fceb13d4c373c5aeb",
+      "size_bytes": 18705
+    },
+    "clips/hook_monica/00214.jpg": {
+      "sha256": "45a6a2b6affd64448ddb93003306fb3c8e749311da77262150710dc26fccaf38",
+      "size_bytes": 19025
+    },
+    "clips/hook_monica/00215.jpg": {
+      "sha256": "c631962d600d000443fbcc3e749c0dc3eda39275fb17ed0a5bcd246ae56a7f1a",
+      "size_bytes": 18670
+    },
+    "clips/hook_monica/00216.jpg": {
+      "sha256": "7061f14d09729cf76a9224be84f6b450f47a9e2a14e74ed59f71e7ac61ebb504",
+      "size_bytes": 18661
+    },
+    "clips/hook_monica/00217.jpg": {
+      "sha256": "90784ffbec24a137739f9fcb82f8ecf74b2e24eff16428fc23ee2715a69682bd",
+      "size_bytes": 18897
+    },
+    "clips/hook_monica/00218.jpg": {
+      "sha256": "bfb37a93987c03ccc6fcb2c1b04b8bf8d638a6660deef441c57ee4fa5d02bdaf",
+      "size_bytes": 19012
+    },
+    "clips/hook_monica/00219.jpg": {
+      "sha256": "890c0ac786039f4002c63b0e2051736e30d0bbbd10e3f02c7a24b5d1a01e74a2",
+      "size_bytes": 18899
+    },
+    "clips/hook_monica/00220.jpg": {
+      "sha256": "18c3ccc7c930869588565e5b175ce083405607a41a4b43b43e00a6f817423254",
+      "size_bytes": 18987
+    },
+    "clips/hook_monica/00221.jpg": {
+      "sha256": "9aacc82b0d5e5d813070b2363d68a35ccd8be86e384c3c7fc179d056883d5b54",
+      "size_bytes": 18920
+    },
+    "clips/hook_monica/00222.jpg": {
+      "sha256": "35fa10926856b5afa45cac857ec5adf2aa9a6e94f9ed32cc88385b884248b51c",
+      "size_bytes": 19151
+    },
+    "clips/hook_monica/00223.jpg": {
+      "sha256": "70cae10afb3cea886b8d554b238f2b32032a96756884ea57a2815f6dcdb2acb1",
+      "size_bytes": 18914
+    },
+    "clips/hook_monica/00224.jpg": {
+      "sha256": "097957671523de6495ab9d6217c2f51a91dd80753da92f8bebbd330048eb9b22",
+      "size_bytes": 18822
+    },
+    "clips/hook_monica/00225.jpg": {
+      "sha256": "4b1097c622afe6d2cf238637a8df6a7a35ce5c0fae7f491523b818b50f361fa8",
+      "size_bytes": 18466
+    },
+    "clips/hook_monica/00226.jpg": {
+      "sha256": "41f83e83ee050878a5ff529a93097b74ea83154442385b0333e8f984c1ec83f2",
+      "size_bytes": 18617
+    },
+    "clips/hook_monica/00227.jpg": {
+      "sha256": "e1b38e7eb126bb23383134e683744701ea0777d3c5827513ae54dcc0c1e0d2c0",
+      "size_bytes": 18758
+    },
+    "clips/hook_monica/00228.jpg": {
+      "sha256": "449ac454f5ab16f40a25cfac5240cefeda1243dda96ce2327704ded67260c592",
+      "size_bytes": 18879
+    },
+    "clips/hook_monica/00229.jpg": {
+      "sha256": "f8c37cf7a17cfb968f0eea7235d9c88e7f78de417fd66e00213514d6fbc30873",
+      "size_bytes": 18903
+    },
+    "clips/hook_monica/00230.jpg": {
+      "sha256": "2bb9c951a50eadec48f68939637a43616ecf3d50bbb7aa39f3f3320149fdda25",
+      "size_bytes": 19031
+    },
+    "clips/hook_monica/00231.jpg": {
+      "sha256": "b566efbc6eca1936f2b4cd6d3aa692a8dbe406c79d0902a5b46a123cb11adaac",
+      "size_bytes": 18704
+    },
+    "clips/hook_monica/00232.jpg": {
+      "sha256": "21b10f0d39a42bb760c08799e6af2a29db9dafdce8e48832a8b5515c7269a62d",
+      "size_bytes": 19001
+    },
+    "clips/hook_monica/00233.jpg": {
+      "sha256": "844538d654cab8e87063b323b5451d729108c3741b321270f83189e18544212d",
+      "size_bytes": 18937
+    },
+    "clips/hook_monica/00234.jpg": {
+      "sha256": "94f3ef0a2ad06dad129a85805da2095ba91837ebefed323914f4b751c12e4c14",
+      "size_bytes": 19131
+    },
+    "clips/hook_monica/00235.jpg": {
+      "sha256": "6fa8e436e2ca2615c88eca13534218232bf52dbc8987ab065d190da9f260152a",
+      "size_bytes": 19448
+    },
+    "clips/hook_monica/00236.jpg": {
+      "sha256": "da0a6ba4766de35d1cd3ec54463da67eb654a10b46475eead0438a19fad6be59",
+      "size_bytes": 19235
+    },
+    "clips/hook_monica/00237.jpg": {
+      "sha256": "fca37f4cabbe09deef6acce0dd8574befe7310c69967638ec4df56016254d684",
+      "size_bytes": 19208
+    },
+    "clips/hook_monica/00238.jpg": {
+      "sha256": "c2f03f0666bbb4d8d71d041e6cba66e040100eb5ef070ae48b0776e8fceabff0",
+      "size_bytes": 19188
+    },
+    "clips/hook_monica/00239.jpg": {
+      "sha256": "fdf9da80733c5aca11a78c5fcaa95e6a2c0a5efa1bf5d9bafc26831339200367",
+      "size_bytes": 19269
+    },
+    "clips/hook_monica/00240.jpg": {
+      "sha256": "3bdb808a525da9ae99bb4c9c2158e5ff8534b74069d30fdd09748df7a74d70b8",
+      "size_bytes": 18935
+    },
+    "clips/hook_monica/00241.jpg": {
+      "sha256": "85456f83211c827dd6b989935f2e4a503d6e40753338bd2f369b131c6503bf3c",
+      "size_bytes": 18945
+    },
     "clips/hook_phoebe/00001.jpg": {
       "sha256": "e45ea9388cb5d85c9df2ad77e14d37f74cd1e6773495a7bf26e7c14df55de003",
       "size_bytes": 16003
@@ -26007,6 +26583,198 @@
     "clips/hook_phoebe/00193.jpg": {
       "sha256": "d0adff6d8967c3dee4b1c563f36fe91f3d7cef4c22ffdec929d8fb58e061cbf1",
       "size_bytes": 17287
+    },
+    "clips/hook_phoebe/00194.jpg": {
+      "sha256": "2eb0e8d366f72015a6d445f3e9626bb57edc352aa4d1618bb4538123a45f227c",
+      "size_bytes": 17221
+    },
+    "clips/hook_phoebe/00195.jpg": {
+      "sha256": "6c6f6585cf567468a060ed2377d8dc3871f72caac945793c88d8ac6e3bb01668",
+      "size_bytes": 17245
+    },
+    "clips/hook_phoebe/00196.jpg": {
+      "sha256": "7f67c48f5e78934185376ad3afa26636d8dce803c560a29192440cb5c7a636e1",
+      "size_bytes": 17288
+    },
+    "clips/hook_phoebe/00197.jpg": {
+      "sha256": "3a21e51b755312a06eeaf4a4e016beaa584c5d877c9ac5608e5b5b033611d6dd",
+      "size_bytes": 17401
+    },
+    "clips/hook_phoebe/00198.jpg": {
+      "sha256": "962fb0f500de3b356709ca1a6137902f61a7981a787873e48e8ac2f80b619f7c",
+      "size_bytes": 17325
+    },
+    "clips/hook_phoebe/00199.jpg": {
+      "sha256": "ea456ddea550586de0383db88cbc780d24d9726c112f9a8bc8b9c0b6c90468c9",
+      "size_bytes": 17383
+    },
+    "clips/hook_phoebe/00200.jpg": {
+      "sha256": "a3ecec5e46ece65748d24f47ebb3ac401978346bbb43dc1a986c1acd1c1dff23",
+      "size_bytes": 17278
+    },
+    "clips/hook_phoebe/00201.jpg": {
+      "sha256": "5ba45b020e63cb6691f200267dab3725feeb7783565544c401d3c7e0749532a4",
+      "size_bytes": 17397
+    },
+    "clips/hook_phoebe/00202.jpg": {
+      "sha256": "a639e8789473d5a5ec839447336c66e3e3ed25bde80e55cf60d52e724df722df",
+      "size_bytes": 17325
+    },
+    "clips/hook_phoebe/00203.jpg": {
+      "sha256": "a3a5a7c91846ab282b06c7f354457bf28a9ceb0f53acd6e152da9625b0e9c73a",
+      "size_bytes": 17367
+    },
+    "clips/hook_phoebe/00204.jpg": {
+      "sha256": "7a54314e3f8a024f110524d7dce43c23aea6d4798b868ad5197e236446d437d4",
+      "size_bytes": 17389
+    },
+    "clips/hook_phoebe/00205.jpg": {
+      "sha256": "3403bfec9fb3f695368ae7fa5ca8c13246dbc29be0c5027751f0251c5cd12387",
+      "size_bytes": 17562
+    },
+    "clips/hook_phoebe/00206.jpg": {
+      "sha256": "c84360b3fd0fdaf5a78cd2ea71fcd24d7db801d7af4df3339ac0733ea56a5a72",
+      "size_bytes": 17317
+    },
+    "clips/hook_phoebe/00207.jpg": {
+      "sha256": "7fdac6e3a85c409c77283b201b40f0614fd74d0b472ca8908287bf246cb9dc3e",
+      "size_bytes": 17333
+    },
+    "clips/hook_phoebe/00208.jpg": {
+      "sha256": "6d519766d05d761b6a5504bcc13d3b23649cd4d1ed388998f3285f4d99a34d86",
+      "size_bytes": 17258
+    },
+    "clips/hook_phoebe/00209.jpg": {
+      "sha256": "e7fa41ac6faba9f93f5b038aaac113f99d29dab0173576a7ee5b0057ec572ffe",
+      "size_bytes": 17417
+    },
+    "clips/hook_phoebe/00210.jpg": {
+      "sha256": "fb96d80b3adf2c2229d288e57b768085aaa1f01861e5a27e60009c0c946b3946",
+      "size_bytes": 17328
+    },
+    "clips/hook_phoebe/00211.jpg": {
+      "sha256": "a0910cc1e1055c3116b4afaafb82f42665e2beff041d73576b2227eb998bac0c",
+      "size_bytes": 17372
+    },
+    "clips/hook_phoebe/00212.jpg": {
+      "sha256": "39aba4b8150538e6c6cb9167219adaf0ab907d3d26d158ced0783ebb2c9c31cc",
+      "size_bytes": 17357
+    },
+    "clips/hook_phoebe/00213.jpg": {
+      "sha256": "b4cca94556d8a2136c2f2981e37f7a1978ac04899fa077ab8ecc8341860683c1",
+      "size_bytes": 17417
+    },
+    "clips/hook_phoebe/00214.jpg": {
+      "sha256": "8752d5d95998d679df7733c8bbf717024b6f63fe7a94bbaa4469c88b4963c675",
+      "size_bytes": 17345
+    },
+    "clips/hook_phoebe/00215.jpg": {
+      "sha256": "6234214aa2e4f57bb4eb0edc58413b7d1642bfbe66fd9baf576c61eb3d22e8c0",
+      "size_bytes": 17343
+    },
+    "clips/hook_phoebe/00216.jpg": {
+      "sha256": "373ecff6fa45cf50975353a224992a881d47950f4ea672e548d1ea5d20d97d96",
+      "size_bytes": 17380
+    },
+    "clips/hook_phoebe/00217.jpg": {
+      "sha256": "afb5516d6a410c9adff61b8dc8d382d520cff051625388611640b0faeb3aa5c6",
+      "size_bytes": 17517
+    },
+    "clips/hook_phoebe/00218.jpg": {
+      "sha256": "51d8cad7262da68ed812e782c2b28ff2d3a32dbef5db72475986b9698951636d",
+      "size_bytes": 17426
+    },
+    "clips/hook_phoebe/00219.jpg": {
+      "sha256": "78008ec6fd719232d256028760b8218b8822579ad2c753676d35dc62ca85981c",
+      "size_bytes": 17417
+    },
+    "clips/hook_phoebe/00220.jpg": {
+      "sha256": "f16e29e200e66ab0b9c3357434828176f13c6e03a64850ea456d12edd5d8562c",
+      "size_bytes": 17444
+    },
+    "clips/hook_phoebe/00221.jpg": {
+      "sha256": "fff9b6bdec455618b0f1e330bc967465151eae38984a4b843ae11ba1266c5797",
+      "size_bytes": 17404
+    },
+    "clips/hook_phoebe/00222.jpg": {
+      "sha256": "2afa6101e206bb61a9dbebea7724ccbf53f7b1b1f947937305ef768443898402",
+      "size_bytes": 17344
+    },
+    "clips/hook_phoebe/00223.jpg": {
+      "sha256": "d521e39d7ae755cb9685e1f44da702ec328887c69683b88f33436e52e782d98a",
+      "size_bytes": 17308
+    },
+    "clips/hook_phoebe/00224.jpg": {
+      "sha256": "971d6f295f8b5393af834852d3a24fec963260b1d3798c6a580212edfa0fcb27",
+      "size_bytes": 17312
+    },
+    "clips/hook_phoebe/00225.jpg": {
+      "sha256": "8b6cdb1d10ac47331c5b18b6fd74f0deb79239a8f5e5d9fee52936d978da9cdb",
+      "size_bytes": 17400
+    },
+    "clips/hook_phoebe/00226.jpg": {
+      "sha256": "73f5c31d558d7bed77eada323c14471db06b3d730fc1c37cc53cf5aa28956a7f",
+      "size_bytes": 17366
+    },
+    "clips/hook_phoebe/00227.jpg": {
+      "sha256": "e5a778c821e21969e4e2c6d56abf024efa3d1fce8ec0bdb5bc45cf83755111f4",
+      "size_bytes": 17364
+    },
+    "clips/hook_phoebe/00228.jpg": {
+      "sha256": "6a95d73b1302d82101ca5dfa732236328836e67f483e970c97684ba28d006e79",
+      "size_bytes": 17410
+    },
+    "clips/hook_phoebe/00229.jpg": {
+      "sha256": "84fab2ed7a2bb05b2be268118d35889e35481e17728f1d6f53733051aa2794d2",
+      "size_bytes": 17441
+    },
+    "clips/hook_phoebe/00230.jpg": {
+      "sha256": "5e94997e18e52d8b84c8916a0b24adaae04f0cb5e527953eb043fad2352dd698",
+      "size_bytes": 17330
+    },
+    "clips/hook_phoebe/00231.jpg": {
+      "sha256": "853a6c6aef8b0ed4b6bf59baea2e9e3a5a4fc22017770ee0550f5c92419526ca",
+      "size_bytes": 17311
+    },
+    "clips/hook_phoebe/00232.jpg": {
+      "sha256": "6a0e373e080f3ea847076ef43a7c3062e14b580fce7408023057bb5c545b3867",
+      "size_bytes": 17345
+    },
+    "clips/hook_phoebe/00233.jpg": {
+      "sha256": "51a48af814da956acdd874f70c8f29efac3975c9c5d4bc2f990c0ad76bed6778",
+      "size_bytes": 17365
+    },
+    "clips/hook_phoebe/00234.jpg": {
+      "sha256": "1c6c958134ecd55ea46a4627cbc30523571a4a689178b2dd567f0a991cb2528d",
+      "size_bytes": 17279
+    },
+    "clips/hook_phoebe/00235.jpg": {
+      "sha256": "635efe85917daa58bdc0ba550dbee01d8fb8c266d3309a8327db7bfeb7b7d8ad",
+      "size_bytes": 17250
+    },
+    "clips/hook_phoebe/00236.jpg": {
+      "sha256": "f73593bf04d88d7e76108a94e6967b0429d63014cb2b2663233945d75efafb61",
+      "size_bytes": 17087
+    },
+    "clips/hook_phoebe/00237.jpg": {
+      "sha256": "659212926cd8656240d92aafb462fa2a12b1ae6ef4c4b59e6cc7aa177953fcf0",
+      "size_bytes": 17153
+    },
+    "clips/hook_phoebe/00238.jpg": {
+      "sha256": "2df332bc9d48c6380d2fba81e451f8836bd73be87eab564c8ac2d9a9ed1fcf1c",
+      "size_bytes": 17127
+    },
+    "clips/hook_phoebe/00239.jpg": {
+      "sha256": "87206ae826c60261bd660b265f52cd612e25e466277de2b99caabf0331d7f624",
+      "size_bytes": 23681
+    },
+    "clips/hook_phoebe/00240.jpg": {
+      "sha256": "c12bb175573310e304441a99a8c0f34f945e8e89a04e779769d4df6997a09903",
+      "size_bytes": 23430
+    },
+    "clips/hook_phoebe/00241.jpg": {
+      "sha256": "0947b4955fc9a78011ed191093bcc559e190666775a230b7c11f1ec79bed6f5b",
+      "size_bytes": 23428
     },
     "clips/hook_rachel/00001.jpg": {
       "sha256": "1d72777b2f1e88a88942e42a8e2c6f765a5da9e64c8b99ac577d50461282ecab",
@@ -26780,6 +27548,198 @@
       "sha256": "957d88e556fe94049986b8f30b7812d2acc71c2e26f4523c0dda043efbead75a",
       "size_bytes": 18752
     },
+    "clips/hook_rachel/00194.jpg": {
+      "sha256": "9cd5406d558c4eb626cc977b1826ab4fc9be79a86705b96d8b73584aba6bb43b",
+      "size_bytes": 19159
+    },
+    "clips/hook_rachel/00195.jpg": {
+      "sha256": "d620f40398ecb0cdf4c805964f0615e12fb7a3b632ebc5d8e973fc4a1779cb1a",
+      "size_bytes": 19117
+    },
+    "clips/hook_rachel/00196.jpg": {
+      "sha256": "d9a6bbe5cb5aa546069a701ec6f0cb255575e065dafaae01ff633851a7e6d2de",
+      "size_bytes": 18763
+    },
+    "clips/hook_rachel/00197.jpg": {
+      "sha256": "761ec3e23f23b970d589e385a9d1f7f07292d2583259d2c5daba3ffcb5c27928",
+      "size_bytes": 18657
+    },
+    "clips/hook_rachel/00198.jpg": {
+      "sha256": "806626cc00ca356030ef80133ad58bd26a69d9ce9c69be78c597ee5170a1698b",
+      "size_bytes": 18610
+    },
+    "clips/hook_rachel/00199.jpg": {
+      "sha256": "c9a11c7493762e391e8bb6897fdad1cb081fdf805dd87fc4411e8d271ffb9cec",
+      "size_bytes": 18583
+    },
+    "clips/hook_rachel/00200.jpg": {
+      "sha256": "3b72160bd369c52ef3ba0d984eded6cbc9f03bc9f4011e87c67f181034e8985f",
+      "size_bytes": 18681
+    },
+    "clips/hook_rachel/00201.jpg": {
+      "sha256": "621ae1c43bc1e28400a46e6ed00f662249c9dee930a9f3ad2891dfe2ea5c832f",
+      "size_bytes": 18637
+    },
+    "clips/hook_rachel/00202.jpg": {
+      "sha256": "5deed9abbee5fd6d955d259029017124b609686d1f497081dcfb0ee1789066f3",
+      "size_bytes": 18566
+    },
+    "clips/hook_rachel/00203.jpg": {
+      "sha256": "e075c6ec9861f71375a199bc00b5b0457f62a5422887436a1508d916302f09c6",
+      "size_bytes": 18719
+    },
+    "clips/hook_rachel/00204.jpg": {
+      "sha256": "40e9a434784b74720a9665105c2dbde3a5dee9ed882f3120656755427359090d",
+      "size_bytes": 19091
+    },
+    "clips/hook_rachel/00205.jpg": {
+      "sha256": "ca70f7b5441c8095d8d56db2027eda89ba6a0b2e3ee4c628443dfe056a668031",
+      "size_bytes": 19124
+    },
+    "clips/hook_rachel/00206.jpg": {
+      "sha256": "735cf2bbbb0a23dba61c5cc85ba7ae5c9a392406262d7078a86d6b475d338f9c",
+      "size_bytes": 19045
+    },
+    "clips/hook_rachel/00207.jpg": {
+      "sha256": "e7505be401fbf817d42d83168e6ea3b8789b5e64df691203569e3c7bddaa8060",
+      "size_bytes": 18835
+    },
+    "clips/hook_rachel/00208.jpg": {
+      "sha256": "6117ebac9891b25ebca69f29fe4de86c4fa333f8e166efd8754abbc84305e5d1",
+      "size_bytes": 18719
+    },
+    "clips/hook_rachel/00209.jpg": {
+      "sha256": "aac4fe34fdfe240278453081c49d4f85baf8d1f24d8c7357bf9715f889e09720",
+      "size_bytes": 18419
+    },
+    "clips/hook_rachel/00210.jpg": {
+      "sha256": "760722292996140f11dc7f5b03c78c18d7efe2dae6229743a7e1d21477410bc9",
+      "size_bytes": 18432
+    },
+    "clips/hook_rachel/00211.jpg": {
+      "sha256": "a275fbda5b3e278b353f27257d1e5f605f19f254eb6c838297f62e8e6e36380c",
+      "size_bytes": 18204
+    },
+    "clips/hook_rachel/00212.jpg": {
+      "sha256": "e4287a2ab5f052a60d1f9773a600552c17c3d205629f67435c5127fc9ffb21bf",
+      "size_bytes": 18405
+    },
+    "clips/hook_rachel/00213.jpg": {
+      "sha256": "fae004f754337f68707f5ce04d96c6e5ac9f735f2869095fd96dac9d43056375",
+      "size_bytes": 18452
+    },
+    "clips/hook_rachel/00214.jpg": {
+      "sha256": "65304b4e5b4ad0de37b14a256abfb7399c58c5a904b0f9eafb8b5b49b4fad72a",
+      "size_bytes": 18587
+    },
+    "clips/hook_rachel/00215.jpg": {
+      "sha256": "5ce2637cb0c6710d44cf6c386e40a59f9a0baf9e3bc1bd2257edd228e4107cf9",
+      "size_bytes": 18572
+    },
+    "clips/hook_rachel/00216.jpg": {
+      "sha256": "5ce2637cb0c6710d44cf6c386e40a59f9a0baf9e3bc1bd2257edd228e4107cf9",
+      "size_bytes": 18572
+    },
+    "clips/hook_rachel/00217.jpg": {
+      "sha256": "752bc00b4e14a446a6a604c5b5f7b13f4fcd9c08f4796899784484591072e8fe",
+      "size_bytes": 18403
+    },
+    "clips/hook_rachel/00218.jpg": {
+      "sha256": "2145514878ec6ff56cee8e110b02a8aad12d6364a896abdfc5611993275168c3",
+      "size_bytes": 18499
+    },
+    "clips/hook_rachel/00219.jpg": {
+      "sha256": "48a93139b9ce5a2a2c43eee8f92e7aa9df81d74cf8186f422877fe4b7cfe9244",
+      "size_bytes": 18827
+    },
+    "clips/hook_rachel/00220.jpg": {
+      "sha256": "961095dbe4f252012e3509ce4e736071de656fdcdbccc1c13328d256201d25d9",
+      "size_bytes": 18454
+    },
+    "clips/hook_rachel/00221.jpg": {
+      "sha256": "317de4d429e6645519b6e98079907e6640e2549e7ad06ce9541d181811b13d50",
+      "size_bytes": 18298
+    },
+    "clips/hook_rachel/00222.jpg": {
+      "sha256": "a15e004ecd6ef3f55efdfa6b1e1e65a4f6043240f8984b4200cf5b253f2f13d1",
+      "size_bytes": 17903
+    },
+    "clips/hook_rachel/00223.jpg": {
+      "sha256": "f0a3ecf38e1f7fc756bf2b9874625c67506783ba86ce4c51d4a1a49a22ee3ab4",
+      "size_bytes": 18196
+    },
+    "clips/hook_rachel/00224.jpg": {
+      "sha256": "9aedbcfbb94e70086919f633aab0117c58e28919e0b8cea0dedfcc777618f7f4",
+      "size_bytes": 18166
+    },
+    "clips/hook_rachel/00225.jpg": {
+      "sha256": "b26c2b9aee23080273664a7cf8b47cddf732c4e857526f1fe6e17a47ebf7d4cf",
+      "size_bytes": 18377
+    },
+    "clips/hook_rachel/00226.jpg": {
+      "sha256": "f43a6d52d93fad8c1aecd9f7898e1d5b0392c7e163ceb7daebe3cc4dceba7335",
+      "size_bytes": 17828
+    },
+    "clips/hook_rachel/00227.jpg": {
+      "sha256": "989292a094ddf5154489daafbba5f8309664345a7485aab7898c6cd98481dc9c",
+      "size_bytes": 18217
+    },
+    "clips/hook_rachel/00228.jpg": {
+      "sha256": "72a5500d9bbd6ba1e5b44f5bf16c3666ea6bada8b8adfd378d5b1def0985996b",
+      "size_bytes": 18347
+    },
+    "clips/hook_rachel/00229.jpg": {
+      "sha256": "5399f49a05939e6ad9e49e51d1797db4570f91bd7c2085656eb258df3f96ee28",
+      "size_bytes": 18391
+    },
+    "clips/hook_rachel/00230.jpg": {
+      "sha256": "ec09ad97b4847c26babdedfad7e1b540056e692b15e361870cd62d8062c2ad43",
+      "size_bytes": 18501
+    },
+    "clips/hook_rachel/00231.jpg": {
+      "sha256": "2685c1193f6ee4da530b8c4f61f70fca68125786f5ac82099794f47a49553760",
+      "size_bytes": 18806
+    },
+    "clips/hook_rachel/00232.jpg": {
+      "sha256": "7ad9a7c16c10c60c1939e814d592fd2e4c7299dc122bdaf835ecd629e238147b",
+      "size_bytes": 18151
+    },
+    "clips/hook_rachel/00233.jpg": {
+      "sha256": "448a20362c2e7c426895b2db562df46bb937ea079aaed94dfa3b2836d934aecb",
+      "size_bytes": 18152
+    },
+    "clips/hook_rachel/00234.jpg": {
+      "sha256": "1f0f4e2d0b08fc96f6646692e6ed7220ae6fc14b13621c099296113698281d32",
+      "size_bytes": 17972
+    },
+    "clips/hook_rachel/00235.jpg": {
+      "sha256": "4a02b4b21f8d9f51dd0660da8faec98229ce847fbcfa9057e4a4d3749c582e47",
+      "size_bytes": 18276
+    },
+    "clips/hook_rachel/00236.jpg": {
+      "sha256": "edf5983bef23aa3c0ee2df3f7eb33962fce946764b2b096f7cefe53c24366bb5",
+      "size_bytes": 18029
+    },
+    "clips/hook_rachel/00237.jpg": {
+      "sha256": "88c6762015d3848213cf8211ffbf4d825314d5f11d48994f4834214ac8f6e44c",
+      "size_bytes": 17959
+    },
+    "clips/hook_rachel/00238.jpg": {
+      "sha256": "b0e85a6aaf31ffffc1535cd35462884231ec8408566576611879a3ce2e6feb27",
+      "size_bytes": 18312
+    },
+    "clips/hook_rachel/00239.jpg": {
+      "sha256": "de995d73817686ce77e6f3aa3cd55e8892c40e1205e3ed1aa81c1f5b76eea3d8",
+      "size_bytes": 18732
+    },
+    "clips/hook_rachel/00240.jpg": {
+      "sha256": "de995d73817686ce77e6f3aa3cd55e8892c40e1205e3ed1aa81c1f5b76eea3d8",
+      "size_bytes": 18732
+    },
+    "clips/hook_rachel/00241.jpg": {
+      "sha256": "aad1407437905872d9d72a44d368e36ba278b09782669a0a697610f30bb427ef",
+      "size_bytes": 18304
+    },
     "clips/hook_ross/00001.jpg": {
       "sha256": "9a2284e0e0ea224948f5535c65174e17d42f0c9b8fa90d68b8f60bf4a7ee2acd",
       "size_bytes": 17173
@@ -27551,6 +28511,198 @@
     "clips/hook_ross/00193.jpg": {
       "sha256": "1f30340157abfefd48cd8798b905cbfffddeee74a03ec389858819231f5fd38e",
       "size_bytes": 17184
+    },
+    "clips/hook_ross/00194.jpg": {
+      "sha256": "fc764fef6e8a840f09abc6eb313d4ffd42f25715d64abd374432049f6dbab2c0",
+      "size_bytes": 17117
+    },
+    "clips/hook_ross/00195.jpg": {
+      "sha256": "fc764fef6e8a840f09abc6eb313d4ffd42f25715d64abd374432049f6dbab2c0",
+      "size_bytes": 17117
+    },
+    "clips/hook_ross/00196.jpg": {
+      "sha256": "6b61c3b305c3d62abd645c52472ec46090e3452748f607707a044819a8525343",
+      "size_bytes": 17288
+    },
+    "clips/hook_ross/00197.jpg": {
+      "sha256": "f78c6c00133cc508f813b0d98637c764a82d032af22531e03c968e3c4407b246",
+      "size_bytes": 17387
+    },
+    "clips/hook_ross/00198.jpg": {
+      "sha256": "5cafc19c225cf2f801c1479a505a3d046d3fc11f0c69cb939c8a2a290533afd7",
+      "size_bytes": 17565
+    },
+    "clips/hook_ross/00199.jpg": {
+      "sha256": "fa8793a8cf2700d6ac1831611d084ccef0389f852b6d6c9967f8410e2c8c1a0f",
+      "size_bytes": 17097
+    },
+    "clips/hook_ross/00200.jpg": {
+      "sha256": "a30589735e68c804650d5e345e5bcc8678adf89dbc7feb243fbfe034e369f164",
+      "size_bytes": 17046
+    },
+    "clips/hook_ross/00201.jpg": {
+      "sha256": "b77e411c0e5d8c7e7273ad4122980f217c375a3e9a1b500173092ee948b17e1b",
+      "size_bytes": 16974
+    },
+    "clips/hook_ross/00202.jpg": {
+      "sha256": "5ef3489d0ffaaa0f65bd691a7ece0a7b9cf34295a304586c10d0fcd6e74e672e",
+      "size_bytes": 17080
+    },
+    "clips/hook_ross/00203.jpg": {
+      "sha256": "407a517ba79290892801ee3eb4084d48867480cf35695f996c2bfef6c3344188",
+      "size_bytes": 16968
+    },
+    "clips/hook_ross/00204.jpg": {
+      "sha256": "5c57933403c901958390b05741af9547ef3117d17d6284ae381d2e407eff1bd3",
+      "size_bytes": 16863
+    },
+    "clips/hook_ross/00205.jpg": {
+      "sha256": "191d591cc2135dcc2936da0edaba9d68a22e049434ad3eddb6970da82bef2afa",
+      "size_bytes": 16937
+    },
+    "clips/hook_ross/00206.jpg": {
+      "sha256": "0d1dcab80e93eb7f252173c04a2e5266bd7e4cc60d8a9554fde119581543881f",
+      "size_bytes": 17075
+    },
+    "clips/hook_ross/00207.jpg": {
+      "sha256": "556077cd14f630a16f5b12bd71f124e8bac2423111e6cce5682f8af373e4d94b",
+      "size_bytes": 17073
+    },
+    "clips/hook_ross/00208.jpg": {
+      "sha256": "f49a64e27d446e263d89830fb9d89215b795ecdca6f45478b8e325386ffaad65",
+      "size_bytes": 17212
+    },
+    "clips/hook_ross/00209.jpg": {
+      "sha256": "946597e7e756992483a761c309cb15875b53950146d67ba71503018bc5313b7f",
+      "size_bytes": 17161
+    },
+    "clips/hook_ross/00210.jpg": {
+      "sha256": "4c35bc545536d56eece170bf3f7bc722962fa78eafa116a288f1a5765171b237",
+      "size_bytes": 17328
+    },
+    "clips/hook_ross/00211.jpg": {
+      "sha256": "cef9404ac6ffa079a92b53dc635b8f20e8916f4ce91f519e9648c317f91bfc31",
+      "size_bytes": 17094
+    },
+    "clips/hook_ross/00212.jpg": {
+      "sha256": "e8d1a32cc26fd60199c0e05afa95b40db83e57b58037b2d184e8609f145e60f4",
+      "size_bytes": 17125
+    },
+    "clips/hook_ross/00213.jpg": {
+      "sha256": "177f9a7290dd2e5f4428335627883f77ebcadac532c0f6d73eb46bbf29717e43",
+      "size_bytes": 16864
+    },
+    "clips/hook_ross/00214.jpg": {
+      "sha256": "85afa18ea462433245beb8bb4a6ea92e72e175f8374d16b4a4106cd822073789",
+      "size_bytes": 16986
+    },
+    "clips/hook_ross/00215.jpg": {
+      "sha256": "fda807a99ede146468af09a57164f5596b3bce4e892693a27da99dea85a8136c",
+      "size_bytes": 16658
+    },
+    "clips/hook_ross/00216.jpg": {
+      "sha256": "6247a158120ff800986a6bb22064b8dd32338c51355aa44c86f976abe3595a91",
+      "size_bytes": 16891
+    },
+    "clips/hook_ross/00217.jpg": {
+      "sha256": "60fe7cb703d1d4071546a6993f5890d5ebf08538a4ed3a0f74dfb74a36b24e32",
+      "size_bytes": 17062
+    },
+    "clips/hook_ross/00218.jpg": {
+      "sha256": "5ed58077af6a930147eed33c653620a4f0866b6950f969e0c1082fde99c6127b",
+      "size_bytes": 17253
+    },
+    "clips/hook_ross/00219.jpg": {
+      "sha256": "5ed58077af6a930147eed33c653620a4f0866b6950f969e0c1082fde99c6127b",
+      "size_bytes": 17253
+    },
+    "clips/hook_ross/00220.jpg": {
+      "sha256": "1a2ed09dc25cdaae776f71124bad18b2d1001f79a8970d7ea1d7ee1e9347ca2d",
+      "size_bytes": 17047
+    },
+    "clips/hook_ross/00221.jpg": {
+      "sha256": "9f7fd304f42313f231952e8e8797e9814638ad988c7f5206169bd730afb2edf8",
+      "size_bytes": 16786
+    },
+    "clips/hook_ross/00222.jpg": {
+      "sha256": "82a1bba0ec88dd8d55e5319ececc8799bbc28b3a75e8ec06c29553a6293c8739",
+      "size_bytes": 16977
+    },
+    "clips/hook_ross/00223.jpg": {
+      "sha256": "af16f9255fdabfe6f1024e006f6fa4f325895992af5c514d268a58b60188fd75",
+      "size_bytes": 17126
+    },
+    "clips/hook_ross/00224.jpg": {
+      "sha256": "a559d419de762d7ddca4d3bfb0fd0862e4453bf429ac668a3b85e296aca3a9cc",
+      "size_bytes": 16830
+    },
+    "clips/hook_ross/00225.jpg": {
+      "sha256": "8cd3be26790bffc9ea64f7f6ff6c289c00d1f7b098bf1edb2bff6cae0bb7de23",
+      "size_bytes": 17027
+    },
+    "clips/hook_ross/00226.jpg": {
+      "sha256": "c176e7497fb79b09c56436cc138775b6ab17eafc20165d70666bbaf34868aec7",
+      "size_bytes": 16754
+    },
+    "clips/hook_ross/00227.jpg": {
+      "sha256": "f74a7e3700fac83db4aa50ba4e32b37002822fe505198e2975e0826848a3f980",
+      "size_bytes": 17152
+    },
+    "clips/hook_ross/00228.jpg": {
+      "sha256": "c86d8f182fbb8deed2650570efb97591992b12f18a66719df6a0985fbebef686",
+      "size_bytes": 17043
+    },
+    "clips/hook_ross/00229.jpg": {
+      "sha256": "dd80887c5e2bf84aed4a7c87eb4e45ba3285e9f64ff1e66ec41d01a8177cbf64",
+      "size_bytes": 17272
+    },
+    "clips/hook_ross/00230.jpg": {
+      "sha256": "8b17e1e246e8cc6466e7903f6e5abcb6a3b81c0a9c3f4012bf790cbc19d47ee1",
+      "size_bytes": 17368
+    },
+    "clips/hook_ross/00231.jpg": {
+      "sha256": "e86f32540531f8032a7482c1deaa903c83940331188343d571d27ed6b37fb278",
+      "size_bytes": 17637
+    },
+    "clips/hook_ross/00232.jpg": {
+      "sha256": "3dddb3ad1270d4aae0246251ecee9fbf6a55c6e5c92357cfc8da622177fd1820",
+      "size_bytes": 17351
+    },
+    "clips/hook_ross/00233.jpg": {
+      "sha256": "a2d0a8b9acbf88fde71dddc365ad9e0d70ddef3d38f255523b9182c1b7a5029f",
+      "size_bytes": 17418
+    },
+    "clips/hook_ross/00234.jpg": {
+      "sha256": "4612aa2ff2a597e30fb8a83d75cae3648a56fee5efced35ae15e1a3a8171d318",
+      "size_bytes": 17375
+    },
+    "clips/hook_ross/00235.jpg": {
+      "sha256": "54dc5fda943545484eec65225161fb789272b11014ca662662a6697a074fe13f",
+      "size_bytes": 17623
+    },
+    "clips/hook_ross/00236.jpg": {
+      "sha256": "abd360751887e4976525f0f1d72fd627da35f03bc419c5f673ae41a16349db9b",
+      "size_bytes": 17755
+    },
+    "clips/hook_ross/00237.jpg": {
+      "sha256": "8439bd1928937409148288e4dfd157ba55564807f00704dc3d3d8a6e7c91e4e6",
+      "size_bytes": 17688
+    },
+    "clips/hook_ross/00238.jpg": {
+      "sha256": "4825a1a6991fec2c562c3a389a34e7445de76a03e326e65dbfe74349e507acc3",
+      "size_bytes": 17538
+    },
+    "clips/hook_ross/00239.jpg": {
+      "sha256": "dc9c43a692f7be1223790ab1727d2e0f194abaf1de53c5a17f082ca5a07601d3",
+      "size_bytes": 17911
+    },
+    "clips/hook_ross/00240.jpg": {
+      "sha256": "25970076a6861e002da1ce96be55b0e5d1ed583910fa5ac329346e6b29f7d0cc",
+      "size_bytes": 17670
+    },
+    "clips/hook_ross/00241.jpg": {
+      "sha256": "7fcff9bad0c093e54032949bf2e68f3acc2fb5d029116c65a6baac75f554fc04",
+      "size_bytes": 17828
     },
     "clips/movie10_bourne/00001.jpg": {
       "sha256": "a370a261bc2a657370b74259d170a0cd92bae565b343446eb991ae86e5535791",
@@ -37784,6 +38936,10 @@
       "sha256": "9537529b019558a2c1477c2cf5a7a408d685d61396f6ad24901e1fc9fb56120a",
       "size_bytes": 2193
     },
+    "review/hook.png": {
+      "sha256": "9a6f36c669bcea6e91bf721422ebc536610fdfc9194860678aefef029f74ab3e",
+      "size_bytes": 899100
+    },
     "scenes/algonauts.mp4": {
       "sha256": "ae050326c4bfd7238128e6a3f8b1be8fa9cdf0caa48275b53e75ab4f9a28f149",
       "size_bytes": 2211416
@@ -37797,8 +38953,8 @@
       "size_bytes": 3753854
     },
     "scenes/hook.mp4": {
-      "sha256": "d0c7c926912ed9b03df6f93c0c6f6b814cc5a80da6503ac27299ac059945fed9",
-      "size_bytes": 3065448
+      "sha256": "62b473af2439e17572ad4b113e6561994f0eb547c21efdc0b70dfec01b05a5d6",
+      "size_bytes": 4126198
     },
     "scenes/landscape.mp4": {
       "sha256": "ea7c144742b28dff8e2cab332130797a1c389928409bcaa54c150a55108728db",
@@ -37997,8 +39153,8 @@
       "size_bytes": 1711533
     },
     "video.mp4": {
-      "sha256": "b9bfc1274ae6df98501fa3a116337cd43223bb44a7f98cbe5a26af4753ce7bbb",
-      "size_bytes": 33070807
+      "sha256": "57596e3886d96f10c5c2793ea072fcf71646a1a36cf2d547c850a5788bb0b450",
+      "size_bytes": 34155548
     },
     "voice/algonauts.json": {
       "sha256": "c49439d6d818d7840e957098f56e2b5c0b190d8414a58154a95d0dc62a1b7de5",
@@ -38025,12 +39181,12 @@
       "size_bytes": 1579886
     },
     "voice/hook.json": {
-      "sha256": "73c2710cf51a0defb4629dc2771b9d12d60f9adc636a42a87a9def853996042e",
+      "sha256": "4413365c7023b07866e0e694cad02adaf48c643ed1b0d7b87eea1edffb624d05",
       "size_bytes": 1831
     },
     "voice/hook.wav": {
-      "sha256": "b6c1cd9ae6861e68982d0e64f412acb208adb9d4198b0b94da1fafc5646b6bba",
-      "size_bytes": 614994
+      "sha256": "43bff56386eb50b0a3758d7a6d6eb1a76b4ba1cd21687d7ceb48b03039ddd27b",
+      "size_bytes": 768594
     },
     "voice/landscape.json": {
       "sha256": "7c1921d9289e6607c7e016658b4d4baffc7b13265a4e2cb8e853f0e04b4e1f52",
@@ -38097,10 +39253,10 @@
       "size_bytes": 1192120
     }
   },
-  "recorded_at": "2026-12-14T04:18:27+00:00",
+  "recorded_at": "2026-12-14T14:44:35+00:00",
   "repository": {
     "branch": "full-video-scenes",
-    "commit": "37c6c6bc8f17f696cb45288f3accb6c8324fd32a",
+    "commit": "973d01f436b2d04fbe37d2da6186f2337272d7df",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"
