@@ -4,7 +4,7 @@ import json
 import subprocess
 from pathlib import Path
 
-from analysis.mri import mri_intro
+from analysis.mri import mri_intro, plain_intro
 from analysis.voice import RATE, read_audio, write_wav
 
 
@@ -248,7 +248,9 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     `music_gain_db`, with a fade of `fade_in_s` at the start of the video and of `fade_out_s` at
     its end. With `music["intro"]`, the video opens instead on the sound of a scanner
     (`analysis.mri.mri_intro`), fading in over `fade_in_s`, speeding up and swelling to its
-    apex at `intro_apex`, where it stops and its echo dies away. Its loudness up to the apex is
+    apex at `intro_apex`, where it stops and its echo dies away; with `intro.plain`, the
+    recording alone, low under the voice and opening up when it stops, then fading out
+    (`analysis.mri.plain_intro`). Its loudness up to the apex is
     brought to `lufs`, then it follows `intro.level_db`; it is not turned down under the voice.
     The track is silent until the start of the scene of its first cue, and fades in from there
     over `fade_in_s`. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
@@ -270,7 +272,12 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     if intro:
         enter = timeline["scenes"][music["cues"][0]["scene"]]["start_s"]
         apex = intro_apex(timeline, music)
-        shaped, level = mri_intro(apex, intro)
+        if intro.get("plain"):
+            hook = timeline["scenes"][intro["apex"]["scene"]]
+            voice_end = hook["start_s"] + hook["lines"][-1]["end_s"]
+            shaped, level = plain_intro(apex, intro, voice_end, music["ramp_s"])
+        else:
+            shaped, level = mri_intro(apex, intro)
         m = min(n, shaped.size)
         body = shaped[:round(apex * RATE)]
         sound = np.zeros(n, np.float32)

@@ -35,6 +35,9 @@
 #   display     [width, height] the stimulus is shown at, in square pixels
 #   scaling     how the stimulus is brought to that size: lanczos (default), or neighbor for the
 #               pixel art of a game enlarged by a whole factor (optional)
+#   blend       average this many consecutive source frames into each frame (optional, default
+#               1): 2 for a 60 Hz game whose sprites blink on alternate frames, which 30 fps
+#               would otherwise show as gone
 #   label       the name written with the shot (optional)
 #
 # Every number said here has a line in notes/claims.md; `invoke verify` checks the digits.
@@ -54,8 +57,8 @@ scenes:
     lines:
       - text: Six people. One MRI scanner. One or two scans a week. For more than five years.
         anchors: [Six, scanner, scans, years]
-        # The scanner of the opening peaks just after "years" and stops (music.intro.apex);
-        # its echo dies away in this pause, before the title line.
+        # The scanner of the opening peaks in this pause, 1.2 s after "years", and stops (music.intro.apex);
+        # its echo or fade-out ends in it, before the title line.
         pauseAfterMs: 1800
     # A viewer per participant: three shots of `group` left (the female participants, per the
     # CNeuroMod documentation: sub-03, sub-04, sub-06) and three of group right (the male
@@ -149,15 +152,14 @@ scenes:
     lines:
       - text: Most datasets either scan many people briefly, or go deep in a single domain.
         anchors: [many, deep]
-      - text: CNeuroMod goes deep and wide.
-        tts: C NeuroMod goes deep and wide.
+      - text: CNeuroMod goes deep, and across many domains.
+        tts: C NeuroMod goes deep, and across many domains.
         anchors: [CNeuroMod]
+        pauseAfterMs: 300
       - text: Each participant was scanned for 183 hours on average.
         tts: Each participant was scanned for one hundred and eighty-three hours on average.
         anchors: ["183", average]
-      - text: >-
-          Those hours of experiments span many domains: movies, stories, videogames,
-          taskscapes and localizers.
+      - text: Those hours of experiments span movies, stories, videogames, taskscapes and localizers.
         anchors: [movies, stories, videogames, taskscapes, localizers]
         pauseAfterMs: 800
 
@@ -275,6 +277,7 @@ scenes:
         from_line: 2
         display: [960, 896]
         scaling: neighbor
+        blend: 2
       game_mariostars:
         label: Super Mario All-Stars
         stimuli: mariostars_bundle
@@ -379,6 +382,7 @@ scenes:
         start_s: 270.6
         display: [480, 448]
         scaling: neighbor
+        blend: 2
 
   algonauts:
     title: Algonauts

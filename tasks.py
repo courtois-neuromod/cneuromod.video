@@ -519,7 +519,7 @@ def run_clips(c, scene=None, smoke=False):
                 continue
             extract_clip(s["stimulus_file"], s["clip_dir"], float(s["start_s"]),
                          s["n_frames"], video["fps"], s["display"],
-                         scaling=s.get("scaling", "lanczos"))
+                         scaling=s.get("scaling", "lanczos"), blend=s.get("blend", 1))
             print(f"✂️  {s['clip_dir']} ({s['n_frames']} frames)")
 
 @task(help={

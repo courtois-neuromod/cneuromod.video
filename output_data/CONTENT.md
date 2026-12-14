@@ -21,7 +21,8 @@ Once the pipeline has run:
   `invoke run-audio`; with the music of `music.track` under it, in stereo, when one is set, laid by `music.cues` and `music.repeat`. With `music.intro`, the video opens on the
   sound of a scanner running an EPI sequence (`analysis/mri.py`): synthesised, then the shots
   of a recording of the CNeuroMod scanner (`music.intro.recorded`), swelling to an
-  apex after the hook line, and the track comes in at its first cue. The
+  apex after the hook line (with `music.intro.plain`, as now: the recording alone, low under
+  the voice and opening up when it stops), and the track comes in at its first cue. The
   current track is not cleared for reuse: the file and the video are drafts.
 - `video.mp4` — the scenes joined in storyboard order, with `audio.wav` as sound (AAC), by
   `invoke run-video`.

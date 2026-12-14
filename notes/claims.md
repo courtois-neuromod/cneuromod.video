@@ -30,7 +30,8 @@ Bellec where a row says so):
 | Most datasets scan many people briefly | landscape | paper `intro.md` | "Classical large-scale neuroimaging initiatives have been designed for breadth" |
 | Or go deep in a single domain | landscape | paper `intro.md` | "each tends to optimize for depth within one specific cognitive domain, such as vision, language, or audition" |
 | 183 hours per participant on average | landscape | STATS `fmri_per_subject_h` | 183 (953 h in total) |
-| Those hours of experiments span many domains: movies, stories, videogames, taskscapes and localizers | landscape | paper `intro.md`, and its table of categories | "all of these domains, from movies and stories to videogames, taskscapes and localizers, were sampled in the same individuals"; the table has a sixth category, Others (anatomical, auditory and hardware validation data), which is not said |
+| CNeuroMod goes deep, and across many domains | landscape | paper `intro.md`, abstract | "many hours of their brain and behavioural data, across many cognitive domains"; wording by Lune Bellec, 2026-12-14, replacing "deep and wide" |
+| Those hours of experiments span movies, stories, videogames, taskscapes and localizers | landscape | paper `intro.md`, and its table of categories | "all of these domains, from movies and stories to videogames, taskscapes and localizers, were sampled in the same individuals"; the table has a sixth category, Others (anatomical, auditory and hardware validation data), which is not said |
 | The largest part is movies | movies | STATS, fMRI per subject by category | Movies 74.2 h, Videogames 45.6 h, Taskscapes 37.7 h, Stories 14.3 h, Localizers 10.6 h |
 | About 60 hours of Friends per participant | movies | STATS, `friends`, fMRI per subject | 61.9 h |
 | Brain on the same clock as a video | movies | paper `data_overview.md`, friends | "brain responses synchronized to visual frames, audio samples and time-stamped transcripts" |

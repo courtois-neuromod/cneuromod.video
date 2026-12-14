@@ -57,8 +57,9 @@ Hugging Face on first use.
   opens on the sound of a scanner (`music.intro`): an EPI sequence synthesised from its gradient
   waveform (`analysis/mri.py`), giving way to the shots of a recording of the CNeuroMod scanner
   running the BOLD sequence (CC0, by the CNeuroMod team) laid on the same clock, with a low-pass that wobbles once a TR and opens wider TR by TR.
-  It speeds up and swells to an apex just after the hook line, stops, and its echo dies away
-  in the pause before the title line. `run-video` joins the scenes in storyboard order with that sound. The current track
+  It speeds up and swells to an apex in the pause after the hook line, stops, and its echo dies
+  away before the title line. With `music.intro.plain` (the current setting) it is the recording
+  alone, low under the voice and opening up when it stops, then fading out. `run-video` joins the scenes in storyboard order with that sound. The current track
   is not cleared for reuse, so the video that carries it is a draft; set `music.track` to null
   for the narration alone.
 

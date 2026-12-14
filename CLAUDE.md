@@ -59,9 +59,11 @@ uv run invoke clean         # remove computed outputs, never source_data/
   video opens on the sound of a scanner (`music.intro`, `analysis/mri.py`): synthesised from an
   EPI gradient waveform, blended (`music.intro.recorded`) with the shots of a recording of the
   CNeuroMod scanner running the BOLD sequence (`files.scanner`, CC0, by the CNeuroMod team),
-  laid on the same clock. No other recording. It speeds up and swells to an apex just after
-  the last word of the hook (`music.intro.apex`), stops, and its echo dies away in the pause
-  after that line (its `pauseAfterMs`).
+  laid on the same clock. No other recording. It speeds up and swells to an apex in the pause
+  after the last word of the hook (`music.intro.apex`, within its `pauseAfterMs`), stops, and
+  its echo dies away before the next line. With `music.intro.plain` it is the recording
+  alone, low under the voice and opening up
+  when it stops, then fading out.
   After a change of `music:`: `clean-audio`, then `run`. The
   current track is not cleared for reuse: a video that carries it is a draft, not to be published.
 - The `edge` voice backend sends the text of the script to an online service. Keep anything that

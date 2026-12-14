@@ -31,7 +31,7 @@ const VIOLET = "#b79cf2";
 const CNEUROMOD = "CNeuroMod";
 // A dataset is "broad" from this many participants, "deep" from this many hours per
 // participant. These only choose a colour; the positions are the data.
-const BROAD_FROM = 30;
+const BROAD_FROM = 15;
 const DEEP_FROM = 10;
 // Datasets named on the chart, per group (the others keep their dot).
 const NAMED = 3;

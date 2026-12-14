@@ -11,6 +11,9 @@ clock, its share of the sound going from `intro.recorded[0]` to `intro.recorded[
 apex. A low-pass that opens and closes once a TR, wider TR by
 TR, a sub knock on each TR and a short echo make the wobble that leads to the drop.
 
+With `intro.plain` (`plain_intro`), none of that: the recording alone, played as it is, low
+under the voice and opening up when the voice stops, then faded out at the apex.
+
 Nothing is typed in seconds of the video: the TR is the length of the opening divided by the
 whole number of TRs nearest `intro.tr_s`, so the last TR ends on the drop.
 """
@@ -101,12 +104,45 @@ def intro_phase(duration_s, intro, n=None):
     return n_tr * (u + k * u ** 3 / 3) / (1 + k / 3)
 
 
+def plain_intro(duration_s, intro, open_s, ramp_s):
+    """
+    The opening sound with `intro.plain`: the recording of the scanner (`intro.recording`)
+    played as it is, from the first gap between two of its shots, and faded out over
+    `intro.tail_s` from `duration_s`. No speed-up, no synthesis, no wobble, no echo. Its level,
+    `intro.level_db` = `[start, under, open]` in dB: from `start` to `under` at `open_s` (when
+    the voice stops), rising with the square of the time, so it stays low under the words; then
+    up to `open` in `ramp_s`, as the music opens in a pause, and held there. Returns
+    `(sound, level_db)` as `mri_intro` does.
+    """
+    if not intro.get("recording"):
+        raise RuntimeError("music.intro.plain needs music.intro.recording.")
+    cuts = _recorded_shots(intro["recording"], intro["tr_s"], intro["shots"])
+    rec = np.concatenate(cuts)
+    n, tail = round(duration_s * RATE), round(intro["tail_s"] * RATE)
+    if rec.size < n + tail:
+        raise RuntimeError(f"{intro['recording']}: {rec.size / RATE:.2f} s of shots, the opening "
+                           f"needs {(n + tail) / RATE:.2f} s.")
+    sound = rec[:n + tail].copy()
+    sound[n:] *= np.linspace(1, 0, tail)
+    if len(intro["level_db"]) != 3:
+        raise RuntimeError("music.intro.level_db: with `plain`, give [start, under, open].")
+    lo, under, hi = intro["level_db"]
+    if not 0 < open_s < duration_s:
+        raise RuntimeError(f"music.intro: the voice stops at {open_s:.2f} s, not before the apex.")
+    t = np.arange(n + tail) / RATE
+    rise = lo + (under - lo) * np.clip(t / open_s, 0, 1) ** 2
+    jump = np.clip((t - open_s) / max(ramp_s, 1e-6), 0, 1)
+    level = rise + (hi - under) * jump
+    return (sound / np.abs(sound).max()).astype(np.float32), level
+
+
 def mri_intro(duration_s, intro, seed=0):
     """
     The opening sound: its apex at `duration_s`, where it stops; then the echo of its last
     TRs dies away over `intro.tail_s`. Returns `(sound, level_db)`: mono float32 samples at
     RATE, `duration_s + tail_s` long, and the level to play them at along the way, in dB (from
-    `intro.level_db[0]` to `intro.level_db[1]` at the apex, rising faster and faster).
+    `intro.level_db[0]` to the last value of `intro.level_db` at the apex, rising faster and
+    faster; a middle value, used by `plain_intro`, is ignored).
 
     `intro` holds `tr_s`, `speedup` (see `intro_phase`), `shots` (excitations a TR), `esp_ms`
     (echo spacing), `n_echo` (echoes in a readout train) and `cutoff_hz` (`[closed, open]`:
@@ -154,7 +190,7 @@ def mri_intro(duration_s, intro, seed=0):
     since = t - knocks[np.floor(phase).astype(int)]
     sub = np.sin(2 * np.pi * 55 * since * (1 - 0.3 * since)) * np.exp(-since / 0.18)
     dry = wob / np.abs(wob).max() + 0.35 * sub * (0.3 + 0.7 * u)
-    lo, hi = intro["level_db"]
+    lo, hi = intro["level_db"][0], intro["level_db"][-1]
     level = lo + (hi - lo) * u ** 3
     dry *= np.clip((duration_s - t) / 0.03, 0, 1)
 
