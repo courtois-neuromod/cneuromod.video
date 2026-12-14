@@ -82,17 +82,23 @@ music:
   # its share of the sound goes from `recorded[0]` to `recorded[1]` at the apex, the rest
   # being the synthesis (null: the synthesis alone). The low-pass of the wobble goes
   # from `cutoff_hz[0]` (on each TR) to `cutoff_hz[1]` (mid-TR, last TR). Its level goes from
-  # `level_db[0]` to `level_db[1]` at the apex, in dB from the narration's loudness.
+  # `level_db[0]` to its last value at the apex, in dB from the narration's loudness.
+  # `plain: true` drops all of that but the recording and the level: the recording played as
+  # it is, then faded out over `tail_s` from the apex (no echo). Its `level_db` is then
+  # [start, under, open]: from `start` to `under` as the last word of the hook ends (with the
+  # square of the time, low under the words), then up to `open` in `ramp_s`, as the music
+  # opens in a pause, held to the apex.
   intro:
-    apex: {scene: hook, after_s: 0.3}
+    plain: true
+    apex: {scene: hook, after_s: 1.2}
     tr_s: 1.49
     speedup: 3
     shots: 15
     esp_ms: 0.56
     n_echo: 64
     cutoff_hz: [150, 5450]
-    level_db: [-14, 3]
-    tail_s: 1.2
+    level_db: [-16, -8, 0]
+    tail_s: 0.6
     recording: source_data/scanner/cneuromod_fmri.wav
     recorded: [0.0, 1.0]
   # Level of the music, in dB relative to the narration (both at `voice.loudness_lufs`

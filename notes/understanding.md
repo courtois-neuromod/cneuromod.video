@@ -8,7 +8,7 @@ Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains
 
 Six people were each scanned for about 183 hours of fMRI over more than five years, across 23
 datasets in six cognitive categories, with physiology, eye tracking and actions recorded on the same
-clock. No other resource is this deep per person and this wide across kinds of experience at once.
+clock. No other resource is this deep per person and across this many domains at once.
 
 ## Why it matters
 
