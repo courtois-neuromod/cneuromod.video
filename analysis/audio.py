@@ -104,43 +104,60 @@ def _ffmpeg_stereo(samples, *args):
 
 def music_plan(timeline, music):
     """
-    How the track is laid under the video, from the two `cues` of `music` (a time in the track
-    and the scene whose start it falls on) and its `repeat` (`[from_s, to_s]`: on reaching
-    `to_s` the track jumps back to `from_s`, once; null for none).
+    How the track is laid under the video, from the `cues` of `music` (two or more, in order: a
+    time in the track and the scene whose start it falls on) and its `repeat` (`[from_s, to_s]`:
+    on reaching `to_s` the track jumps back to `from_s`, once; null for none).
 
-    The track, with its repeat, is played at the one speed that brings each cue onto the start
-    of its scene: `tempo` (1 is the track's own speed, below 1 slower; the pitch is kept).
-    Returns `{start_s, tempo, repeat}`: `start_s` is where the video starts in the track,
-    counted along the track with its repeat (before the repeat, the track's own clock).
+    Between two cues the track is played at the one speed that brings both onto their scenes
+    (1 is the track's own speed, below 1 slower; the pitch is kept); before the first cue and
+    after the last, at the speed of the nearest stretch. Times are counted along the track with
+    its repeat (the track's own clock before the repeat, `to_s - from_s` later after it).
+    Returns `{start_s, segments, repeat}`: `start_s` is where the video starts in the track,
+    and each segment `{video_s, track_s, tempo}` starts at `video_s` in the video and
+    `track_s` in the track, and runs to the next one.
     """
-    (a, b) = music["cues"]
+    cues = music["cues"]
+    if len(cues) < 2:
+        raise RuntimeError("music.cues: give at least two cues.")
     starts = {k: s["start_s"] for k, s in timeline["scenes"].items()}
-    for cue in (a, b):
+    for cue in cues:
         if cue["scene"] not in starts:
             raise RuntimeError(f"music.cues: no scene '{cue['scene']}' in the storyboard.")
     repeat = music.get("repeat")
-    extra = 0.0
-    if repeat:
-        lo, hi = repeat
-        if not a["track_s"] <= lo < hi <= b["track_s"]:
-            raise RuntimeError("music.repeat must lie between the two music.cues.")
-        extra = hi - lo
-    span_video = starts[b["scene"]] - starts[a["scene"]]
-    if span_video <= 0:
-        raise RuntimeError("music.cues: the second cue's scene must come after the first's.")
-    tempo = (b["track_s"] + extra - a["track_s"]) / span_video
-    start = a["track_s"] - tempo * starts[a["scene"]]
+    points = []
+    for cue in cues:
+        t = cue["track_s"]
+        if repeat:
+            lo, hi = repeat
+            if lo < t < hi:
+                raise RuntimeError(f"music.cues: the cue at {t} s falls inside music.repeat.")
+            t += (hi - lo) if t >= hi else 0.0
+        points.append((starts[cue["scene"]], t))
+    if repeat and not any(a <= repeat[0] and repeat[1] + (repeat[1] - repeat[0]) <= b
+                          for (_, a), (_, b) in zip(points, points[1:])):
+        raise RuntimeError("music.repeat must lie between two music.cues.")
+    segments = []
+    for (v0, t0), (v1, t1) in zip(points, points[1:]):
+        if v1 <= v0 or t1 <= t0:
+            raise RuntimeError("music.cues: each cue must come after the one before it, in the "
+                               "track and in the video.")
+        segments.append({"video_s": v0, "track_s": t0, "tempo": (t1 - t0) / (v1 - v0)})
+    first = segments[0]
+    start = first["track_s"] - first["tempo"] * first["video_s"]
     if start < 0 or (repeat and start >= repeat[0]):
         raise RuntimeError(f"music.cues put the start of the video at {start:.2f} s in the "
                            "track, before the track or after the start of music.repeat.")
-    return {"start_s": start, "tempo": tempo, "repeat": repeat}
+    segments[0] = {"video_s": 0.0, "track_s": start, "tempo": first["tempo"]}
+    return {"start_s": start, "segments": segments, "repeat": repeat}
 
 
-def music_bed(track, plan, duration_s, crossfade_s=0.05):
+def music_bed(track, plan, duration_s, crossfade_s=0.05, pad_s=1.0):
     """
     The music under a video of `duration_s` seconds, as `music_plan` lays it: stereo float32
-    samples at RATE. The jump of the repeat is a crossfade of `crossfade_s`; the tempo is
-    changed by rubberband, which keeps the pitch.
+    samples at RATE. The jump of the repeat is a crossfade of `crossfade_s`. Each segment is
+    changed in tempo by rubberband, which keeps the pitch, from an excerpt `pad_s` longer on
+    each side so the joins fall where rubberband has its full context; the segments are joined
+    by a crossfade of `crossfade_s`.
     """
     import numpy as np
 
@@ -156,20 +173,43 @@ def music_bed(track, plan, duration_s, crossfade_s=0.05):
         ramp = np.linspace(0, 1, 2 * half, dtype=np.float32)[:, None]
         seam = full[hi - half:hi + half] * (1 - ramp) + full[lo - half:lo + half] * ramp
         edited = np.concatenate([full[:hi - half], seam, full[lo + half:]])
-    first = round(plan["start_s"] * RATE)
-    # Enough of the track for the video at that tempo, and a little more for rubberband.
-    excerpt = edited[first:first + round((duration_s * plan["tempo"] + 1) * RATE)]
-    if abs(plan["tempo"] - 1) > 1e-6:
-        out, _ = _ffmpeg_stereo(
-            excerpt, "-af", f"rubberband=tempo={plan['tempo']:.6f}:transients=crisp",
-            "-f", "f32le", "-ac", "2", "-ar", str(RATE), "-")
-        excerpt = np.frombuffer(out, np.float32).reshape(-1, 2)
+    half = round(crossfade_s * RATE / 2)
+    segments = plan["segments"]
+    pieces = []
+    for k, seg in enumerate(segments):
+        v0 = seg["video_s"]
+        v1 = segments[k + 1]["video_s"] if k + 1 < len(segments) else duration_s
+        if v1 <= v0:
+            continue
+        tempo = seg["tempo"]
+        # The excerpt, from `pad_s` of track before the segment (less at the start of the track).
+        a = max(0, round((seg["track_s"] - pad_s) * RATE))
+        lead = round(seg["track_s"] * RATE) - a
+        excerpt = edited[a:round((seg["track_s"] + (v1 - v0) * tempo + pad_s) * RATE)]
+        if abs(tempo - 1) > 1e-6:
+            out, _ = _ffmpeg_stereo(
+                excerpt, "-af", f"rubberband=tempo={tempo:.6f}:transients=crisp",
+                "-f", "f32le", "-ac", "2", "-ar", str(RATE), "-")
+            excerpt = np.frombuffer(out, np.float32).reshape(-1, 2)
+        skip = round(lead / tempo)
+        # Each piece overlaps the next by a crossfade, centred on the join.
+        b0 = max(0, skip - (half if pieces else 0))
+        n_piece = round((v1 - v0) * RATE) + (half if pieces else 0) + half
+        piece = excerpt[b0:b0 + n_piece]
+        if len(piece) < round((v1 - v0) * RATE):
+            raise RuntimeError(
+                f"{track} laid by music.cues ends before the video ({duration_s:.1f} s): "
+                "take a longer track.")
+        pieces.append(piece)
+    bed = pieces[0]
+    ramp = np.linspace(0, 1, 2 * half, dtype=np.float32)[:, None]
+    for piece in pieces[1:]:
+        seam = bed[-2 * half:] * (1 - ramp) + piece[:2 * half] * ramp
+        bed = np.concatenate([bed[:-2 * half], seam, piece[2 * half:]])
     n = round(duration_s * RATE)
-    if len(excerpt) < n:
-        raise RuntimeError(
-            f"{track} laid by music.cues lasts {len(excerpt) / RATE:.1f} s past the start of "
-            f"the video, less than the video ({duration_s:.1f} s): take a longer track.")
-    return excerpt[:n].copy()
+    if len(bed) < n:
+        bed = np.concatenate([bed, np.zeros((n - len(bed), 2), np.float32)])
+    return bed[:n].copy()
 
 
 def mix_music(timeline, narration, music, lufs, true_peak=-1.5):

@@ -55,7 +55,8 @@ def load_jobs(c, scene=None, smoke=False):
     Each job is one scene of the video, drawn by its `page` (scenes/js/<page>.js; `placeholder`
     when the scene names none) for the length the timeline gives it (`analysis/timeline.py`):
     `id`, `page`, `title`, `picture`, `n_frames`, `duration_s`, `lines`, `anchors`, `shots`,
-    `sprites`, `tables`, `maps`, `assets` and `scene_file`, where its video goes.
+    `sprites`, `tables`, `maps`, `assets`, `music_credit` (`music.credit` when a `music.track`
+    is set, else None, for the page that credits it) and `scene_file`, where its video goes.
 
     `tables` maps the names a scene gives its tables to the folders of the assets they name
     under `files:` (`{name: Path}`), for a page that draws a chart from them; `maps` does the
@@ -77,6 +78,8 @@ def load_jobs(c, scene=None, smoke=False):
     video = c.config.get("video")
     fps = video["fps"]
     files = c.config.get("files")
+    music = c.config.get("music")
+    music_credit = music.get("credit") if music.get("track") else None
     out = Path(c.config.get("output_data_dir"))
     if smoke:
         out = out / "smoke"
@@ -137,6 +140,7 @@ def load_jobs(c, scene=None, smoke=False):
                        for name, asset in (spec.get("assets") or {}).items()},
             "sprites": {sprite_id: {**sprite, "file": Path(files["sprites"]["output_file"]) / sprite["file"]}
                         for sprite_id, sprite in (spec.get("sprites") or {}).items()},
+            "music_credit": music_credit,
             "scene_file": out / "scenes" / f"{scene_id}.mp4",
         })
     if scene and not jobs:

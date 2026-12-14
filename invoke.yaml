@@ -55,10 +55,15 @@ music:
   # for. Do not publish a video that carries it before it is granted.
   track: source_data/music/razorgirl.flac
   # Where the music meets the picture: a time in the track (seconds, on the track's own clock)
-  # falls on the start of a scene. The track is played at the one speed that brings both cues
-  # onto their scenes (rubberband, the pitch kept); that speed and where the video starts in
-  # the track follow from the timeline, never typed.
+  # falls on the start of a scene. Between two cues the track is played at the one speed that
+  # brings both onto their scenes (rubberband, the pitch kept); those speeds and where the
+  # video starts in the track follow from the timeline, never typed. The track is in 4/4 at
+  # about 149 bpm (a bar of 1.611 s).
   cues:
+    # The wobble that leads to the drop opens the video, on its first downbeat, slowed down.
+    - {track_s: 38.67, scene: hook}
+    # The break before the drop (the music falls to near silence) under the title, stretched.
+    - {track_s: 43.88, scene: title}
     - {track_s: 45.10, scene: encoding}   # the drop, as the title ends
     - {track_s: 135.40, scene: credits}   # the breakdown, as the credits start
   # A stretch of the track played twice, to fill the time between the cues near the track's
@@ -68,8 +73,8 @@ music:
   # Level of the music, in dB relative to the narration (both at `voice.loudness_lufs`
   # before): while a line is said, and in a silence longer than `min_gap_s` seconds or in a
   # scene with no line.
-  under_db: -13
-  open_db: -6
+  under_db: -9
+  open_db: -2
   min_gap_s: 1.5
   # Time to go from one level to the other, in seconds.
   ramp_s: 0.6

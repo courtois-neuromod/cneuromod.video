@@ -3,7 +3,8 @@
 //
 // Nothing is typed in but the layout and the line about the funders: the authors are read from
 // the asset `authors` (`{authors: [name]}`, written by `fetch-authors` from the paper), the
-// logos from the asset `logos` (the content of the cneuromod.ca site). The authors fill
+// logos from the asset `logos` (the content of the cneuromod.ca site), and the credit of the
+// music, at the foot, from `config.music_credit` (`music.credit` in invoke.yaml). The authors fill
 // COLUMNS columns, each read from the top, at the largest size at which every name fits.
 //
 // The scene has no line, so no caption band: the page draws on the whole frame (see main.js).
@@ -25,7 +26,7 @@ const INSTITUTIONS = [["about/about/logo_udem_white.png", 104], ["about/about/lo
 const HEAD = { logoY: 64, urlY: 236, urlSize: 52 };
 // The authors: the box of their columns, and the sizes their names may take.
 const AUTHORS = { x: 190, y: 300, w: 1540, h: 470, columns: 4, gap: 40, size: [22, 32] };
-const FOOT = { textY: 846, textSize: 30, logoY: 884, gap: 90 };
+const FOOT = { textY: 846, textSize: 30, logoY: 884, gap: 90, creditY: 1036, creditSize: 22 };
 
 async function logo(base, [file, h]) {
   const img = await image(`${base}${file}`);
@@ -67,6 +68,8 @@ export async function load(config, canvas) {
   const neuromod = await logo(base, NEUROMOD);
   const institutions = await Promise.all(INSTITUTIONS.map((entry) => logo(base, entry)));
   const bottom = FOOT.logoY + Math.max(...institutions.map((l) => l.h));
+  if (config.music_credit && bottom > FOOT.creditY - FOOT.creditSize - 12)
+    throw new Error(`the logos of the credits page reach ${bottom} px, over the credit of the music`);
   if (bottom > config.height - 40) throw new Error(`the credits page draws down to ${bottom} px, the frame is ${config.height} px tall`);
   return { config, g, authors, size, neuromod, institutions };
 }
@@ -92,6 +95,9 @@ export async function draw(state, { tau }) {
   for (const l of institutions) {
     g.drawImage(l.img, x, FOOT.logoY, l.w, l.h);
     x += l.w + FOOT.gap;
+  }
+  if (config.music_credit) {
+    label(g, config.music_credit, W / 2, FOOT.creditY, { size: FOOT.creditSize, color: MUTED, align: "center" });
   }
   g.restore();
 }

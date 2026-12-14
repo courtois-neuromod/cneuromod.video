@@ -52,9 +52,9 @@ uv run invoke clean         # remove computed outputs, never source_data/
 - The video has no stimulus sound. Never read an audio track from a stimulus.
 - The music under the narration is set by `music:` in `invoke.yaml` and mixed by `run-audio`
   (`analysis/audio.py`): it is turned down while a line is said, from the line times of the voice
-  files, never from typed times. Where the track sits is set the same way: `music.cues` pin two
-  moments of the track to the start of two scenes, and the speed and start follow from the
-  timeline (a `music.repeat` fills the gap near the track's own tempo). After a change of `music:`: `clean-audio`, then `run`. The
+  files, never from typed times. Where the track sits is set the same way: `music.cues` pin
+  moments of the track to the start of scenes, and the speed between two cues and the start
+  follow from the timeline (a `music.repeat` fills the gap near the track's own tempo). After a change of `music:`: `clean-audio`, then `run`. The
   current track is not cleared for reuse: a video that carries it is a draft, not to be published.
 - The `edge` voice backend sends the text of the script to an online service. Keep anything that
   is not meant to be public out of the narration while that backend is in use.

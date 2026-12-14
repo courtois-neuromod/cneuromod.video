@@ -51,9 +51,9 @@ Hugging Face on first use.
 - `run-audio` places the voice of each scene on the timeline and brings the whole to
   `voice.loudness_lufs`, then puts the music of `music.track` under it (`music:` in
   `invoke.yaml`): at `under_db` while a line is said, at `open_db` in a longer silence and on the
-  credits. The track is laid by `music.cues`: two moments of the track, each on the start of a
-  scene, with one stretch of it played twice (`music.repeat`) and the whole at the one speed
-  that brings both cues on time (pitch kept). `run-video` joins the scenes in storyboard order with that sound. The current track
+  credits. The track is laid by `music.cues`: moments of the track, each on the start of a
+  scene, with one stretch of it played twice (`music.repeat`), each stretch between two cues
+  at the one speed that brings both on time (pitch kept). `run-video` joins the scenes in storyboard order with that sound. The current track
   is not cleared for reuse, so the video that carries it is a draft; set `music.track` to null
   for the narration alone.
 

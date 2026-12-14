@@ -78,6 +78,7 @@ def scene_config(job, video):
         # An asset is a folder, or a file when its path has an extension.
         "assets": {name: f"/{Path(path).as_posix()}" + ("" if Path(path).suffix else "/")
                    for name, path in job["assets"].items()},
+        "music_credit": job.get("music_credit"),
         "fps": video["fps"],
         "width": video["width"],
         # Bottom of what a scene may draw on: the band below is kept for the captions.

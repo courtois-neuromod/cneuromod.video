@@ -54,7 +54,7 @@ scenes:
     lines:
       - text: Six people. One MRI scanner. One or two scans a week. For more than five years.
         anchors: [Six, scanner, scans, years]
-        pauseAfterMs: 400
+        pauseAfterMs: 200
     # A viewer per participant: three shots of `group` left (the female participants, per the
     # CNeuroMod documentation: sub-03, sub-04, sub-06) and three of group right (the male
     # participants: sub-01, sub-02, sub-05), from the top, each with the run of the person
@@ -84,7 +84,8 @@ scenes:
     lines:
       - text: This is the Courtois NeuroMod dataset.
         anchors: [Courtois]
-        pauseAfterMs: 500
+        # The end of the break of the music, before the drop on the next scene.
+        pauseAfterMs: 600
 
   encoding:
     title: "Concept: encoding"
