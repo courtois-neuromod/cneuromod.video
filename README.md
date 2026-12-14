@@ -29,7 +29,14 @@ Hugging Face on first use.
 - `run-voice` makes the voice of each scene and times every word of it (`analysis/voice.py`):
   a scratch voice from edge-tts, the narrator's recording per scene
   (one file per scene under `source_data/narration/`), or no sound at all (`voice.backend`). Word times come from
-  faster-whisper, aligned to the script.
+  faster-whisper, aligned to the script. With the recording and `voice.fallback: edge`, a scene
+  not recorded yet keeps the scratch voice, at the speech level of the recordings.
+- `fetch-narration` cuts those recordings out of the narrator's raw files (`analysis/narration.py`):
+  `narration.cuts` in `invoke.yaml` names, per scene, a file and rough times around the take
+  to use. The steady noise of the room is turned down first (`narration.denoise_db`, measured in the
+  silences of each raw file). The cut is made in the silence near those times, levelled, then heard with
+  faster-whisper and compared with the script. Listen to the files: tone, breaths and clicks
+  are not checked.
 - The timeline (`analysis/timeline.py`) comes from the voice files: a scene lasts as long as its
   voice, and the anchors of its lines give the times of its visual beats. Nothing is timed by a
   typed duration, so replacing the scratch voice with the recording retimes the video. The one
@@ -42,7 +49,18 @@ Hugging Face on first use.
   on how fast the page draws. A scene with no page yet is drawn as a placeholder card: its title,
   the description of its picture and the caption being said.
 - `run-audio` places the voice of each scene on the timeline and brings the whole to
-  `voice.loudness_lufs`; `run-video` joins the scenes in storyboard order with that sound.
+  `voice.loudness_lufs`, then puts the music of `music.track` under it (`music:` in
+  `invoke.yaml`): at `under_db` while a line is said, at `open_db` in a longer silence and on the
+  credits. The track is laid by `music.cues`: moments of the track, each on the start of a
+  scene, with one stretch of it played twice (`music.repeat`), each stretch between two cues
+  at the one speed that brings both on time (pitch kept). Before the track comes in, the video
+  opens on the sound of a scanner (`music.intro`): an EPI sequence synthesised from its gradient
+  waveform (`analysis/mri.py`), giving way to the shots of a recording of the CNeuroMod scanner
+  running the BOLD sequence (CC0, by the CNeuroMod team) laid on the same clock, with a low-pass that wobbles once a TR and opens wider TR by TR.
+  It speeds up and swells to an apex just after the hook line, stops, and its echo dies away
+  in the pause before the title line. `run-video` joins the scenes in storyboard order with that sound. The current track
+  is not cleared for reuse, so the video that carries it is a draft; set `music.track` to null
+  for the narration alone.
 
 The scenes do not show the dashboards themselves. They read the same data (the bundle format of
 `cneuromod.dash.code`) and redraw its visualizations full-frame, with no borders or controls:
@@ -70,22 +88,27 @@ narration or a voice setting, `invoke clean-voice`, which removes everything tim
 | `fetch-logos` | Links the content of the cneuromod.ca site, for the logos of the credits (`--source PATH`) |
 | `fetch-sprites` | Writes the picture of a character per game, from a slide deck and a picture on disk (`--source PATH`: the deck) |
 | `fetch-authors` | Writes the title, the DOI and the authors of the paper, from its `index.md` (`--source PATH`) |
+| `fetch-narration` | Cuts the narrator's recording of each scene out of the raw recordings, turns its background noise down, levels it and compares it with the script (`--source PATH`: the folder of raw recordings; `--scene`) |
 | `fetch-title-art` | Writes the pictures of the title, algonauts and takeaway cards, from a slide deck, a picture on disk and two downloaded, from conp.ca and algonautsproject.com (`--source PATH`: the deck) |
+| `fetch-music` | Downloads the track of the music bed (`files.music`) to `source_data/music/` |
+| `fetch-scanner` | Copies the recording of the scanner (`files.scanner`) to `source_data/scanner/` (`--source PATH`, `--link`) |
 | `run` | `run-voice`, `run-clips`, `run-scenes`, `run-audio`, `run-video`; `--force` cleans first |
 | `run-voice` | Makes the voice and word times of each scene (`--scene`); `--dry-run` only prints lengths from reading speed |
 | `run-clips` | Cuts the stimulus frames of each shot (`--scene`, `--smoke`) |
 | `run-scenes` | Draws and encodes each scene (`--scene`, `--smoke`) |
 | `run-review` | Writes a contact sheet per scene, `output_data/review/` (`--scene`) |
-| `run-audio` | Joins the narration into `output_data/audio.wav` at `voice.loudness_lufs` |
-| `run-video` | Joins the scenes into `output_data/video.mp4`, with the narration (`--smoke`: silent) |
+| `run-audio` | Joins the narration into `output_data/audio.wav` at `voice.loudness_lufs`, with the music of `music.track` under it |
+| `run-video` | Joins the scenes into `output_data/video.mp4`, with the sound track (`--smoke`: silent) |
 | `run-smoke` | First second of every scene, end to end |
 | `verify` | Checks that code, config, data and docs agree, that the numbers said are in the ledger, and that the voice files match the script |
 | `clean` | Removes all computed outputs |
 | `clean-voice` | Removes the voice files and everything timed by them (clips, scenes, audio, video) |
 | `clean-clips`, `clean-scenes`, `clean-audio`, `clean-video` | Remove one step's outputs (and the video joined from them) |
-| `clean-source` | Removes the links to the source assets, and the sprites, authors, title pictures and taskscapes pictures written from theirs |
+| `clean-music` | Removes the track downloaded by `fetch-music` |
+| `clean-scanner` | Removes the recording copied by `fetch-scanner` |
+| `clean-source` | Removes the links to the source assets, and the sprites, authors, title pictures, taskscapes pictures and narration written from theirs |
 | `clean-friends-bundle`, `clean-friends-stimuli`, `clean-movie10-stimuli`, `clean-ood-stimuli`, `clean-shinobi-bundle`, `clean-mario-bundle`, `clean-mariostars-bundle`, `clean-mario3-bundle`, `clean-floc-site`, `clean-things-site`, `clean-comparison-tables`, `clean-cneuromod-tables`, `clean-logos` | Remove one asset's link |
-| `clean-sprites`, `clean-authors`, `clean-title-art`, `clean-things-pictures` | Remove what `fetch-sprites`, `fetch-authors`, `fetch-title-art` and `fetch-things-pictures` wrote |
+| `clean-sprites`, `clean-authors`, `clean-title-art`, `clean-things-pictures`, `clean-narration` | Remove what `fetch-sprites`, `fetch-authors`, `fetch-title-art`, `fetch-things-pictures` and `fetch-narration` wrote |
 
 ## Status
 
@@ -105,16 +128,16 @@ three parcels that vary most, a drawn network and its drawn prediction, then "Ma
 the icons of the categories as "Many kinds"; in `omni`, a run of Super Mario Bros. (sub-01)
 with its brain traces, a drawn gaze (no gaze is measured in the bundles), its pulse and
 breathing and its button presses on one clock, the loop from the actions back to the game, and
-the network renamed "Omnimodal model", which predicts every stream; `landscape` is Figure 1 of the paper drawn
+the network renamed "Omnimodal model", which predicts every stream, in the silence after the last line; `landscape` is Figure 1 of the paper drawn
 from its tables (hours per participant against participants, the broad datasets, then the deep
 ones, then CNeuroMod, each named by one word, as the narration is burned in below; then the CNeuroMod dot alone opens into its radar chart, and the
 categories of stimuli come beside it as icons, each lighting the axes of the chart its datasets
-contribute to; the number of datasets comes above them as it is said, then the
+contribute to; the number of datasets, which is not said, comes above them with the
 heading "Domains", and each category as the narration names it); `movies` opens on that last picture and keeps its movies icon,
 plays Friends (sub-03) small on the right, moves the frame to the left and adds the cortical
 surface, then the physiology streams, and ends on a mosaic that fills one clip at a time (the
 Friends seasons, the movie10 films and the ood segments whose files are on disk); `videogames`
-follows the same grammar: its icon comes large and lights up as the controller is named,
+follows the same grammar: its icon comes large and lights up as the participants are said to play,
 Shinobi III comes large beside it, then moves into its quadrant of a frame of four clips as the
 three others land (Super Mario Bros., Super Mario All-Stars, Super
 Mario Bros. 3), then the Super Mario Bros. clip (sub-01, World 1-1) stays with the level being
@@ -135,7 +158,7 @@ Friends, movie10 and ood, then dims as an arrow leads to the 2027 card, with the
 challenge and a character of each of its four games, which hops in from the right edge of the
 frame to its place, each year appearing as it is said; `credits` is a silent card on the whole
 frame, with the NeuroMod logo, cneuromod.ca, the authors of the paper, the funders and the logos
-of the two institutions; `takeaway` is three rows, each with a line: "Open data", the logo and
+of the two institutions; `takeaway` is three rows, each with a part of the narration: "Open data", the logo and
 the portal of the Canadian Open Neuroscience Platform, then the NeuroMod logo and cneuromod.ca; `title` is the title card: the NeuroMod mark in relief as a backdrop,
 the NeuroMod logo, the title of the paper and the address of its preprint, each with a word of
 the line. Not built yet: the narrator's recording and the cover. The line being said is burned into the

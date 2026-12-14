@@ -1,8 +1,8 @@
-// Scene "takeaway": the last spoken card. Three rows, one under the other, each with a line of
-// the narration: the data are open, where they are hosted and for whom, and the address.
+// Scene "takeaway": the last spoken card. Three rows, one under the other, each with a part
+// of the narration: the data are open, where they are hosted and for whom, and the address.
 //
 // The two logos come from the asset `art` (written by `fetch-title-art`). The words on the
-// frame are those of the narration, in short; every row comes with an anchor of its line
+// frame are those of the narration, in short; every row comes with an anchor of the narration
 // (config.anchors), never at a typed time.
 import { image } from "./bundle.js";
 import { anchor, label, since } from "./movies.js";
@@ -48,7 +48,7 @@ export async function load(config, canvas) {
     if (w > config.width - 2 * margin) throw new Error(`text does not fit: the ${what} row of the takeaway page is ${Math.round(w)} px wide`);
   }
   const t = {
-    open: anchor(config, "open"), host: anchor(config, "Canadian"),
+    open: anchor(config, "Five"), host: anchor(config, "Canadian"),
     purpose: anchor(config, "resource"), site: anchor(config, "cneuromod.ca"),
   };
   return { config, g, conp, neuromod, hostX: (config.width - hostW) / 2, siteX: (config.width - siteW) / 2, t };

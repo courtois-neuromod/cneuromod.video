@@ -5,7 +5,8 @@
 //
 // encoding: third scene of the video, with a clip of Friends. The brain of the person watching
 //           it and the activity measured are there from the start; then an artificial network,
-//           which predicts that activity; then the stimulus, which feeds both. Last: one
+//           which predicts that activity; then the stimulus, which feeds both. Last, what the
+//           voice calls a special kind of data: one
 //           person, many hours, many kinds of experience (the icons of the landscape scene,
 //           which comes next).
 // omni:     after the scenes that show the data, with a run of Super Mario Bros. The same
@@ -54,6 +55,8 @@ const ROW = { pad: 16, head: 42, foot: 10, names: 150 };
 // Seconds of the past a row with names shows; a row without shows more, at the same scale.
 const WINDOW_S = 8;
 const PARCELS = 3;
+// omni: how long after the last word said the model is renamed, so that it follows the loop.
+const AFTER_LOOP = 0.6;
 // The streams of the body that the narration names: the pulse and the breathing.
 const BODY = ["PPG", "RSP"];
 const TYPE = 26;   // the smallest type of the page
@@ -269,7 +272,7 @@ export async function load(config, canvas) {
     if (state.kindsY > BOTTOM - 10) throw new Error(`scene ${config.id}: no room under the clip for the kinds of experience`);
     state.beats = {
       network: anchor(config, "network"), predict: anchor(config, "predict"), sees: anchor(config, "sees"),
-      one: config.lines.at(-1).start_s, hours: anchor(config, "hours"), kinds: anchor(config, "kinds"),
+      one: config.lines.at(-1).start_s, hours: anchor(config, "special"), kinds: anchor(config, "data"),
     };
     return state;
   }
@@ -287,7 +290,9 @@ export async function load(config, canvas) {
   state.beats = {
     stimulus: anchor(config, "stimulus"), brain: anchor(config, "brain"), gaze: anchor(config, "gaze"),
     body: anchor(config, "body"), actions: anchor(config, "actions"), change: anchor(config, "change"),
-    omni: anchor(config, "omnimodal"),
+    // The model is renamed once the loop of the actions is drawn, in the silence that ends
+    // the scene: after the last word said.
+    omni: anchor(config, "screen") + AFTER_LOOP,
   };
   return state;
 }

@@ -168,7 +168,7 @@ export async function load(config, canvas) {
   if (wall.x < RIGHT.x || wall.y < RIGHT.y) throw new Error(`${index.concepts.length} concepts do not fit in the wall`);
 
   // The surface moves and the wall comes on the first line; each block on the line of its area.
-  const beats = { move: anchor(config, "densely"), wall: anchor(config, "thousands"), sort: blocks[0].t };
+  const beats = { move: anchor(config, "track"), wall: anchor(config, "thousands"), sort: blocks[0].t };
   if (blocks.some((block, n) => block.pile <= block.t || (n && block.t <= blocks[n - 1].pile))) throw new Error("the anchors of the areas are not in order");
 
   const place = (p) => ({ x: p.x, y: p.y, w: (p.h * surface.width) / surface.height, h: p.h });

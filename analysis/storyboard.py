@@ -14,8 +14,13 @@ def load_scenes(c):
 
     A scene with no line is silent and must say how long it lasts (`silence_s`); a scene
     with lines must not, as its length comes from its voice. `silence_s` is 0.0 for the latter.
+
+    `leadInMs` is the silence before the first line of a scene: `voice.lead_in_ms` for the first
+    scene with lines, so a player that is slow to start its sound does not cut the first word;
+    0 for every other scene.
     """
     pause_ms = c.config.get("voice")["pause_ms"]
+    lead_in_ms = int(c.config.get("voice").get("lead_in_ms") or 0)
     story = yaml.safe_load(Path(c.config.get("storyboard")).read_text())
     scenes = {}
     for scene_id, scene in story["scenes"].items():
@@ -38,7 +43,8 @@ def load_scenes(c):
                              "not from `silence_s`.")
         if not lines and silence <= 0:
             raise ValueError(f"Scene '{scene_id}' has no line: give its length as `silence_s`.")
-        scenes[scene_id] = {**scene, "lines": lines, "silence_s": silence}
+        lead = lead_in_ms if lines and not any(s["lines"] for s in scenes.values()) else 0
+        scenes[scene_id] = {**scene, "lines": lines, "silence_s": silence, "leadInMs": lead}
     return scenes
 
 
@@ -49,7 +55,8 @@ def load_jobs(c, scene=None, smoke=False):
     Each job is one scene of the video, drawn by its `page` (scenes/js/<page>.js; `placeholder`
     when the scene names none) for the length the timeline gives it (`analysis/timeline.py`):
     `id`, `page`, `title`, `picture`, `n_frames`, `duration_s`, `lines`, `anchors`, `shots`,
-    `sprites`, `tables`, `maps`, `assets` and `scene_file`, where its video goes.
+    `sprites`, `tables`, `maps`, `assets`, `music_credit` (`music.credit` when a `music.track`
+    is set, else None, for the page that credits it) and `scene_file`, where its video goes.
 
     `tables` maps the names a scene gives its tables to the folders of the assets they name
     under `files:` (`{name: Path}`), for a page that draws a chart from them; `maps` does the
@@ -71,6 +78,8 @@ def load_jobs(c, scene=None, smoke=False):
     video = c.config.get("video")
     fps = video["fps"]
     files = c.config.get("files")
+    music = c.config.get("music")
+    music_credit = music.get("credit") if music.get("track") else None
     out = Path(c.config.get("output_data_dir"))
     if smoke:
         out = out / "smoke"
@@ -131,6 +140,7 @@ def load_jobs(c, scene=None, smoke=False):
                        for name, asset in (spec.get("assets") or {}).items()},
             "sprites": {sprite_id: {**sprite, "file": Path(files["sprites"]["output_file"]) / sprite["file"]}
                         for sprite_id, sprite in (spec.get("sprites") or {}).items()},
+            "music_credit": music_credit,
             "scene_file": out / "scenes" / f"{scene_id}.mp4",
         })
     if scene and not jobs:
