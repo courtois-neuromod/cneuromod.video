@@ -237,8 +237,9 @@ def _loudness(samples):
 def music_enter(timeline, music):
     """
     When the track comes in after the opening sound of `music["intro"]`, in seconds of the
-    video: the start of the scene of its first cue, or with `music.enter` (`{scene,
-    after_s}`), `after_s` after the end of the last line of that scene.
+    video: the start of the scene of its first cue, or with `music.enter` (`{scene, word,
+    after_s}`), `after_s` after the end of the first `word` said in that scene (letters and
+    digits compared, case ignored), or of its last line when no `word` is given.
     """
     scenes = timeline["scenes"]
     enter = music.get("enter")
@@ -247,7 +248,17 @@ def music_enter(timeline, music):
     if enter["scene"] not in scenes or not scenes[enter["scene"]]["lines"]:
         raise RuntimeError(f"music.enter: no scene '{enter['scene']}' with lines.")
     scene = scenes[enter["scene"]]
-    return scene["start_s"] + scene["lines"][-1]["end_s"] + enter.get("after_s", 0.0)
+    end = scene["lines"][-1]["end_s"]
+    if enter.get("word"):
+        from analysis.voice import _norm
+
+        ends = [w["end_s"] for line in scene["lines"] for w in line.get("words", [])
+                if _norm(w["text"]) == _norm(enter["word"])]
+        if not ends:
+            raise RuntimeError(f"music.enter: the word '{enter['word']}' is not said in "
+                               f"the scene '{enter['scene']}'.")
+        end = ends[0]
+    return scene["start_s"] + end + enter.get("after_s", 0.0)
 
 
 def intro_apex(timeline, music):
@@ -284,7 +295,8 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     (`analysis.mri.plain_intro`). Its loudness up to the apex is
     brought to `lufs`, then it follows `intro.level_db`; it is not turned down under the voice.
     The track is silent until `music_enter` (the start of the scene of its first cue, or the
-    end of the last line of `music.enter.scene`), and fades in from there over `fade_in_s`. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
+    end of a word or of the last line of `music.enter.scene`), and fades in from there over
+    `fade_in_s`, or over `music.enter.fade_s` when it is set. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
     loudness of the result.
     """
     import wave
@@ -316,7 +328,8 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
                                          + level[:m]) / 20)
         voice = voice + sound * np.clip(t / max(fade_in, 1e-6), 0, 1)
     gain = 10 ** ((lufs - _loudness(bed) + gain_db) / 20)
-    gain *= np.clip((t - enter) / max(fade_in, 1e-6), 0, 1)
+    enter_fade = (music.get("enter") or {}).get("fade_s", fade_in)
+    gain *= np.clip((t - enter) / max(enter_fade, 1e-6), 0, 1)
     gain *= np.clip((n / RATE - t) / max(music["fade_out_s"], 1e-6), 0, 1)
     mix = bed * gain[:, None] + voice[:, None]
     peak, ceiling = np.abs(mix).max(), 10 ** (true_peak / 20)

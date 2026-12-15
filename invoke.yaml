@@ -64,13 +64,16 @@ music:
   # seconds.
   # With `intro`, the track is silent before the scene of its first cue and fades in from
   # there over `fade_in_s`; or, with `enter`, it is silent until `enter.after_s` after the
-  # last word of the scene `enter.scene` (from the voice, never typed).
-  # The quiet beginning of the track is left out. It comes in as the title is said, on the
-  # rise that leads to its drums, and the drums come in (16 s) as the title ends. Its one
+  # end of the first `enter.word` said in the scene `enter.scene`, or of the last word of
+  # that scene when no `word` is given (from the voice, never typed), and fades in over
+  # `enter.fade_s` (`fade_in_s` when it is not set).
+  # The quiet beginning of the track is left out. It comes in as the title is said, as the
+  # word "the" ends, quickly enough to be heard from there, on the rise that leads to its
+  # drums, and the drums come in (16 s) as the title ends. Its one
   # short break (64.25 to 66 s) ends on the start of videogames. Those two cues set one speed
   # (about 0.91) for the whole video, and at that speed the calmer stretch of the track
   # (from 32 s, the drums out) starts with landscape: by the timeline, not by a cue.
-  enter: null
+  enter: {scene: title, word: the, fade_s: 0.1}
   cues:
     - {track_s: 16.00, scene: title, at: said}  # the drums in, as the title ends
     - {track_s: 66.00, scene: videogames}       # the music back in after its break
@@ -118,7 +121,7 @@ music:
   # Time to go from one level to the other, in seconds.
   ramp_s: 0.6
   # Fades at the start and at the end of the video (and, with `intro`, of the opening sound
-  # and of the track as it comes in), in seconds.
+  # and of the track as it comes in, unless `enter.fade_s` is set), in seconds.
   fade_in_s: 1.0
   fade_out_s: 3.0
 
