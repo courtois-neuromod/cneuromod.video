@@ -123,7 +123,7 @@
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "480baf32688e4e8c3ed6c7389c66206627ae29cddbeb77bc8009900df36e2160",
+      "sha256": "bd9416748bb3ff62a85df9d930c3b72991405912d2062a093ffeffd815d5faf4",
       "size_bytes": 27507244
     },
     "clips/algonauts_figures/00001.jpg": {
@@ -38946,6 +38946,10 @@
       "sha256": "9537529b019558a2c1477c2cf5a7a408d685d61396f6ad24901e1fc9fb56120a",
       "size_bytes": 2193
     },
+    "review/credits.png": {
+      "sha256": "6f4cd0c2d96fc43971db673c867df66fb078acca6e80548c6ca75809e1ecfbc5",
+      "size_bytes": 98533
+    },
     "review/hook.png": {
       "sha256": "9a6f36c669bcea6e91bf721422ebc536610fdfc9194860678aefef029f74ab3e",
       "size_bytes": 899100
@@ -38959,8 +38963,8 @@
       "size_bytes": 2211416
     },
     "scenes/credits.mp4": {
-      "sha256": "dfa435730c7c235c5510e33d3c7f549c47f12f4754a95eb10060253e7c648ac0",
-      "size_bytes": 211855
+      "sha256": "e86f01b3d5179d0b5fcb134439ed9d1949d2737c1a7dcc2f3f5f6bb124b2471d",
+      "size_bytes": 220012
     },
     "scenes/encoding.mp4": {
       "sha256": "e9355f2e53fb8a730fd21aa27697547e942de2c96a39bf115e8f8b53fa0e8dba",
@@ -39166,9 +39170,41 @@
       "sha256": "b4fbfac1b77bcc7ce9d0f97fba320a962e51f217eba681844ca7e59fd76cdbc0",
       "size_bytes": 1711533
     },
+    "stems/htdemucs/anathems_1_2/bass.wav": {
+      "sha256": "6951f35ac902685ac2bd13b5fcf25c141d28aa1061766c8fcceab30adf4565d3",
+      "size_bytes": 47988814
+    },
+    "stems/htdemucs/anathems_1_2/drums.wav": {
+      "sha256": "1b8f988c31b38b7bf9cf7c84cc26f012c26d215156b31391c67553f0c6b4ca8f",
+      "size_bytes": 47988814
+    },
+    "stems/htdemucs/anathems_1_2/other.wav": {
+      "sha256": "aeab4730328c70f1e253f211c38a238515bcebbbe86a0db8498a4febed5269fc",
+      "size_bytes": 47988814
+    },
+    "stems/htdemucs/anathems_1_2/vocals.wav": {
+      "sha256": "a2f5bfdbd970309f84efda18b20b8898e02a30052cb6f199e7cde0ec7454b897",
+      "size_bytes": 47988814
+    },
+    "stems/htdemucs/the_avout/bass.wav": {
+      "sha256": "e1d2de0f488121641a345b1bff2505b8dd860365dfd222c67bf9c7225cc49431",
+      "size_bytes": 50810958
+    },
+    "stems/htdemucs/the_avout/drums.wav": {
+      "sha256": "0b92102720cef3dafd8e3ba90d758418bb9190788516e80e976811d1c831fd4b",
+      "size_bytes": 50810958
+    },
+    "stems/htdemucs/the_avout/other.wav": {
+      "sha256": "eb8ac6a1350765e067e096635ed4ed93fd0c3405bff154262ca3a927916b2abf",
+      "size_bytes": 50810958
+    },
+    "stems/htdemucs/the_avout/vocals.wav": {
+      "sha256": "d284ac6d5b4132432961a20f2d2af20f8b5dba430e8f5c7c34a92ab984e0034a",
+      "size_bytes": 50810958
+    },
     "video.mp4": {
-      "sha256": "ec1a1414963a8b2f5649e2413ba56212a8d1764aaee1608a59626a2d2e2a995f",
-      "size_bytes": 33994712
+      "sha256": "1990152a79492534cf553329382ab50a636d7423df581bda6462e5dc6cc9957d",
+      "size_bytes": 34013834
     },
     "voice/algonauts.json": {
       "sha256": "c49439d6d818d7840e957098f56e2b5c0b190d8414a58154a95d0dc62a1b7de5",
@@ -39267,10 +39303,10 @@
       "size_bytes": 1192120
     }
   },
-  "recorded_at": "2026-12-14T16:34:23+00:00",
+  "recorded_at": "2026-12-15T03:14:08+00:00",
   "repository": {
-    "branch": "full-video-scenes",
-    "commit": "7bf06c7bdfbbd729bbda21afdfd46c8f9e38d705",
+    "branch": "main",
+    "commit": "f81bb8f845eec47a0f0991e1fed3d9b6370b6164",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"

@@ -55,7 +55,7 @@ uv run invoke clean         # remove computed outputs, never source_data/
   (`analysis/audio.py`): it is turned down while a line is said, from the line times of the voice
   files, never from typed times. Where the track sits is set the same way: `music.cues` pin
   moments of the track to the start of scenes, and the speed between two cues and the start
-  follow from the timeline (a `music.repeat` fills the gap near the track's own tempo). The
+  follow from the timeline (a `music.repeat`, now null, can fill a gap near the track's own tempo). The
   video opens on the sound of a scanner (`music.intro`, `analysis/mri.py`): synthesised from an
   EPI gradient waveform, blended (`music.intro.recorded`) with the shots of a recording of the
   CNeuroMod scanner running the BOLD sequence (`files.scanner`, CC0, by the CNeuroMod team),
@@ -65,7 +65,7 @@ uv run invoke clean         # remove computed outputs, never source_data/
   alone, low under the voice and opening up
   when it stops, then fading out.
   After a change of `music:`: `clean-audio`, then `run`. The
-  current track is not cleared for reuse: a video that carries it is a draft, not to be published.
+  current track is under CC BY 4.0, credited on the credits card.
 - The `edge` voice backend sends the text of the script to an online service. Keep anything that
   is not meant to be public out of the narration while that backend is in use.
 - Nothing under `source_data/` or `output_data/` is tracked except `CONTENT.md`, `MANIFEST.json`

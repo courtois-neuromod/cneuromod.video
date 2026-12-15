@@ -52,7 +52,7 @@ Hugging Face on first use.
   `voice.loudness_lufs`, then puts the music of `music.track` under it (`music:` in
   `invoke.yaml`): at `under_db` while a line is said, at `open_db` in a longer silence and on the
   credits. The track is laid by `music.cues`: moments of the track, each on the start of a
-  scene, with one stretch of it played twice (`music.repeat`), each stretch between two cues
+  scene, with, when `music.repeat` is set (now null), one stretch of it played twice, each stretch between two cues
   at the one speed that brings both on time (pitch kept). Before the track comes in, the video
   opens on the sound of a scanner (`music.intro`): an EPI sequence synthesised from its gradient
   waveform (`analysis/mri.py`), giving way to the shots of a recording of the CNeuroMod scanner
@@ -60,7 +60,7 @@ Hugging Face on first use.
   It speeds up and swells to an apex in the pause after the hook line, stops, and its echo dies
   away before the title line. With `music.intro.plain` (the current setting) it is the recording
   alone, low under the voice and opening up when it stops, then fading out. `run-video` joins the scenes in storyboard order with that sound. The current track
-  is not cleared for reuse, so the video that carries it is a draft; set `music.track` to null
+  is under CC BY 4.0 ("Eyeless (Retrowave)" by Never Sleep, OpenGameArt) and credited on the credits card; set `music.track` to null
   for the narration alone.
 
 The scenes do not show the dashboards themselves. They read the same data (the bundle format of

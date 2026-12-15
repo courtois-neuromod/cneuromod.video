@@ -71,9 +71,9 @@ the narration are written from their source:
   words of the script that faster-whisper did not hear in the cut. Read by `invoke run-voice`
   when `voice.backend` is `recorded`. The scenes `landscape` and `algonauts` have no file yet:
   they are not recorded whole, and get the scratch voice meanwhile (`voice.fallback`). Not tracked.
-- `music/razorgirl.flac` — the track of the music bed, downloaded by `invoke fetch-music` from
-  the media server of DEF CON: "Razorgirl" by Dubvirus, DEF CON 24 soundtrack (Gravitas
-  Recordings). Copyrighted and not cleared for reuse: a draft, pending permission. Not tracked.
+- `music/eyeless.flac` — the track of the music bed, downloaded by `invoke fetch-music` from
+  OpenGameArt (https://opengameart.org/content/eyeless-retrowave): "Eyeless (Retrowave)" by
+  Never Sleep, CC BY 4.0 (also offered under CC BY 3.0 and CC0). Not tracked.
 - `scanner/cneuromod_fmri.wav` — a recording of the CNeuroMod scanner running the BOLD
   sequence (9.5 s, mono, 48 kHz; TR 1.49 s, 15 shots a TR), copied by `invoke fetch-scanner`.
   CC0, by the CNeuroMod team. Cut into its shots for the opening sound (`music.intro`). Not

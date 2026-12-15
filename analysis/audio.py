@@ -219,11 +219,27 @@ def _loudness(samples):
     return float(json.loads(err[err.rindex("{"):])["input_i"])
 
 
+def music_enter(timeline, music):
+    """
+    When the track comes in after the opening sound of `music["intro"]`, in seconds of the
+    video: the start of the scene of its first cue, or with `music.enter` (`{scene,
+    after_s}`), `after_s` after the end of the last line of that scene.
+    """
+    scenes = timeline["scenes"]
+    enter = music.get("enter")
+    if not enter:
+        return scenes[music["cues"][0]["scene"]]["start_s"]
+    if enter["scene"] not in scenes or not scenes[enter["scene"]]["lines"]:
+        raise RuntimeError(f"music.enter: no scene '{enter['scene']}' with lines.")
+    scene = scenes[enter["scene"]]
+    return scene["start_s"] + scene["lines"][-1]["end_s"] + enter.get("after_s", 0.0)
+
+
 def intro_apex(timeline, music):
     """
     When the opening sound of `music["intro"]` reaches its apex and stops, in seconds of the
     video: `intro.apex.after_s` after the end of the last line of the scene `intro.apex.scene`.
-    Checks that it comes before the scene of the track's first cue, where the music comes in.
+    Checks that it comes before the music comes in (`music_enter`).
     """
     apex = music["intro"]["apex"]
     scenes = timeline["scenes"]
@@ -231,7 +247,7 @@ def intro_apex(timeline, music):
         raise RuntimeError(f"music.intro.apex: no scene '{apex['scene']}' with lines.")
     scene = scenes[apex["scene"]]
     at = scene["start_s"] + scene["lines"][-1]["end_s"] + apex["after_s"]
-    enter = scenes[music["cues"][0]["scene"]]["start_s"]
+    enter = music_enter(timeline, music)
     if at > enter:
         raise RuntimeError(f"music.intro: the apex ({at:.2f} s) comes after the music comes in "
                            f"({enter:.2f} s): lengthen the pause after the line.")
@@ -252,8 +268,8 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     recording alone, low under the voice and opening up when it stops, then fading out
     (`analysis.mri.plain_intro`). Its loudness up to the apex is
     brought to `lufs`, then it follows `intro.level_db`; it is not turned down under the voice.
-    The track is silent until the start of the scene of its first cue, and fades in from there
-    over `fade_in_s`. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
+    The track is silent until `music_enter` (the start of the scene of its first cue, or the
+    end of the last line of `music.enter.scene`), and fades in from there over `fade_in_s`. The whole is turned down if its peaks pass `true_peak` dBFS. Returns the measured
     loudness of the result.
     """
     import wave
@@ -270,7 +286,7 @@ def mix_music(timeline, narration, music, lufs, true_peak=-1.5):
     intro = music.get("intro")
     enter = 0.0
     if intro:
-        enter = timeline["scenes"][music["cues"][0]["scene"]]["start_s"]
+        enter = music_enter(timeline, music)
         apex = intro_apex(timeline, music)
         if intro.get("plain"):
             hook = timeline["scenes"][intro["apex"]["scene"]]
