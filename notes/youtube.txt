@@ -1,0 +1,54 @@
+Six people. One MRI scanner. One or two scans a week. For more than five years.
+
+The Courtois NeuroMod (CNeuroMod) dataset was designed to train brain encoding models: artificial neural networks that predict the brain activity of one person from what they see, hear and do. Each participant was scanned for 183 hours on average, across movies, stories, videogames, taskscapes and localizers. Five of the six participants have shared their data openly on the Canadian Open Neuroscience Platform.
+
+CHAPTERS
+0:00 Six people, one scanner
+0:10 Brain encoding models
+0:27 Deep, and across many domains
+0:48 Movies
+1:04 Videogames
+1:16 Localizers and taskscapes
+1:37 All the streams, from the same person
+1:51 The Algonauts Project challenge
+2:04 Open data
+
+EXPLORE
+Dashboard: https://cneuromod.ca
+Documentation: https://docs.cneuromod.ca
+Dataset statistics: https://stats.cneuromod.ca
+
+PAPER
+The CNeuroMod Dataset: Intensive Neuroimaging Across Diverse Tasks to Build Omnimodal Models of Individual Brains and Behaviour
+Preprint (bioRxiv): https://doi.org/10.64898/2026.12.02.770826
+Web version: https://paper.cneuromod.ca
+Source of the paper: https://github.com/courtois-neuromod/cneuromod.paper
+
+DATA
+Open data, five participants, CC0 (Canadian Open Neuroscience Platform): https://portal.conp.ca/dataset?id=projects/cneuromod
+CONP: https://conp.ca (https://doi.org/10.5281/zenodo.8256585)
+Access to the complete databank: https://docs.cneuromod.ca/ACCESS.html
+All datasets (DataLad, release 2026.12): https://github.com/courtois-neuromod/cneuromod.all
+
+CODE
+CNeuroMod on GitHub: https://github.com/courtois-neuromod
+Dashboard: https://github.com/courtois-neuromod/cneuromod.dash
+This video, built from code: https://github.com/courtois-neuromod/cneuromod.video
+
+ALGONAUTS PROJECT 2027 CHALLENGE
+How the Human Brain Makes Sense of Video Games: https://algonautsproject.com/2027
+
+AUTHORS
+Julie A. Boyle, Basile Pinsard, Marie St-Laurent, Himanshu Aggarwal, Pouya Bashivan, Domenic Bersch, Isil P. Bilgin, Arnaud Bore, Valentina Borghesani, Simona M. Brambati, Julien Cohen-Adad, André Cyr, Emilie Dessureault, Elizabeth DuPre, Nicolas Farrugia, Eddy Fortier, Maëlle Freteault, Adrian Fuente, Alessandro T. Gifford, Yann Harel, Martin N. Hebart, Peer Herholz, Takuya Ito, Karim Jerbi, Xiaoxuan Lei, François Lespinasse, François Paugam, Marie-Ève Picard, Ana Fernanda Ponce, Motahareh Pourrahimi, Pierre Rainville, Pravish Sainath, Katja Seeliger, Bertrand Thirion, Mariya Toneva, Leila Wehbe, Lune Bellec
+
+CREDITS
+Funded by the Courtois Foundation, with support from IVADO and NSERC.
+Université de Montréal and CIUSSS du Centre-Sud-de-l'Île-de-Montréal.
+Script, text and production: Lune Bellec, assisted by Claude Fable (Anthropic). Source: https://github.com/courtois-neuromod/cneuromod.video
+Narration: Julie A. Boyle, with parts in an AI-generated voice.
+Music: "Eyeless (Retrowave)" by Never Sleep, CC BY 4.0, https://opengameart.org/content/eyeless-retrowave
+Scanner sound: recording of the CNeuroMod scanner by the CNeuroMod team, CC0.
+Object pictures: openly licensed images, credited on screen.
+Short excerpts of films, series and videogames are shown to illustrate the stimuli of the experiments; they remain the property of their rights holders.
+
+#neuroscience #fMRI #neuroAI #opendata #CNeuroMod
