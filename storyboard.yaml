@@ -89,7 +89,7 @@ scenes:
     lines:
       - text: This is the Courtois NeuroMod dataset.
         anchors: [Courtois]
-        # The end of the break of the music, before the drop on the next scene.
+        # The drums of the music come in as this line ends, in the pause before the next scene.
         pauseAfterMs: 600
 
   encoding:

@@ -103,13 +103,32 @@ def _ffmpeg_stereo(samples, *args):
     return out.stdout, out.stderr.decode()
 
 
+def cue_time(timeline, cue):
+    """
+    When a cue of `music.cues` falls, in seconds of the video: the start of its `scene`, or
+    with `at: said` the end of the last line of that scene (from the voice).
+    """
+    scenes = timeline["scenes"]
+    if cue["scene"] not in scenes:
+        raise RuntimeError(f"music.cues: no scene '{cue['scene']}' in the storyboard.")
+    scene = scenes[cue["scene"]]
+    at = cue.get("at", "start")
+    if at == "start":
+        return scene["start_s"]
+    if at != "said":
+        raise RuntimeError(f"music.cues: `at` is 'start' or 'said', not '{at}'.")
+    if not scene["lines"]:
+        raise RuntimeError(f"music.cues: the scene '{cue['scene']}' has no line (at: said).")
+    return scene["start_s"] + scene["lines"][-1]["end_s"]
+
+
 def music_plan(timeline, music):
     """
     How the track is laid under the video, from the `cues` of `music` (two or more, in order: a
-    time in the track and the scene whose start it falls on) and its `repeat` (`[from_s, to_s]`:
-    on reaching `to_s` the track jumps back to `from_s`, once; null for none).
+    time in the track and when it falls in the video, see `cue_time`) and its `repeat`
+    (`[from_s, to_s]`: on reaching `to_s` the track jumps back to `from_s`, once; null for none).
 
-    Between two cues the track is played at the one speed that brings both onto their scenes
+    Between two cues the track is played at the one speed that brings both onto their times
     (1 is the track's own speed, below 1 slower; the pitch is kept); before the first cue and
     after the last, at the speed of the nearest stretch. Times are counted along the track with
     its repeat (the track's own clock before the repeat, `to_s - from_s` later after it).
@@ -120,10 +139,6 @@ def music_plan(timeline, music):
     cues = music["cues"]
     if len(cues) < 2:
         raise RuntimeError("music.cues: give at least two cues.")
-    starts = {k: s["start_s"] for k, s in timeline["scenes"].items()}
-    for cue in cues:
-        if cue["scene"] not in starts:
-            raise RuntimeError(f"music.cues: no scene '{cue['scene']}' in the storyboard.")
     repeat = music.get("repeat")
     points = []
     for cue in cues:
@@ -133,7 +148,7 @@ def music_plan(timeline, music):
             if lo < t < hi:
                 raise RuntimeError(f"music.cues: the cue at {t} s falls inside music.repeat.")
             t += (hi - lo) if t >= hi else 0.0
-        points.append((starts[cue["scene"]], t))
+        points.append((cue_time(timeline, cue), t))
     if repeat and not any(a <= repeat[0] and repeat[1] + (repeat[1] - repeat[0]) <= b
                           for (_, a), (_, b) in zip(points, points[1:])):
         raise RuntimeError("music.repeat must lie between two music.cues.")

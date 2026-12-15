@@ -52,7 +52,7 @@ Hugging Face on first use.
   `voice.loudness_lufs`, then puts the music of `music.track` under it (`music:` in
   `invoke.yaml`): at `under_db` while a line is said, at `open_db` in a longer silence and on the
   credits. The track is laid by `music.cues`: moments of the track, each on the start of a
-  scene, with, when `music.repeat` is set (now null), one stretch of it played twice, each stretch between two cues
+  scene or on the end of its last line (`at: said`), with, when `music.repeat` is set (now null), one stretch of it played twice, each stretch between two cues
   at the one speed that brings both on time (pitch kept). Before the track comes in, the video
   opens on the sound of a scanner (`music.intro`): an EPI sequence synthesised from its gradient
   waveform (`analysis/mri.py`), giving way to the shots of a recording of the CNeuroMod scanner
