@@ -24,6 +24,9 @@ Hugging Face on first use.
 - `notes/understanding.md` says what the video is about and for whom; `notes/claims.md` maps every
   number and factual sentence of the narration to its source. `verify` fails on a number said that
   is not in the ledger.
+- `notes/youtube.txt` is the description of the video on YouTube, to paste as is: links, authors,
+  credits and chapters. It is written by hand: the chapter times are those of the scenes in the
+  current video, to update after a change of the voice.
 - `run-voice --dry-run` estimates the length of the narration from reading speed, per scene and in
   total.
 - `run-voice` makes the voice of each scene and times every word of it (`analysis/voice.py`):
