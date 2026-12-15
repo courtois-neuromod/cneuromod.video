@@ -1,11 +1,13 @@
 // Scene "videogames", in the grammar of the scene "movies": an icon, the stimulus, then the
 // other measures of the same run.
 //
-// First: the videogames icon comes large on the left, and lights up as the participants are said to play.
+// First: the videogames icon comes large on the left, with its name and the hours of the
+//        category, and lights up as the participants are said to play.
 // Then:  the first game named comes large beside it. With the next name it moves into its
 //        quadrant of a frame of four clips, and the three other games land in theirs, each
 //        with its name.
-// Last:  one clip moves to the left and the others go, the icon becomes a tag in the corner.
+// Last:  one clip moves to the left and the others go, the icon becomes a tag in the corner,
+//        which keeps the hours.
 //        That clip is a run of a dashboard bundle: the level being played and the game events
 //        show on its picture, a controller lights the buttons held, the button presses scroll
 //        below as a roll, and the cortical surface of the same run joins them.
@@ -15,7 +17,8 @@
 // line or an anchor of config), never to a typed time.
 import { image, loadRun } from "./bundle.js";
 import { drawIcon } from "./icons.js";
-import { anchor, clipFrame, label, picture, since } from "./movies.js";
+import { loadHours } from "./landscape.js";
+import { anchor, clipFrame, drawHours, drawTag, label, picture, since } from "./movies.js";
 import { BACKGROUND, MUTED, mix, mixRect } from "./theme.js";
 import { drawGameOverlay, drawPad, drawRoll, gameTracks, makeSurface, parcelZ } from "./viz.js";
 
@@ -50,7 +53,7 @@ export async function load(config, canvas) {
   if (ids.length > GRID.columns * 2) throw new Error(`scene ${config.id}: the videogames page has ${GRID.columns * 2} slots, the scene has ${ids.length} shots`);
   const mainId = withBundle[0];
   const shot = config.shots[mainId];
-  const run = await loadRun(shot.bundle, shot);
+  const [run, hours] = await Promise.all([loadRun(shot.bundle, shot), loadHours(config.tables, CATEGORY)]);
   const game = gameTracks(run.trackList);
   if (!game.buttons.length) throw new Error(`scene ${config.id}: the run of shot ${mainId} has no button track`);
 
@@ -93,14 +96,14 @@ export async function load(config, canvas) {
   if (stay.x + stay.w > PAD.x - 40) throw new Error(`the clip of shot ${mainId} is too wide for its place`);
 
   return {
-    config, run, game, beats, tiles, stay, big, mainId,
+    config, run, game, hours, beats, tiles, stay, big, mainId,
     g: canvas.getContext("2d"),
     surface: makeSurface(run.surfBg, run.surfLabels),
   };
 }
 
 export async function draw(state, { i, tau }) {
-  const { config, g, run, game, surface, beats: b, tiles, stay, big, mainId } = state;
+  const { config, g, run, game, hours, surface, beats: b, tiles, stay, big, mainId } = state;
   g.fillStyle = BACKGROUND;
   g.fillRect(0, 0, config.width, config.height);
   g.imageSmoothingQuality = "high";
@@ -117,7 +120,8 @@ export async function draw(state, { i, tau }) {
   drawIcon(g, ICON, at("x"), at("y"), at("size"), { alpha: come, flash: lit });
   // Its large name goes before the clip moves over it.
   label(g, CATEGORY, HERO.x, HERO.y + HERO.size / 2 + 76, { size: 60, weight: 700, align: "center", alpha: since(tau, 0.3, 0.4) * (1 - gone) });
-  label(g, CATEGORY, TAG.x + TAG.size / 2 + 18, TAG.y, { size: 30, weight: 600, baseline: "middle", alpha: move });
+  drawHours(g, hours, HERO.x, HERO.y + HERO.size / 2 + 146, { alpha: since(tau, 0.5, 0.4) * (1 - gone) });
+  drawTag(g, CATEGORY, hours, TAG.x + TAG.size / 2 + 18, TAG.y, { alpha: move });
 
   for (const tile of tiles) {
     const main = tile.id === mainId;

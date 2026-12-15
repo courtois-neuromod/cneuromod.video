@@ -5,7 +5,9 @@
 // Then:  the frame moves to the left, the icon becomes a tag in the corner, and the other
 //        measures of the same run join the stimulus: the cortical surface, then the physiology.
 // Last:  these go. The frame becomes one tile of a mosaic that fills one clip at a time, set by
-//        set: the Friends seasons, the movie10 films, the ood segments.
+//        set: the Friends seasons, the movie10 films, the ood segments. The hours of the whole
+//        category come beside its tag, then the stories category beside it, with its hours:
+//        it has no scene of its own.
 //
 // The shot with a bundle is the one that plays from the start; every other shot is a tile. The
 // mosaic is laid out in the order of the storyboard, by the `group` of each shot. Every beat is
@@ -13,7 +15,7 @@
 import { image, loadRun } from "./bundle.js";
 import { drawIcon } from "./icons.js";
 import { categoryPlace, drawFinale, loadData } from "./landscape.js";
-import { BACKGROUND, INK, MUTED, ease, font, mix, mixRect } from "./theme.js";
+import { ACCENT, BACKGROUND, INK, MUTED, ease, font, mix, mixRect } from "./theme.js";
 import { drawStreams, drawSubtitle, makeSurface, parcelZ, streamRanges } from "./viz.js";
 
 // Laid out above the caption band (see main.js).
@@ -21,6 +23,9 @@ export const stage = true;
 
 const BOTTOM = 870;
 const CATEGORY = "Movies";
+// The category that has no scene: it is shown beside the tag, on the mosaic.
+const ALSO = "Stories";
+const ALSO_GAP = 90;
 
 // The icon: large beside the frame, then a tag in the corner.
 const HERO = { x: 470, y: 380, size: 220 };
@@ -60,6 +65,36 @@ export function label(g, text, x, y, { size = 24, weight = 500, color = INK, ali
   g.restore();
 }
 
+// The mean fMRI hours per participant of a category (read from the tables, never typed), under
+// its large name: the number at its value, and what it counts.
+export function drawHours(g, hours, x, y, { alpha = 1 } = {}) {
+  label(g, `${Math.round(hours)} h`, x, y, { size: 52, weight: 700, color: ACCENT, align: "center", alpha });
+  label(g, "per participant, on average", x, y + 40, { size: 26, color: MUTED, align: "center", alpha });
+}
+
+// The tag of a category in the corner: its name, then its hours. Returns where it ends.
+export function drawTag(g, name, hours, x, y, { alpha = 1, hoursAlpha = alpha } = {}) {
+  const number = `${Math.round(hours)} h`;
+  const rest = "per participant";
+  const width = (text, size, weight) => { g.save(); g.font = font(size, weight); const w = g.measureText(text).width; g.restore(); return w; };
+  const x1 = x + width(name, 30, 600) + 22;
+  const x2 = x1 + width(number, 30, 700) + 10;
+  label(g, name, x, y, { size: 30, weight: 600, baseline: "middle", alpha });
+  label(g, number, x1, y, { size: 30, weight: 700, color: ACCENT, baseline: "middle", alpha: hoursAlpha });
+  label(g, rest, x2, y, { size: 26, color: MUTED, baseline: "middle", alpha: hoursAlpha });
+  return x2 + width(rest, 26, 500);
+}
+
+// The tag of the category with its hours, then the other category beside it: its icon, name
+// and hours. Returns where the row ends.
+function drawTotals(g, data, category, also, { tag = 0, totals = 0, other = 0 } = {}) {
+  const end = drawTag(g, CATEGORY, data.categories[category].hours, TAG.x + TAG.size / 2 + 18, TAG.y, { alpha: tag, hoursAlpha: totals });
+  const x = end + ALSO_GAP;
+  const c = data.categories[also];
+  if (other > 0) drawIcon(g, c.icon, x + TAG.size / 2, TAG.y, TAG.size, { alpha: other });
+  return drawTag(g, c.name, c.hours, x + TAG.size + 18, TAG.y, { alpha: other });
+}
+
 // The slots of the mosaic, {shot id: rectangle}, and the bands with their shots.
 function layout(shots) {
   const slots = {};
@@ -94,6 +129,10 @@ export async function load(config, canvas) {
 
   const category = data.categories.findIndex((c) => c.name === CATEGORY);
   if (category < 0) throw new Error(`no category "${CATEGORY}" in the landscape`);
+  const also = data.categories.findIndex((c) => c.name === ALSO);
+  if (also < 0) throw new Error(`no category "${ALSO}" in the landscape`);
+  const end = drawTotals(canvas.getContext("2d"), data, category, also);
+  if (end > GRID.x + GRID.w) throw new Error(`text does not fit: the hours beside the tag end at ${Math.round(end)} px, ${GRID.x + GRID.w} allowed`);
 
   const lines = config.lines;
   if (lines.length < 3) throw new Error(`scene ${config.id}: the movies page is timed on three lines`);
@@ -119,7 +158,7 @@ export async function load(config, canvas) {
 
   const t1 = shot.start_s + shot.duration_s;
   return {
-    config, shot, run, data, category, beats, tiles, bands,
+    config, shot, run, data, category, also, beats, tiles, bands,
     slot: slots[mainId],
     g: canvas.getContext("2d"),
     surface: makeSurface(run.surfBg, run.surfLabels),
@@ -144,7 +183,7 @@ export function picture(g, frame, rect, radius) {
 }
 
 export async function draw(state, { i, tau }) {
-  const { config, shot, g, run, surface, ranges, data, category, beats: b, tiles, bands, slot } = state;
+  const { config, shot, g, run, surface, ranges, data, category, also, beats: b, tiles, bands, slot } = state;
   g.fillStyle = BACKGROUND;
   g.fillRect(0, 0, config.width, config.height);
   g.imageSmoothingQuality = "high";
@@ -167,7 +206,8 @@ export async function draw(state, { i, tau }) {
   // Its large name waits for the landscape to be gone, and goes before the frame moves over it.
   const clear = 1 - since(tau, b.measures, 0.3);
   label(g, CATEGORY, HERO.x, HERO.y + HERO.size / 2 + 76, { size: 60, weight: 700, align: "center", alpha: since(tau, 0.9, 0.4) * clear });
-  label(g, CATEGORY, TAG.x + TAG.size / 2 + 18, TAG.y, { size: 30, weight: 600, baseline: "middle", alpha: move });
+  // The tag. With the mosaic, which shows the whole category, its hours; then the stories.
+  drawTotals(g, data, category, also, { tag: move, totals: since(tau, b.mosaic + 0.2, 0.5), other: since(tau, b.mosaic + 0.7, 0.5) });
 
   // The stimulus, with the sentence being said in it. Time on the bundle clock.
   const url = clipFrame(config, shot, i);
