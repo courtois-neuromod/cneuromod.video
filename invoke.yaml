@@ -57,23 +57,23 @@ music:
   # Shown at the foot of the credits card.
   credit: "Music: “Eyeless (Retrowave)” by Never Sleep, CC BY 4.0"
   # Where the music meets the picture: a time in the track (seconds, on the track's own clock)
-  # falls on the start of a scene. Between two cues the track is played at the one speed that
-  # brings both onto their scenes (rubberband, the pitch kept); those speeds and where the
-  # video starts in the track follow from the timeline, never typed. The track is at 120 bpm,
-  # its beats on the half seconds.
+  # falls on the start of a scene or, with `at: said`, on the end of its last line (from the
+  # voice). Between two cues the track is played at the one speed that brings both onto their
+  # times (rubberband, the pitch kept); those speeds and where the video starts in the track
+  # follow from the timeline, never typed. The track is at 120 bpm, its beats on the half
+  # seconds.
   # With `intro`, the track is silent before the scene of its first cue and fades in from
   # there over `fade_in_s`; or, with `enter`, it is silent until `enter.after_s` after the
   # last word of the scene `enter.scene` (from the voice, never typed).
-  # The quiet beginning of the track is left out. It comes in once the title has been said,
-  # in the pause before encoding, and its first full hit (11.03 s) falls on the first word
-  # of encoding. Its one short break (64.25 to
-  # 66 s) ends on the start of videogames. From there it runs on at the same speed (about
-  # 1.02) to the end of the video, which fades out as the next break of the track comes.
-  enter: {scene: title, after_s: 0.0}
+  # The quiet beginning of the track is left out. It comes in as the title is said, on the
+  # rise that leads to its drums, and the drums come in (16 s) as the title ends. Its one
+  # short break (64.25 to 66 s) ends on the start of videogames. Those two cues set one speed
+  # (about 0.91) for the whole video, and at that speed the calmer stretch of the track
+  # (from 32 s, the drums out) starts with landscape: by the timeline, not by a cue.
+  enter: null
   cues:
-    - {track_s: 8.40, scene: title}
-    - {track_s: 11.03, scene: encoding}   # the first full hit, as the title ends
-    - {track_s: 66.00, scene: videogames} # the music back in after its break
+    - {track_s: 16.00, scene: title, at: said}  # the drums in, as the title ends
+    - {track_s: 66.00, scene: videogames}       # the music back in after its break
   # A stretch of the track played twice, to fill the time between the cues near the track's
   # own speed: on reaching `to_s` the track jumps back to `from_s` (a crossfade of 50 ms).
   # null for none: the track is longer than the video.

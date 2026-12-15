@@ -22,7 +22,7 @@ Once the pipeline has run:
   sound of a scanner running an EPI sequence (`analysis/mri.py`): synthesised, then the shots
   of a recording of the CNeuroMod scanner (`music.intro.recorded`), swelling to an
   apex after the hook line (with `music.intro.plain`, as now: the recording alone, low under
-  the voice and opening up when it stops), and the track comes in at its first cue, or with `music.enter` once the last line of a scene has been said (now the title). The
+  the voice and opening up when it stops), and the track comes in at the start of the scene of its first cue (now the title), or with `music.enter` once the last line of a scene has been said. The
   current track is under CC BY 4.0, credited on the credits card.
 - `video.mp4` — the scenes joined in storyboard order, with `audio.wav` as sound (AAC), by
   `invoke run-video`.

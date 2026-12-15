@@ -54,7 +54,7 @@ uv run invoke clean         # remove computed outputs, never source_data/
 - The music under the narration is set by `music:` in `invoke.yaml` and mixed by `run-audio`
   (`analysis/audio.py`): it is turned down while a line is said, from the line times of the voice
   files, never from typed times. Where the track sits is set the same way: `music.cues` pin
-  moments of the track to the start of scenes, and the speed between two cues and the start
+  moments of the track to the start of scenes or to the end of their last line, and the speed between two cues and the start
   follow from the timeline (a `music.repeat`, now null, can fill a gap near the track's own tempo). The
   video opens on the sound of a scanner (`music.intro`, `analysis/mri.py`): synthesised from an
   EPI gradient waveform, blended (`music.intro.recorded`) with the shots of a recording of the

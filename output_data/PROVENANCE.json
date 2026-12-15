@@ -123,7 +123,7 @@
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "bd9416748bb3ff62a85df9d930c3b72991405912d2062a093ffeffd815d5faf4",
+      "sha256": "27df2b4cbbb9da5f9626542c184fe4e5ec4ad732201e9f0719efe078ce2ec864",
       "size_bytes": 27507244
     },
     "clips/algonauts_figures/00001.jpg": {
@@ -39170,41 +39170,9 @@
       "sha256": "b4fbfac1b77bcc7ce9d0f97fba320a962e51f217eba681844ca7e59fd76cdbc0",
       "size_bytes": 1711533
     },
-    "stems/htdemucs/anathems_1_2/bass.wav": {
-      "sha256": "6951f35ac902685ac2bd13b5fcf25c141d28aa1061766c8fcceab30adf4565d3",
-      "size_bytes": 47988814
-    },
-    "stems/htdemucs/anathems_1_2/drums.wav": {
-      "sha256": "1b8f988c31b38b7bf9cf7c84cc26f012c26d215156b31391c67553f0c6b4ca8f",
-      "size_bytes": 47988814
-    },
-    "stems/htdemucs/anathems_1_2/other.wav": {
-      "sha256": "aeab4730328c70f1e253f211c38a238515bcebbbe86a0db8498a4febed5269fc",
-      "size_bytes": 47988814
-    },
-    "stems/htdemucs/anathems_1_2/vocals.wav": {
-      "sha256": "a2f5bfdbd970309f84efda18b20b8898e02a30052cb6f199e7cde0ec7454b897",
-      "size_bytes": 47988814
-    },
-    "stems/htdemucs/the_avout/bass.wav": {
-      "sha256": "e1d2de0f488121641a345b1bff2505b8dd860365dfd222c67bf9c7225cc49431",
-      "size_bytes": 50810958
-    },
-    "stems/htdemucs/the_avout/drums.wav": {
-      "sha256": "0b92102720cef3dafd8e3ba90d758418bb9190788516e80e976811d1c831fd4b",
-      "size_bytes": 50810958
-    },
-    "stems/htdemucs/the_avout/other.wav": {
-      "sha256": "eb8ac6a1350765e067e096635ed4ed93fd0c3405bff154262ca3a927916b2abf",
-      "size_bytes": 50810958
-    },
-    "stems/htdemucs/the_avout/vocals.wav": {
-      "sha256": "d284ac6d5b4132432961a20f2d2af20f8b5dba430e8f5c7c34a92ab984e0034a",
-      "size_bytes": 50810958
-    },
     "video.mp4": {
-      "sha256": "1990152a79492534cf553329382ab50a636d7423df581bda6462e5dc6cc9957d",
-      "size_bytes": 34013834
+      "sha256": "a8df9c257ec0b8fdeb5ab2760442ad487e348edfc2be7fd127e9e1c8a5e2296f",
+      "size_bytes": 34014817
     },
     "voice/algonauts.json": {
       "sha256": "c49439d6d818d7840e957098f56e2b5c0b190d8414a58154a95d0dc62a1b7de5",
@@ -39303,10 +39271,10 @@
       "size_bytes": 1192120
     }
   },
-  "recorded_at": "2026-12-15T03:14:08+00:00",
+  "recorded_at": "2026-12-15T04:08:29+00:00",
   "repository": {
     "branch": "main",
-    "commit": "f81bb8f845eec47a0f0991e1fed3d9b6370b6164",
+    "commit": "87c4e47fca56225bb226ea211001a0da5551839e",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"
