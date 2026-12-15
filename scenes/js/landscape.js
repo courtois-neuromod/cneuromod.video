@@ -105,6 +105,21 @@ const pulse = (tau, t0, length = 0.9) => {
   return x <= 0 || x >= 1 ? 0 : Math.sin(Math.PI * x) ** 2;
 };
 
+// Mean fMRI hours per participant of a category of the CNeuroMod table: the sum over its datasets.
+export function categoryHours(rows, category) {
+  const hours = rows.filter((r) => r.category === category && r.modality === "fMRI").reduce((sum, r) => sum + Number(r.value), 0);
+  if (!(hours > 0)) throw new Error(`no fMRI hours for the category "${category}" in the CNeuroMod table`);
+  return hours;
+}
+
+// The same, for a scene that draws nothing else of the tables: `name` is the name shown.
+export async function loadHours(tables, name) {
+  if (!tables?.cneuromod) throw new Error(`the hours of "${name}" need the table \`cneuromod\``);
+  const entry = CATEGORIES.find((c) => c[1] === name);
+  if (!entry) throw new Error(`no category shown as "${name}"`);
+  return categoryHours(await table(`${tables.cneuromod}cneuromod_tidy_per_subject.csv`), entry[0]);
+}
+
 // Everything the scene draws, read from the tables (`config.tables` of the scene).
 export async function loadData(tables) {
   if (!tables.comparison || !tables.cneuromod) throw new Error("the landscape needs the tables `comparison` and `cneuromod`");
@@ -155,7 +170,7 @@ export async function loadData(tables) {
     if (!rows.length) throw new Error(`no dataset of category "${category}" in the CNeuroMod table`);
     const axes = RADAR.map(([modality]) => rows.some((r) => r.modality === modality && Number(r.value) > 0));
     if (!axes.some(Boolean)) throw new Error(`category "${category}" contributes to no axis of the chart`);
-    return { name, icon, axes, n: new Set(rows.map((r) => r.dataset)).size };
+    return { name, icon, axes, n: new Set(rows.map((r) => r.dataset)).size, hours: categoryHours(cneuromodRows, category) };
   });
   const nOthers = nDatasets - categories.reduce((sum, c) => sum + c.n, 0);
   return { dots: others, broad, deep, cneuromod, parts, hours, nDatasets, radarValues, radarMax, categories, nOthers };

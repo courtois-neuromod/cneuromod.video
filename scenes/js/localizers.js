@@ -1,7 +1,8 @@
 // Scene "localizers", in the grammar of the scenes "movies" and "videogames": the icon of the
 // category, then real data of one of its datasets.
 //
-// First: the localizers icon comes large on the left, with its name.
+// First: the localizers icon comes large on the left, with its name and the hours of the
+//        category.
 // Then:  as the maps are named, the cortical surface of one participant comes beside it
 //        (lateral, medial and ventral views), and the areas found by the fLoc localizer light
 //        up on it one category at a time (faces, places, bodies), each with its names, as the
@@ -11,7 +12,8 @@
 // (floc.dash, `config.maps.floc`). Every beat is keyed to an anchor of the narration.
 import { image } from "./bundle.js";
 import { drawIcon } from "./icons.js";
-import { anchor, label, since } from "./movies.js";
+import { loadHours } from "./landscape.js";
+import { anchor, drawHours, label, since } from "./movies.js";
 import { BACKGROUND, MUTED, font } from "./theme.js";
 import { makeRoiSurface } from "./viz.js";
 
@@ -41,7 +43,7 @@ export async function load(config, canvas) {
   const entry = await r.json();
   const layer = entry.layers.find((l) => l.key === LAYER);
   if (!layer) throw new Error(`no layer "${LAYER}" in ${dir}entry.json`);
-  const [bg, labels] = await Promise.all([image(`${dir}${entry.views.surface.bg_file}`), image(`${dir}${layer.files.surface}`)]);
+  const [bg, labels, hours] = await Promise.all([image(`${dir}${entry.views.surface.bg_file}`), image(`${dir}${layer.files.surface}`), loadHours(config.tables, CATEGORY)]);
   const surface = makeRoiSurface(bg, labels, layer.rois.map((roi) => roi.color));
 
   // The categories of areas, in the order of the data, each with its areas.
@@ -77,11 +79,11 @@ export async function load(config, canvas) {
     if (x - 28 > LEGEND.right) throw new Error(`text does not fit: the areas of "${group.name}" end at ${Math.round(x - 28)} px, ${LEGEND.right} allowed`);
   }
 
-  return { config, g, surface, groups, beats, brain, entry, alpha: new Float32Array(layer.rois.length) };
+  return { config, g, surface, groups, hours, beats, brain, entry, alpha: new Float32Array(layer.rois.length) };
 }
 
 export async function draw(state, { tau }) {
-  const { config, g, surface, groups, beats: b, brain, entry, alpha } = state;
+  const { config, g, surface, groups, hours, beats: b, brain, entry, alpha } = state;
   g.fillStyle = BACKGROUND;
   g.fillRect(0, 0, config.width, config.height);
   g.imageSmoothingQuality = "high";
@@ -89,6 +91,7 @@ export async function draw(state, { tau }) {
   const come = since(tau, 0, 0.5);
   drawIcon(g, ICON, HERO.x, HERO.y, HERO.size, { alpha: come });
   label(g, CATEGORY, HERO.x, HERO.y + HERO.size / 2 + 76, { size: 60, weight: 700, align: "center", alpha: since(tau, 0.3, 0.4) });
+  drawHours(g, hours, HERO.x, HERO.y + HERO.size / 2 + 146, { alpha: since(tau, 0.5, 0.4) });
 
   const show = since(tau, b.brain, 0.6);
   if (show <= 0) return;

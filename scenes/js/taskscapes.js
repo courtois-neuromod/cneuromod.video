@@ -2,8 +2,9 @@
 // icon of the category, then real data of one of its datasets, CNeuroMod-THINGS.
 //
 // First: the picture the localizers scene ends on, the cortical surface of one participant
-//        with the fLoc areas lit, and the taskscapes icon large on the left with its name.
-// Then:  the icon becomes a tag in the corner, the surface moves to the left, and a wall of
+//        with the fLoc areas lit, and the taskscapes icon large on the left with its name
+//        and the hours of the category.
+// Then:  the icon becomes a tag in the corner, which keeps the hours, the surface moves to the left, and a wall of
 //        object pictures fills the right: concepts of the task.
 // Last:  the wall goes. One area at a time (AREAS), the area stays lit on the surface (the
 //        others dim, a ring marks it), two of the pictures it responded to most come large,
@@ -18,7 +19,8 @@
 // never shown, and the frame says so. Every beat is keyed to an anchor of the narration.
 import { image } from "./bundle.js";
 import { drawIcon } from "./icons.js";
-import { anchor, label, picture, since } from "./movies.js";
+import { loadHours } from "./landscape.js";
+import { anchor, drawHours, drawTag, label, picture, since } from "./movies.js";
 import { BACKGROUND, FAINT, INK, MUTED, font, mix, mixRect, wrapWords } from "./theme.js";
 import { makeRoiSurface } from "./viz.js";
 
@@ -73,7 +75,7 @@ export async function load(config, canvas) {
   if (!config.maps.things) throw new Error(`scene ${config.id}: the taskscapes page needs the map "things"`);
   const data = `${config.maps.things}data/`;
   const dir = `${data}${ENTRY}/`;
-  const [index, entry] = await Promise.all([json(`${data}index.json`), json(`${dir}entry.json`)]);
+  const [index, entry, hours] = await Promise.all([json(`${data}index.json`), json(`${dir}entry.json`), loadHours(config.tables, CATEGORY)]);
   const layer = entry.layers.find((l) => l.key === LAYER);
   if (!layer) throw new Error(`no layer "${LAYER}" in ${dir}entry.json`);
   const [bg, labels] = await Promise.all([image(`${dir}${entry.views.surface.bg_file}`), image(`${dir}${layer.files.surface}`)]);
@@ -191,11 +193,11 @@ export async function load(config, canvas) {
     if (g.measureText(block.credit).width > RIGHT.right - RIGHT.x) throw new Error(`text does not fit: "${block.credit}"`);
   }
 
-  return { config, g, surface, blocks, rings, wall, beats, brain, entry, headers, alpha: new Float32Array(layer.rois.length).fill(1) };
+  return { config, g, surface, blocks, rings, wall, hours, beats, brain, entry, headers, alpha: new Float32Array(layer.rois.length).fill(1) };
 }
 
 export async function draw(state, { tau }) {
-  const { config, g, surface, blocks, rings, wall, beats: b, brain, entry, headers, alpha } = state;
+  const { config, g, surface, blocks, rings, wall, hours, beats: b, brain, entry, headers, alpha } = state;
   g.fillStyle = BACKGROUND;
   g.fillRect(0, 0, config.width, config.height);
   g.imageSmoothingQuality = "high";
@@ -206,7 +208,8 @@ export async function draw(state, { tau }) {
   const at = (k) => mix(HERO[k], TAG[k], move);
   drawIcon(g, ICON, at("x"), at("y"), at("size"), { alpha: since(tau, 0, 0.5) });
   label(g, CATEGORY, HERO.x, HERO.y + HERO.size / 2 + 76, { size: 60, weight: 700, align: "center", alpha: since(tau, 0.3, 0.4) * (1 - since(tau, b.move, 0.3)) });
-  label(g, CATEGORY, TAG.x + TAG.size / 2 + 18, TAG.y, { size: 30, weight: 600, baseline: "middle", alpha: move });
+  drawHours(g, hours, HERO.x, HERO.y + HERO.size / 2 + 146, { alpha: since(tau, 0.5, 0.4) * (1 - since(tau, b.move, 0.3)) });
+  drawTag(g, CATEGORY, hours, TAG.x + TAG.size / 2 + 18, TAG.y, { alpha: move });
 
   // The surface: every area lit, then only those whose block has come.
   alpha.fill(1 - 0.8 * sorted);

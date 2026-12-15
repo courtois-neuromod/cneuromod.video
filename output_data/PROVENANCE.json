@@ -123,7 +123,7 @@
   },
   "outputs": {
     "audio.wav": {
-      "sha256": "27df2b4cbbb9da5f9626542c184fe4e5ec4ad732201e9f0719efe078ce2ec864",
+      "sha256": "a794cc203f498d9a8e72f0dbe1651c378c1819d5c3a3c732e73f756b50240302",
       "size_bytes": 27507244
     },
     "clips/algonauts_figures/00001.jpg": {
@@ -38946,18 +38946,6 @@
       "sha256": "9537529b019558a2c1477c2cf5a7a408d685d61396f6ad24901e1fc9fb56120a",
       "size_bytes": 2193
     },
-    "review/credits.png": {
-      "sha256": "6f4cd0c2d96fc43971db673c867df66fb078acca6e80548c6ca75809e1ecfbc5",
-      "size_bytes": 98533
-    },
-    "review/hook.png": {
-      "sha256": "9a6f36c669bcea6e91bf721422ebc536610fdfc9194860678aefef029f74ab3e",
-      "size_bytes": 899100
-    },
-    "review/landscape.png": {
-      "sha256": "5a96074fc7bd1a62de49f8118935be6cb7e6207e0f44625603f6b55a3b7732f3",
-      "size_bytes": 343280
-    },
     "scenes/algonauts.mp4": {
       "sha256": "ae050326c4bfd7238128e6a3f8b1be8fa9cdf0caa48275b53e75ab4f9a28f149",
       "size_bytes": 2211416
@@ -38979,12 +38967,12 @@
       "size_bytes": 1184268
     },
     "scenes/localizers.mp4": {
-      "sha256": "2d8b8d5d36b314bfc8f3a1b7943d9121ab8f5bb043858a862da9bd5765917361",
-      "size_bytes": 352067
+      "sha256": "729389e89b5c1de114803cff9d0cdcbc6eb6775e3e7edf86395a02735c9d4210",
+      "size_bytes": 363226
     },
     "scenes/movies.mp4": {
-      "sha256": "e95be52573ae19f0f04fc422934ed3b728005def174597d654ffed4a3d6d811c",
-      "size_bytes": 6983676
+      "sha256": "5f5d95adf1ab03796dfb700c109ae9d64891184de3ee697592a4fdc00ea2c34c",
+      "size_bytes": 7010755
     },
     "scenes/omni.mp4": {
       "sha256": "ab050a57d2b83e125e94c89b4d1464a5fa97d2edce5abe143b978b0f69948800",
@@ -38995,16 +38983,16 @@
       "size_bytes": 362911
     },
     "scenes/taskscapes.mp4": {
-      "sha256": "186c08df318f90832bcc8799da920b0be97157bb2045652ec6c9810a267cbd99",
-      "size_bytes": 2430641
+      "sha256": "7dfa1ef4c2bffd0178e131d988f5cb22916e54229216612712a04d5b788661e0",
+      "size_bytes": 2460621
     },
     "scenes/title.mp4": {
       "sha256": "e80d2f26e0f61f1adcaba6057a3c06b84b463801492ce5058ca16ade54bdf397",
       "size_bytes": 374367
     },
     "scenes/videogames.mp4": {
-      "sha256": "14371e91d170045da58cef10f5225014b6e141a92afe7be0fb7e095f6ff619f9",
-      "size_bytes": 4463405
+      "sha256": "43829698bc65b29f6b346643ea7b4187fe8f6dc6948710f0ed4f2bdb60180b32",
+      "size_bytes": 4530016
     },
     "smoke/clips/friends_dashboard/00001.jpg": {
       "sha256": "d018da68000f25139213d0b8a1143be19a753f5a20ac68db6e0548911ffef676",
@@ -39171,8 +39159,8 @@
       "size_bytes": 1711533
     },
     "video.mp4": {
-      "sha256": "a8df9c257ec0b8fdeb5ab2760442ad487e348edfc2be7fd127e9e1c8a5e2296f",
-      "size_bytes": 34014817
+      "sha256": "c8f69674f0af73a33e064198034a220c93f70bffa953a20f47c1b57d2e1d1b23",
+      "size_bytes": 34148376
     },
     "voice/algonauts.json": {
       "sha256": "c49439d6d818d7840e957098f56e2b5c0b190d8414a58154a95d0dc62a1b7de5",
@@ -39271,10 +39259,10 @@
       "size_bytes": 1192120
     }
   },
-  "recorded_at": "2026-12-15T04:08:29+00:00",
+  "recorded_at": "2026-12-15T14:51:49+00:00",
   "repository": {
     "branch": "main",
-    "commit": "87c4e47fca56225bb226ea211001a0da5551839e",
+    "commit": "9ac2a5b3f0c486dd7a1138960a088e455c168c6f",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.video.git",
     "toplevel": "/home/pbellec/git/cneuromod.video"

@@ -170,7 +170,10 @@ scenes:
       Friends plays small on the right. The frame then moves to the left and the other
       measures join it: the cortical surface, then the physiology streams. Last, these go and
       the frame becomes one tile of a mosaic that fills one clip at a time: the Friends
-      seasons, the four movie10 films, the twelve ood segments. Not built yet: the DeepGaze MR
+      seasons, the four movie10 films, the twelve ood segments. With the mosaic, the hours of
+      the whole category come beside its tag (mean fMRI hours per participant, from the
+      tables), then the stories category beside it, with its icon and hours: it has no scene
+      of its own. Not built yet: the DeepGaze MR
       marker of the bundle (stim/<segment>/gaze_model) on the stimulus, labelled "model
       prediction", as it is gaze predicted from the video, not measured eye tracking.
     target_s: 18
@@ -229,8 +232,9 @@ scenes:
   videogames:
     title: Videogames
     picture: >-
-      The grammar of the movies scene. The videogames icon comes large on the left, and lights
-      up at the word play. Shinobi then comes large beside it. As the Super Mario games
+      The grammar of the movies scene. The videogames icon comes large on the left, with the
+      hours of the category under its name (mean fMRI hours per participant, from the tables),
+      and lights up at the word play. The hours stay beside the tag when the icon becomes one. Shinobi then comes large beside it. As the Super Mario games
       are named it moves into its quadrant of a frame of four clips, and the three Super Mario
       games land in theirs, each with its name. With the
       third line the Super Mario Bros. clip moves to the left and the three others go: the
@@ -239,6 +243,8 @@ scenes:
       below as a roll, under a row of the game events. With the last line the cortical surface
       of the same run joins them.
     page: videogames
+    tables:
+      cneuromod: cneuromod_tables
     target_s: 14
     lines:
       - text: Then the participants start to act.
@@ -301,11 +307,14 @@ scenes:
     title: Localizers and the rest
     picture: >-
       The grammar of the movies and videogames scenes. The localizers icon comes large on the
-      left. At the word maps, the cortical surface of sub-01 comes beside it (lateral, medial
+      left, with the hours of the category under its name (mean fMRI hours per participant,
+      from the tables). At the word maps, the cortical surface of sub-01 comes beside it (lateral, medial
       and ventral views) and the areas of the fLoc localizer light up on it one category at a
       time, each with its names and on its word: faces, places, bodies. Not built yet: the
       retinotopy maps, and a card for stories and the others.
     page: localizers
+    tables:
+      cneuromod: cneuromod_tables
     maps:
       floc: floc_site
     target_s: 5
@@ -318,7 +327,8 @@ scenes:
     title: Taskscapes
     picture: >-
       Opens where the localizers scene ends: the cortical surface of sub-01 with the fLoc areas
-      lit, and the taskscapes icon large on the left. The icon becomes a tag in the corner, the
+      lit, and the taskscapes icon large on the left. The icon becomes a tag in the corner,
+      with the hours of the category (mean fMRI hours per participant, from the tables), the
       surface moves to the left, and a wall of object pictures fills the right: concepts of
       CNeuroMod-THINGS, as public-domain pictures (THINGSplus), never the stimuli. Then the
       wall goes. The face area (FFA) stays lit on the surface and two of the pictures it
@@ -327,6 +337,8 @@ scenes:
       area (EBA), below. The pictures are openly licensed ones close to the stimuli, credited
       under each pile; an image with no such picture is a card with its name.
     page: taskscapes
+    tables:
+      cneuromod: cneuromod_tables
     maps:
       things: things_site
     assets:
